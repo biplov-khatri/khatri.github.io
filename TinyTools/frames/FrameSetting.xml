@@ -1,4 +1,5 @@
 <setting>
+<showframe>true</showframe>
 <campaign>
     <name>test</name>
     <ison>True</ison>
@@ -9,4 +10,5 @@
 </campaign>
 
 </setting>
+
 
