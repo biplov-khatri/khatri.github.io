@@ -8,6 +8,14 @@
     <image>https://github.com/biplov-khatri/khatri.github.io/blob/main/TinyTools/frames/images/template1.png</image>
     
 </campaign>
+<campaign>
+    <name>Volunteer</name>
+    <ison>True</ison>
+    <featured>False</featured>
+    <icon>https://github.com/biplov-khatri/khatri.github.io/blob/main/TinyTools/frames/images/frame.png</icon>
+    <image>https://github.com/biplov-khatri/khatri.github.io/blob/main/TinyTools/frames/images/frame.png</image>
+    
+</campaign>
 
 </setting>
 
