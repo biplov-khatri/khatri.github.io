@@ -389,7 +389,7 @@
                        <item>Bodyweight</item>
                    </equipment>
            <video>https://www.youtube.com/watch?v=f56t1iz1c4o</video>
-                   <icon>https://img.icons8.com/color/96/cardio.png</icon>
+                   <icon>https://img.icons8.com/color/96/running.png</icon>
                    <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Navy-Seal-Burpee.gif</animation>
                    <time>30</time>
                    <metValue>9.0</metValue>
@@ -422,7 +422,7 @@
                        <item>Bodyweight</item>
                    </equipment>
            <video>https://www.youtube.com/watch?v=G2hv_NYhM-A</video>
-                   <icon>https://img.icons8.com/color/96/cardio.png</icon>
+                   <icon>https://img.icons8.com/color/96/running.png</icon>
                    <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/burpees.gif</animation>
                    <time>30</time>
                    <metValue>9.0</metValue>
@@ -490,7 +490,7 @@
                        <item>Bodyweight</item>
                    </equipment>
            <video>https://www.youtube.com/watch?v=sCqwutevC7o</video>
-                   <icon>https://img.icons8.com/color/96/cardio.png</icon>
+                   <icon>https://img.icons8.com/color/96/running.png</icon>
                    <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Butt-Kicks.gif</animation>
                    <time>45</time>
                    <metValue>5.5</metValue>
@@ -554,7 +554,7 @@
                        <item>Bodyweight</item>
                    </equipment>
            <video>https://www.youtube.com/watch?v=IkGOdk2VDJw</video>
-                   <icon>https://img.icons8.com/color/96/cardio.png</icon>
+                   <icon>https://img.icons8.com/color/96/running.png</icon>
                    <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Skater.gif</animation>
                    <time>45</time>
                    <metValue>5.5</metValue>
@@ -586,7 +586,7 @@
                        <item>Bodyweight</item>
                    </equipment>
            <video>https://www.youtube.com/watch?v=JgK1U_uQ6WY</video>
-                   <icon>https://img.icons8.com/color/96/cardio.png</icon>
+                   <icon>https://img.icons8.com/color/96/running.png</icon>
                    <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/SNAP-JUMPS.gif</animation>
                    <time>30</time>
                    <metValue>9.0</metValue>
@@ -618,7 +618,7 @@
                        <item>Bodyweight</item>
                    </equipment>
            <video>https://www.youtube.com/watch?v=9p-8sXwh-7k</video>
-                   <icon>https://img.icons8.com/color/96/abs.png</icon>
+                   <icon>https://img.icons8.com/color/96/sit-ups.png</icon>
                    <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Cross-Body-Mountain-Climber.gif</animation>
                    <time>45</time>
                    <metValue>4.0</metValue>
@@ -650,7 +650,7 @@
                        <item>Bodyweight</item>
                    </equipment>
            <video>https://www.youtube.com/watch?v=0UzifxpWvYY</video>
-                   <icon>https://img.icons8.com/color/96/plyometrics.png</icon>
+                   <icon>https://img.icons8.com/color/96/running.png</icon>
                    <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Power-Skips.gif</animation>
                    <time>30</time>
                    <metValue>9.0</metValue>
@@ -681,7 +681,7 @@
                        <item>Bodyweight</item>
                    </equipment>
            <video>https://www.youtube.com/watch?v=ksGwmoK9FKI</video>
-                   <icon>https://img.icons8.com/color/96/lunge.png</icon>
+                   <icon>https://img.icons8.com/color/96/leg.png</icon>
                    <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/power-lunge.gif</animation>
                    <time>30</time>
                    <metValue>9.0</metValue>
@@ -714,7 +714,7 @@
                        <item>Bodyweight</item>
                    </equipment>
            <video>https://www.youtube.com/watch?v=Jx0FT6asuhQ</video>
-                   <icon>https://img.icons8.com/color/96/cardio.png</icon>
+                   <icon>https://img.icons8.com/color/96/running.png</icon>
                    <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Plyo-Jacks.gif</animation>
                    <time>30</time>
                    <metValue>9.0</metValue>
@@ -747,7 +747,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=6DNUhBOJj_w</video>
-           <icon>https://img.icons8.com/color/96/handstand.png</icon>
+           <icon>https://img.icons8.com/color/96/weightlift.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/wall-walk-muscles.gif</animation>
            <time>45</time>
            <metValue>5.5</metValue>
@@ -780,7 +780,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=C1dDPGYCgDg</video>
-           <icon>https://img.icons8.com/color/96/push-ups.png</icon>
+           <icon>https://img.icons8.com/color/96/pushups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Push-up-Toe-Touch.gif</animation>
            <time>45</time>
            <metValue>5.5</metValue>
@@ -813,7 +813,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=BOTgrk4kuxc</video>
-           <icon>https://img.icons8.com/color/96/push-ups.png</icon>
+           <icon>https://img.icons8.com/color/96/pushups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Cross-Body-Push-up_Plyometric.gif</animation>
            <time>45</time>
            <metValue>5.5</metValue>
@@ -846,7 +846,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=UM1dKg8OYCg</video>
-           <icon>https://img.icons8.com/color/96/handstand.png</icon>
+           <icon>https://img.icons8.com/color/96/weightlift.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/handstand-walk.gif</animation>
            <time>45</time>
            <metValue>5.5</metValue>
@@ -878,7 +878,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=aXDxa79u0xQ</video>
-           <icon>https://img.icons8.com/color/96/handstand.png</icon>
+           <icon>https://img.icons8.com/color/96/weightlift.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/handstand-holds.gif</animation>
            <time>45</time>
            <metValue>5.5</metValue>
@@ -910,7 +910,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=LaeCqChwAA4</video>
-           <icon>https://img.icons8.com/color/96/handstand.png</icon>
+           <icon>https://img.icons8.com/color/96/weightlift.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/kipping-handstand-push-up.gif</animation>
            <time>45</time>
            <metValue>5.5</metValue>
@@ -942,7 +942,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=Ffus6QGhO80</video>
-           <icon>https://img.icons8.com/color/96/calisthenics.png</icon>
+           <icon>https://img.icons8.com/color/96/weightlift.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Planche-Push-Up.gif</animation>
            <time>45</time>
            <metValue>5.5</metValue>
@@ -974,7 +974,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=TZ63httkob4</video>
-           <icon>https://img.icons8.com/color/96/calisthenics.png</icon>
+           <icon>https://img.icons8.com/color/96/weightlift.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Planche-Push-Up.gif</animation>
            <time>45</time>
            <metValue>5.5</metValue>
@@ -1006,7 +1006,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=eZNvTorsU6I</video>
-           <icon>https://img.icons8.com/color/96/push-ups.png</icon>
+           <icon>https://img.icons8.com/color/96/pushups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Archer-Push-Up.gif</animation>
            <time>45</time>
            <metValue>5.5</metValue>
@@ -1615,7 +1615,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=waAZ7cc9GPA</video>
-           <icon>https://img.icons8.com/color/96/push-ups.png</icon>
+           <icon>https://img.icons8.com/color/96/pushups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Elbow-Reverse-Push-Up.gif</animation>
            <time>45</time>
            <metValue>5.5</metValue>
@@ -1648,7 +1648,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=1CPVpBxCf9k</video>
-           <icon>https://img.icons8.com/color/96/push-ups.png</icon>
+           <icon>https://img.icons8.com/color/96/pushups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Push-Up-Plus.gif</animation>
            <time>45</time>
            <metValue>5.5</metValue>
@@ -1716,7 +1716,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=rVpGD5J-FiQ</video>
-           <icon>https://img.icons8.com/color/96/scapula.png</icon>
+           <icon>https://img.icons8.com/color/96/shoulders.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Seated-Scapular-Retraction-Exercise.gif</animation>
            <time>45</time>
            <metValue>4.0</metValue>
@@ -1784,7 +1784,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=UVMEnIaY8aU</video>
-           <icon>https://img.icons8.com/color/96/arm-circles.png</icon>
+           <icon>https://img.icons8.com/color/96/shoulders.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Arm-Circles_Shoulders.gif</animation>
            <time>45</time>
            <metValue>5.5</metValue>
@@ -1818,7 +1818,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=BAw4QHWJMa8</video>
-           <icon>https://img.icons8.com/color/96/pike-pushup.png</icon>
+           <icon>https://img.icons8.com/color/96/shoulders.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Bodyweight-Military-Press.gif</animation>
            <time>30</time>
            <metValue>9.0</metValue>
@@ -1850,7 +1850,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=WvIlWj8pGfc</video>
-           <icon>https://img.icons8.com/color/96/arm-circles.png</icon>
+           <icon>https://img.icons8.com/color/96/shoulders.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Single-Arm-Circles.gif</animation>
            <time>45</time>
            <metValue>5.5</metValue>
@@ -1884,7 +1884,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=AGTlLisjNak</video>
-           <icon>https://img.icons8.com/color/96/handstand.png</icon>
+           <icon>https://img.icons8.com/color/96/weightlift.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/handstand-push-up.gif</animation>
            <time>45</time>
            <metValue>5.5</metValue>
@@ -1916,7 +1916,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=jz_Vr4JbUjc</video>
-           <icon>https://img.icons8.com/color/96/pike-pushup.png</icon>
+           <icon>https://img.icons8.com/color/96/shoulders.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Pike-Push-up.gif</animation>
            <time>45</time>
            <metValue>5.5</metValue>
@@ -1949,7 +1949,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=3LQ8KWbQZ_0</video>
-           <icon>https://img.icons8.com/color/96/handstand.png</icon>
+           <icon>https://img.icons8.com/color/96/weightlift.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/wall-supported-handstand-push-up.gif</animation>
            <time>45</time>
            <metValue>5.5</metValue>
@@ -2049,7 +2049,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=rVpGD5J-FiQ</video>
-           <icon>https://img.icons8.com/color/96/scapula.png</icon>
+           <icon>https://img.icons8.com/color/96/shoulders.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Seated-Scapular-Retraction-Exercise.gif</animation>
            <time>45</time>
            <metValue>4.0</metValue>
@@ -2219,7 +2219,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=i_0zLUcE-zk</video>
-           <icon>https://img.icons8.com/color/96/wall-slide.png</icon>
+           <icon>https://img.icons8.com/color/96/shoulders.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/wall-slide.gif</animation>
            <time>45</time>
            <metValue>5.5</metValue>
@@ -2389,7 +2389,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=LaeCqChwAA4</video>
-           <icon>https://img.icons8.com/color/96/handstand.png</icon>
+           <icon>https://img.icons8.com/color/96/weightlift.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/kipping-handstand-push-up.gif</animation>
            <time>45</time>
            <metValue>5.5</metValue>
@@ -2421,7 +2421,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=ZxjEdqiRWRs</video>
-           <icon>https://img.icons8.com/color/96/push-ups.png</icon>
+           <icon>https://img.icons8.com/color/96/pushups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Pike-to-Cobra.gif</animation>
            <time>45</time>
            <metValue>5.5</metValue>
@@ -2455,7 +2455,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=DyACvKspqrY</video>
-           <icon>https://img.icons8.com/color/96/arm-exercise.png</icon>
+           <icon>https://img.icons8.com/color/96/biceps.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Arm-Scissors.gif</animation>
            <time>45</time>
            <metValue>5.5</metValue>
@@ -2489,7 +2489,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=CLZVlKe3qL4</video>
-           <icon>https://img.icons8.com/color/96/push-ups.png</icon>
+           <icon>https://img.icons8.com/color/96/pushups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Drop-Push-Up.gif</animation>
            <time>45</time>
            <metValue>5.5</metValue>
@@ -2521,7 +2521,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=_gtvBncy3Gs</video>
-           <icon>https://img.icons8.com/color/96/push-ups.png</icon>
+           <icon>https://img.icons8.com/color/96/pushups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Narrow-Grip-Wall-Push-Up.gif</animation>
            <time>45</time>
            <metValue>5.5</metValue>
@@ -2589,7 +2589,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=HcWr8HWoUas</video>
-           <icon>https://img.icons8.com/color/96/push-ups.png</icon>
+           <icon>https://img.icons8.com/color/96/pushups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Wall-Push-ups.gif</animation>
            <time>45</time>
            <metValue>5.5</metValue>
@@ -2623,7 +2623,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=A9eYDfkh7zQ</video>
-           <icon>https://img.icons8.com/color/96/push-ups.png</icon>
+           <icon>https://img.icons8.com/color/96/pushups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Kneeling-Push-up.gif</animation>
            <time>45</time>
            <metValue>5.5</metValue>
@@ -2691,7 +2691,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=NEdo_I3OuVk</video>
-           <icon>https://img.icons8.com/color/96/push-ups.png</icon>
+           <icon>https://img.icons8.com/color/96/pushups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Incline-Push-Up.gif</animation>
            <time>45</time>
            <metValue>5.5</metValue>
@@ -2725,7 +2725,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=uISShXBsbq8</video>
-           <icon>https://img.icons8.com/color/96/push-ups.png</icon>
+           <icon>https://img.icons8.com/color/96/pushups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Reverse-Push-up.gif</animation>
            <time>45</time>
            <metValue>5.5</metValue>
@@ -2757,7 +2757,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=axP-RloUzOM</video>
-           <icon>https://img.icons8.com/color/96/push-ups.png</icon>
+           <icon>https://img.icons8.com/color/96/pushups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Clap-Push-Up.gif</animation>
            <time>30</time>
            <metValue>9.0</metValue>
@@ -2789,7 +2789,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=UomwXCWRrM8</video>
-           <icon>https://img.icons8.com/color/96/push-ups.png</icon>
+           <icon>https://img.icons8.com/color/96/pushups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Knee-Push-Up.gif</animation>
            <time>45</time>
            <metValue>5.5</metValue>
@@ -2856,7 +2856,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=jz_Vr4JbUjc</video>
-           <icon>https://img.icons8.com/color/96/pike-pushup.png</icon>
+           <icon>https://img.icons8.com/color/96/shoulders.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Pike-Push-up.gif</animation>
            <time>45</time>
            <metValue>5.5</metValue>
@@ -2889,7 +2889,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=1CPVpBxCf9k</video>
-           <icon>https://img.icons8.com/color/96/push-ups.png</icon>
+           <icon>https://img.icons8.com/color/96/pushups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Push-Up-Plus.gif</animation>
            <time>45</time>
            <metValue>5.5</metValue>
@@ -2923,7 +2923,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=v4py4SmuZbc</video>
-           <icon>https://img.icons8.com/color/96/push-ups.png</icon>
+           <icon>https://img.icons8.com/color/96/pushups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Single-Arm-Push-up.gif</animation>
            <time>45</time>
            <metValue>5.5</metValue>
@@ -2955,7 +2955,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=7IjpajC-Gfw</video>
-           <icon>https://img.icons8.com/color/96/push-ups.png</icon>
+           <icon>https://img.icons8.com/color/96/pushups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/One-Arm-Push-Ups-With-Support.gif</animation>
            <time>45</time>
            <metValue>5.5</metValue>
@@ -3055,7 +3055,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=Rk4IcHX0y2U</video>
-           <icon>https://img.icons8.com/color/96/push-ups.png</icon>
+           <icon>https://img.icons8.com/color/96/pushups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Forearm-Push-up.gif</animation>
            <time>45</time>
            <metValue>5.5</metValue>
@@ -3087,7 +3087,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=PPTj-MW2tcs</video>
-           <icon>https://img.icons8.com/color/96/push-ups.png</icon>
+           <icon>https://img.icons8.com/color/96/pushups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Diamond-Push-up.gif</animation>
            <time>45</time>
            <metValue>5.5</metValue>
@@ -3119,7 +3119,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=WDIpL0pjun0</video>
-           <icon>https://img.icons8.com/color/96/push-ups.png</icon>
+           <icon>https://img.icons8.com/color/96/pushups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Push-Up.gif</animation>
            <time>45</time>
            <metValue>5.5</metValue>
@@ -3153,7 +3153,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=Ffus6QGhO80</video>
-           <icon>https://img.icons8.com/color/96/calisthenics.png</icon>
+           <icon>https://img.icons8.com/color/96/weightlift.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Planche-Push-Up.gif</animation>
            <time>45</time>
            <metValue>5.5</metValue>
@@ -3185,7 +3185,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=qU6I0_3P5rI</video>
-           <icon>https://img.icons8.com/color/96/push-ups.png</icon>
+           <icon>https://img.icons8.com/color/96/pushups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Close-Grip-Knee-Push-up.gif</animation>
            <time>45</time>
            <metValue>5.5</metValue>
@@ -3219,7 +3219,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=HO_E8D-4MR8</video>
-           <icon>https://img.icons8.com/color/96/push-ups.png</icon>
+           <icon>https://img.icons8.com/color/96/pushups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/push-up-with-rotation.gif</animation>
            <time>60</time>
            <metValue>2.2</metValue>
@@ -3251,7 +3251,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=Rs87G9zto2A</video>
-           <icon>https://img.icons8.com/color/96/push-ups.png</icon>
+           <icon>https://img.icons8.com/color/96/pushups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Modified-Hindu-Push-up.gif</animation>
            <time>45</time>
            <metValue>5.5</metValue>
@@ -3285,7 +3285,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=WH3I9ct5p5g</video>
-           <icon>https://img.icons8.com/color/96/push-ups.png</icon>
+           <icon>https://img.icons8.com/color/96/pushups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Knuckle-Push-Up.gif</animation>
            <time>45</time>
            <metValue>5.5</metValue>
@@ -3317,7 +3317,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=TZ63httkob4</video>
-           <icon>https://img.icons8.com/color/96/calisthenics.png</icon>
+           <icon>https://img.icons8.com/color/96/weightlift.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Planche-Push-Up.gif</animation>
            <time>45</time>
            <metValue>5.5</metValue>
@@ -3349,7 +3349,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=_DHM9Zg_0iY</video>
-           <icon>https://img.icons8.com/color/96/push-ups.png</icon>
+           <icon>https://img.icons8.com/color/96/pushups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Finger-Push-up.gif</animation>
            <time>45</time>
            <metValue>5.5</metValue>
@@ -3381,7 +3381,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=QLSq3t6Ceds</video>
-           <icon>https://img.icons8.com/color/96/push-ups.png</icon>
+           <icon>https://img.icons8.com/color/96/pushups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Chest-Tap-Push-up.gif</animation>
            <time>45</time>
            <metValue>5.5</metValue>
@@ -3413,7 +3413,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=eZNvTorsU6I</video>
-           <icon>https://img.icons8.com/color/96/push-ups.png</icon>
+           <icon>https://img.icons8.com/color/96/pushups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Archer-Push-Up.gif</animation>
            <time>45</time>
            <metValue>5.5</metValue>
@@ -3446,7 +3446,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=BkUBaim49Sk</video>
-           <icon>https://img.icons8.com/color/96/push-ups.png</icon>
+           <icon>https://img.icons8.com/color/96/pushups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/One-Leg-Push-Up.gif</animation>
            <time>45</time>
            <metValue>5.5</metValue>
@@ -3478,7 +3478,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=LAZyyFEW-F0</video>
-           <icon>https://img.icons8.com/color/96/push-ups.png</icon>
+           <icon>https://img.icons8.com/color/96/pushups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Cobra-Push-up.gif</animation>
            <time>60</time>
            <metValue>2.2</metValue>
@@ -3511,7 +3511,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=StCOnB6qHaY</video>
-           <icon>https://img.icons8.com/color/96/push-ups.png</icon>
+           <icon>https://img.icons8.com/color/96/pushups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Shoulder-Tap-Push-up.gif</animation>
            <time>45</time>
            <metValue>5.5</metValue>
@@ -3543,7 +3543,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=9FhmIxfcmAU</video>
-           <icon>https://img.icons8.com/color/96/push-ups.png</icon>
+           <icon>https://img.icons8.com/color/96/pushups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Single-Arm-Raise-Push-up.gif</animation>
            <time>45</time>
            <metValue>5.5</metValue>
@@ -3575,7 +3575,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=dcV-ATSeryA</video>
-           <icon>https://img.icons8.com/color/96/push-ups.png</icon>
+           <icon>https://img.icons8.com/color/96/pushups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Decline-Push-Up.gif</animation>
            <time>45</time>
            <metValue>5.5</metValue>
@@ -3609,7 +3609,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=JAsDbxTGYRU</video>
-           <icon>https://img.icons8.com/color/96/scapula.png</icon>
+           <icon>https://img.icons8.com/color/96/shoulders.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Scapular-Protraction-and-Retraction.gif</animation>
            <time>45</time>
            <metValue>5.5</metValue>
@@ -3643,7 +3643,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=waAZ7cc9GPA</video>
-           <icon>https://img.icons8.com/color/96/push-ups.png</icon>
+           <icon>https://img.icons8.com/color/96/pushups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Elbow-Reverse-Push-Up.gif</animation>
            <time>45</time>
            <metValue>5.5</metValue>
@@ -3948,7 +3948,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=_gtvBncy3Gs</video>
-           <icon>https://img.icons8.com/color/96/push-ups.png</icon>
+           <icon>https://img.icons8.com/color/96/pushups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Narrow-Grip-Wall-Push-Up.gif</animation>
            <time>45</time>
            <metValue>5.5</metValue>
@@ -4014,7 +4014,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=HcWr8HWoUas</video>
-           <icon>https://img.icons8.com/color/96/push-ups.png</icon>
+           <icon>https://img.icons8.com/color/96/pushups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Wall-Push-ups.gif</animation>
            <time>45</time>
            <metValue>5.5</metValue>
@@ -4082,7 +4082,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=uISShXBsbq8</video>
-           <icon>https://img.icons8.com/color/96/push-ups.png</icon>
+           <icon>https://img.icons8.com/color/96/pushups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Reverse-Push-up.gif</animation>
            <time>45</time>
            <metValue>5.5</metValue>
@@ -4114,7 +4114,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=7JGSh49XVHg</video>
-           <icon>https://img.icons8.com/color/96/push-ups.png</icon>
+           <icon>https://img.icons8.com/color/96/pushups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Cross-Arm-Push-up.gif</animation>
            <time>45</time>
            <metValue>5.5</metValue>
@@ -4146,7 +4146,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=UomwXCWRrM8</video>
-           <icon>https://img.icons8.com/color/96/push-ups.png</icon>
+           <icon>https://img.icons8.com/color/96/pushups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Knee-Push-Up.gif</animation>
            <time>45</time>
            <metValue>5.5</metValue>
@@ -4179,7 +4179,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=v4py4SmuZbc</video>
-           <icon>https://img.icons8.com/color/96/push-ups.png</icon>
+           <icon>https://img.icons8.com/color/96/pushups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Single-Arm-Push-up.gif</animation>
            <time>45</time>
            <metValue>5.5</metValue>
@@ -4211,7 +4211,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=3LQ8KWbQZ_0</video>
-           <icon>https://img.icons8.com/color/96/handstand.png</icon>
+           <icon>https://img.icons8.com/color/96/weightlift.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/wall-supported-handstand-push-up.gif</animation>
            <time>45</time>
            <metValue>5.5</metValue>
@@ -4243,7 +4243,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=Rk4IcHX0y2U</video>
-           <icon>https://img.icons8.com/color/96/push-ups.png</icon>
+           <icon>https://img.icons8.com/color/96/pushups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Forearm-Push-up.gif</animation>
            <time>45</time>
            <metValue>5.5</metValue>
@@ -4275,7 +4275,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=LaeCqChwAA4</video>
-           <icon>https://img.icons8.com/color/96/handstand.png</icon>
+           <icon>https://img.icons8.com/color/96/weightlift.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/kipping-handstand-push-up.gif</animation>
            <time>45</time>
            <metValue>5.5</metValue>
@@ -4307,7 +4307,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=PPTj-MW2tcs</video>
-           <icon>https://img.icons8.com/color/96/push-ups.png</icon>
+           <icon>https://img.icons8.com/color/96/pushups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Diamond-Push-up.gif</animation>
            <time>45</time>
            <metValue>5.5</metValue>
@@ -4339,7 +4339,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=Ffus6QGhO80</video>
-           <icon>https://img.icons8.com/color/96/calisthenics.png</icon>
+           <icon>https://img.icons8.com/color/96/weightlift.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Planche-Push-Up.gif</animation>
            <time>45</time>
            <metValue>5.5</metValue>
@@ -4371,7 +4371,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=qU6I0_3P5rI</video>
-           <icon>https://img.icons8.com/color/96/push-ups.png</icon>
+           <icon>https://img.icons8.com/color/96/pushups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Close-Grip-Knee-Push-up.gif</animation>
            <time>45</time>
            <metValue>5.5</metValue>
@@ -4405,7 +4405,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=TZ63httkob4</video>
-           <icon>https://img.icons8.com/color/96/calisthenics.png</icon>
+           <icon>https://img.icons8.com/color/96/weightlift.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Planche-Push-Up.gif</animation>
            <time>45</time>
            <metValue>5.5</metValue>
@@ -4437,7 +4437,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=eZNvTorsU6I</video>
-           <icon>https://img.icons8.com/color/96/push-ups.png</icon>
+           <icon>https://img.icons8.com/color/96/pushups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Archer-Push-Up.gif</animation>
            <time>45</time>
            <metValue>5.5</metValue>
@@ -4470,7 +4470,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=9FhmIxfcmAU</video>
-           <icon>https://img.icons8.com/color/96/push-ups.png</icon>
+           <icon>https://img.icons8.com/color/96/pushups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Single-Arm-Raise-Push-up.gif</animation>
            <time>45</time>
            <metValue>5.5</metValue>
@@ -4502,7 +4502,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=yFiNw9EsJfI</video>
-           <icon>https://img.icons8.com/color/96/abs.png</icon>
+           <icon>https://img.icons8.com/color/96/sit-ups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Leg-Raise-Dragon-Flag.gif</animation>
            <time>45</time>
            <metValue>4.0</metValue>
@@ -4535,7 +4535,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=t-3HyduZf1w</video>
-           <icon>https://img.icons8.com/color/96/abs.png</icon>
+           <icon>https://img.icons8.com/color/96/sit-ups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Cross-Crunch.gif</animation>
            <time>45</time>
            <metValue>4.0</metValue>
@@ -4569,7 +4569,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=gB9bRfuk8no</video>
-           <icon>https://img.icons8.com/color/96/abs.png</icon>
+           <icon>https://img.icons8.com/color/96/sit-ups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Alternate-Leg-Raises.gif</animation>
            <time>45</time>
            <metValue>4.0</metValue>
@@ -4603,7 +4603,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=eeJ_CYqSoT4</video>
-           <icon>https://img.icons8.com/color/96/abs.png</icon>
+           <icon>https://img.icons8.com/color/96/sit-ups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Crunch.gif</animation>
            <time>45</time>
            <metValue>4.0</metValue>
@@ -4637,7 +4637,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=cnyTQDSE884</video>
-           <icon>https://img.icons8.com/color/96/abs.png</icon>
+           <icon>https://img.icons8.com/color/96/sit-ups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Mountain-climber.gif</animation>
            <time>45</time>
            <metValue>4.0</metValue>
@@ -4671,7 +4671,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=cFDS2S6Vqis</video>
-           <icon>https://img.icons8.com/color/96/abs.png</icon>
+           <icon>https://img.icons8.com/color/96/sit-ups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Bicycle-Crunch.gif</animation>
            <time>45</time>
            <metValue>4.0</metValue>
@@ -4705,7 +4705,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=7CnF1jqHVM8</video>
-           <icon>https://img.icons8.com/color/96/abs.png</icon>
+           <icon>https://img.icons8.com/color/96/sit-ups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Lying-Scissor-Kick.gif</animation>
            <time>45</time>
            <metValue>4.0</metValue>
@@ -4739,7 +4739,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=PpZxg66ftYc</video>
-           <icon>https://img.icons8.com/color/96/abs.png</icon>
+           <icon>https://img.icons8.com/color/96/sit-ups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Lying-Leg-Raise.gif</animation>
            <time>45</time>
            <metValue>4.0</metValue>
@@ -4773,7 +4773,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=pVoPHu3QrQk</video>
-           <icon>https://img.icons8.com/color/96/abs.png</icon>
+           <icon>https://img.icons8.com/color/96/sit-ups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Oblique-Floor-Crunches.gif</animation>
            <time>45</time>
            <metValue>4.0</metValue>
@@ -4807,7 +4807,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=oc-07K584Rg</video>
-           <icon>https://img.icons8.com/color/96/abs.png</icon>
+           <icon>https://img.icons8.com/color/96/sit-ups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/T-Cross-Sit-up.gif</animation>
            <time>45</time>
            <metValue>4.0</metValue>
@@ -4841,7 +4841,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=o4GKiEoYClI</video>
-           <icon>https://img.icons8.com/color/96/abs.png</icon>
+           <icon>https://img.icons8.com/color/96/sit-ups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Dead-Bug.gif</animation>
            <time>45</time>
            <metValue>4.0</metValue>
@@ -4875,7 +4875,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=eX9vjAsdWvY</video>
-           <icon>https://img.icons8.com/color/96/abs.png</icon>
+           <icon>https://img.icons8.com/color/96/sit-ups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Reverse-Crunch-1.gif</animation>
            <time>45</time>
            <metValue>4.0</metValue>
@@ -4909,7 +4909,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=3MNj7LrRX3U</video>
-           <icon>https://img.icons8.com/color/96/abs.png</icon>
+           <icon>https://img.icons8.com/color/96/sit-ups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Heel-Touch.gif</animation>
            <time>45</time>
            <metValue>4.0</metValue>
@@ -4943,7 +4943,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=jQacjzEN2RA</video>
-           <icon>https://img.icons8.com/color/96/abs.png</icon>
+           <icon>https://img.icons8.com/color/96/sit-ups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Standing-Rotation.gif</animation>
            <time>60</time>
            <metValue>2.2</metValue>
@@ -5011,7 +5011,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=eS0jgbRepBs</video>
-           <icon>https://img.icons8.com/color/96/abs.png</icon>
+           <icon>https://img.icons8.com/color/96/sit-ups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Crunch-With-Leg-Raise.gif</animation>
            <time>45</time>
            <metValue>4.0</metValue>
@@ -5045,7 +5045,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=eFsueLwqKg0</video>
-           <icon>https://img.icons8.com/color/96/abs.png</icon>
+           <icon>https://img.icons8.com/color/96/sit-ups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Alternate-Lying-Floor-Leg-Raise.gif</animation>
            <time>45</time>
            <metValue>4.0</metValue>
@@ -5079,7 +5079,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=O1JNCG0P0AY</video>
-           <icon>https://img.icons8.com/color/96/abs.png</icon>
+           <icon>https://img.icons8.com/color/96/sit-ups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Seated-Side-Crunches.gif</animation>
            <time>45</time>
            <metValue>4.0</metValue>
@@ -5147,7 +5147,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=-2iy9OwYA_M</video>
-           <icon>https://img.icons8.com/color/96/abs.png</icon>
+           <icon>https://img.icons8.com/color/96/sit-ups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Front-to-Side-Plank.gif</animation>
            <time>45</time>
            <metValue>4.0</metValue>
@@ -5181,7 +5181,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=mJ51zqHCoYA</video>
-           <icon>https://img.icons8.com/color/96/abs.png</icon>
+           <icon>https://img.icons8.com/color/96/sit-ups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Tuck-Crunch.gif</animation>
            <time>45</time>
            <metValue>4.0</metValue>
@@ -5215,7 +5215,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=pxCW1HHYDJ4</video>
-           <icon>https://img.icons8.com/color/96/abs.png</icon>
+           <icon>https://img.icons8.com/color/96/sit-ups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Spider-Plank.gif</animation>
            <time>45</time>
            <metValue>4.0</metValue>
@@ -5249,7 +5249,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=sk5U04gNFeE</video>
-           <icon>https://img.icons8.com/color/96/abs.png</icon>
+           <icon>https://img.icons8.com/color/96/sit-ups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Crab-Twist-Toe-Touch.gif</animation>
            <time>60</time>
            <metValue>2.2</metValue>
@@ -5283,7 +5283,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=6q8AWc8ZI28</video>
-           <icon>https://img.icons8.com/color/96/abs.png</icon>
+           <icon>https://img.icons8.com/color/96/sit-ups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Quarter-Sit-up.gif</animation>
            <time>45</time>
            <metValue>4.0</metValue>
@@ -5317,7 +5317,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=aK8Rm_tv3WM</video>
-           <icon>https://img.icons8.com/color/96/abs.png</icon>
+           <icon>https://img.icons8.com/color/96/sit-ups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Lying-Knee-Raise.gif</animation>
            <time>45</time>
            <metValue>4.0</metValue>
@@ -5351,7 +5351,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=NGRKFMKhF8s</video>
-           <icon>https://img.icons8.com/color/96/abs.png</icon>
+           <icon>https://img.icons8.com/color/96/sit-ups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Floor-Crunch.gif</animation>
            <time>45</time>
            <metValue>4.0</metValue>
@@ -5385,7 +5385,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=q37j_H0g5BY</video>
-           <icon>https://img.icons8.com/color/96/abs.png</icon>
+           <icon>https://img.icons8.com/color/96/sit-ups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Reverse-plank.gif</animation>
            <time>45</time>
            <metValue>4.0</metValue>
@@ -5419,7 +5419,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=S_7BLg36hsY</video>
-           <icon>https://img.icons8.com/color/96/abs.png</icon>
+           <icon>https://img.icons8.com/color/96/sit-ups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Teaser-Pilates.gif</animation>
            <time>45</time>
            <metValue>4.0</metValue>
@@ -5453,7 +5453,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=pW9AdKmuTl0</video>
-           <icon>https://img.icons8.com/color/96/abs.png</icon>
+           <icon>https://img.icons8.com/color/96/sit-ups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Seated-Oblique-Twist.gif</animation>
            <time>60</time>
            <metValue>2.2</metValue>
@@ -5487,7 +5487,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=4_Cxs_egDqk</video>
-           <icon>https://img.icons8.com/color/96/abs.png</icon>
+           <icon>https://img.icons8.com/color/96/sit-ups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Side-Bridge.gif</animation>
            <time>45</time>
            <metValue>4.0</metValue>
@@ -5521,7 +5521,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=dkz0Q3OqyX4</video>
-           <icon>https://img.icons8.com/color/96/abs.png</icon>
+           <icon>https://img.icons8.com/color/96/sit-ups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Plank-with-Arm-and-Leg-Lift.gif</animation>
            <time>45</time>
            <metValue>4.0</metValue>
@@ -5555,7 +5555,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=L2ViCgCZlmo</video>
-           <icon>https://img.icons8.com/color/96/abs.png</icon>
+           <icon>https://img.icons8.com/color/96/sit-ups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Bent-Over-Twist.gif</animation>
            <time>60</time>
            <metValue>2.2</metValue>
@@ -5589,7 +5589,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=Jb5_jIiEl8E</video>
-           <icon>https://img.icons8.com/color/96/abs.png</icon>
+           <icon>https://img.icons8.com/color/96/sit-ups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/L-Sit.gif</animation>
            <time>45</time>
            <metValue>4.0</metValue>
@@ -5622,7 +5622,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=m9zNTpbVrRg</video>
-           <icon>https://img.icons8.com/color/96/abs.png</icon>
+           <icon>https://img.icons8.com/color/96/sit-ups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/High-Knee-Squat.gif</animation>
            <time>45</time>
            <metValue>5.5</metValue>
@@ -5656,7 +5656,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=JllPPcD4tVo</video>
-           <icon>https://img.icons8.com/color/96/abs.png</icon>
+           <icon>https://img.icons8.com/color/96/sit-ups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Front-Plank-with-Arm-Lift.gif</animation>
            <time>45</time>
            <metValue>4.0</metValue>
@@ -5724,7 +5724,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=bdi9psw__4g</video>
-           <icon>https://img.icons8.com/color/96/abs.png</icon>
+           <icon>https://img.icons8.com/color/96/sit-ups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Boat-Pose-Stretch.gif</animation>
            <time>60</time>
            <metValue>2.2</metValue>
@@ -5758,7 +5758,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=-q1XGQ2VMUU</video>
-           <icon>https://img.icons8.com/color/96/abs.png</icon>
+           <icon>https://img.icons8.com/color/96/sit-ups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Inchworm.gif</animation>
            <time>45</time>
            <metValue>4.0</metValue>
@@ -5792,7 +5792,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=dkz0Q3OqyX4</video>
-           <icon>https://img.icons8.com/color/96/abs.png</icon>
+           <icon>https://img.icons8.com/color/96/sit-ups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Front-Plank-With-Arm-And-Leg-Lift.gif</animation>
            <time>45</time>
            <metValue>4.0</metValue>
@@ -5826,7 +5826,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=HRWlyfyqGEg</video>
-           <icon>https://img.icons8.com/color/96/abs.png</icon>
+           <icon>https://img.icons8.com/color/96/sit-ups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/frog-crunch.gif</animation>
            <time>45</time>
            <metValue>4.0</metValue>
@@ -5860,7 +5860,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=0gvMFeQs7JA</video>
-           <icon>https://img.icons8.com/color/96/abs.png</icon>
+           <icon>https://img.icons8.com/color/96/sit-ups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Lying-Upper-Body-Rotation.gif</animation>
            <time>60</time>
            <metValue>2.2</metValue>
@@ -5894,7 +5894,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=bCE0s5PnsHM</video>
-           <icon>https://img.icons8.com/color/96/abs.png</icon>
+           <icon>https://img.icons8.com/color/96/sit-ups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Bicycle-Twisting-Crunch.gif</animation>
            <time>60</time>
            <metValue>2.2</metValue>
@@ -5962,7 +5962,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=P9RM_KwhgnM</video>
-           <icon>https://img.icons8.com/color/96/abs.png</icon>
+           <icon>https://img.icons8.com/color/96/sit-ups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Dead-Bug.gif</animation>
            <time>45</time>
            <metValue>4.0</metValue>
@@ -5996,7 +5996,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=V66zsxnJJCo</video>
-           <icon>https://img.icons8.com/color/96/abs.png</icon>
+           <icon>https://img.icons8.com/color/96/sit-ups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/4-Point-Tummy-Vacuum-Exercise.gif</animation>
            <time>45</time>
            <metValue>4.0</metValue>
@@ -6030,7 +6030,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=s6cZACsbIFw</video>
-           <icon>https://img.icons8.com/color/96/abs.png</icon>
+           <icon>https://img.icons8.com/color/96/sit-ups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Seated-Flutter-Kick.gif</animation>
            <time>45</time>
            <metValue>4.0</metValue>
@@ -6064,7 +6064,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=lLDa0X3OCFk</video>
-           <icon>https://img.icons8.com/color/96/abs.png</icon>
+           <icon>https://img.icons8.com/color/96/sit-ups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Bodyweight-Kneeling-Sissy-Squat.gif</animation>
            <time>45</time>
            <metValue>5.5</metValue>
@@ -6166,7 +6166,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=3V_tdAcOmaY</video>
-           <icon>https://img.icons8.com/color/96/abs.png</icon>
+           <icon>https://img.icons8.com/color/96/sit-ups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Side-Plank-Oblique-Crunch.gif</animation>
            <time>45</time>
            <metValue>4.0</metValue>
@@ -6200,7 +6200,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=WnNF5_MYRtw</video>
-           <icon>https://img.icons8.com/color/96/abs.png</icon>
+           <icon>https://img.icons8.com/color/96/sit-ups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Side-Bent.gif</animation>
            <time>45</time>
            <metValue>4.0</metValue>
@@ -6234,7 +6234,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=9aZouqC6sEI</video>
-           <icon>https://img.icons8.com/color/96/abs.png</icon>
+           <icon>https://img.icons8.com/color/96/sit-ups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Leg-Scissors.gif</animation>
            <time>45</time>
            <metValue>4.0</metValue>
@@ -6268,7 +6268,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=J_2ImNPjxtc</video>
-           <icon>https://img.icons8.com/color/96/abs.png</icon>
+           <icon>https://img.icons8.com/color/96/sit-ups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Abdominal-bracing-exercise-386x386.png</animation>
            <time>45</time>
            <metValue>4.0</metValue>
@@ -6302,7 +6302,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=yBW8A68pb0s</video>
-           <icon>https://img.icons8.com/color/96/abs.png</icon>
+           <icon>https://img.icons8.com/color/96/sit-ups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Lying-Toe-Touches.gif</animation>
            <time>45</time>
            <metValue>4.0</metValue>
@@ -6336,7 +6336,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=7EyrqlxSG78</video>
-           <icon>https://img.icons8.com/color/96/abs.png</icon>
+           <icon>https://img.icons8.com/color/96/sit-ups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Side-Bridge-Hip-Abduction.gif</animation>
            <time>45</time>
            <metValue>4.0</metValue>
@@ -6370,7 +6370,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=QF7tUyKNMM0</video>
-           <icon>https://img.icons8.com/color/96/abs.png</icon>
+           <icon>https://img.icons8.com/color/96/sit-ups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Side-Plank-Leg-Raises.gif</animation>
            <time>45</time>
            <metValue>4.0</metValue>
@@ -6404,7 +6404,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=bVqw2uNGMww</video>
-           <icon>https://img.icons8.com/color/96/abs.png</icon>
+           <icon>https://img.icons8.com/color/96/sit-ups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Reverse-Plank-Kicks.gif</animation>
            <time>45</time>
            <metValue>4.0</metValue>
@@ -6438,7 +6438,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=ZxjEdqiRWRs</video>
-           <icon>https://img.icons8.com/color/96/abs.png</icon>
+           <icon>https://img.icons8.com/color/96/sit-ups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Pike-to-Cobra.gif</animation>
            <time>45</time>
            <metValue>5.5</metValue>
@@ -6472,7 +6472,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=M1LgdyUDLsc</video>
-           <icon>https://img.icons8.com/color/96/abs.png</icon>
+           <icon>https://img.icons8.com/color/96/sit-ups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Bear-Crawl.gif</animation>
            <time>45</time>
            <metValue>4.0</metValue>
@@ -6506,7 +6506,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=U_UQZWt55ZM</video>
-           <icon>https://img.icons8.com/color/96/abs.png</icon>
+           <icon>https://img.icons8.com/color/96/sit-ups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/High-Knee-Skips_Cardio.gif</animation>
            <time>45</time>
            <metValue>4.0</metValue>
@@ -6540,7 +6540,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=u8xI8a8VJzM</video>
-           <icon>https://img.icons8.com/color/96/abs.png</icon>
+           <icon>https://img.icons8.com/color/96/sit-ups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Double-Crunches.gif</animation>
            <time>45</time>
            <metValue>4.0</metValue>
@@ -6574,7 +6574,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=V66PG4vHmow</video>
-           <icon>https://img.icons8.com/color/96/abs.png</icon>
+           <icon>https://img.icons8.com/color/96/sit-ups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Toe-Reaches.gif</animation>
            <time>45</time>
            <metValue>4.0</metValue>
@@ -6608,7 +6608,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=swOyWKk7Oko</video>
-           <icon>https://img.icons8.com/color/96/abs.png</icon>
+           <icon>https://img.icons8.com/color/96/sit-ups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Sit-ups.gif</animation>
            <time>45</time>
            <metValue>4.0</metValue>
@@ -6642,7 +6642,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=SYfo1o0bkbM</video>
-           <icon>https://img.icons8.com/color/96/abs.png</icon>
+           <icon>https://img.icons8.com/color/96/sit-ups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Plank-Leg-Lift.gif</animation>
            <time>45</time>
            <metValue>4.0</metValue>
@@ -6676,7 +6676,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=IC4ttf_aw4M</video>
-           <icon>https://img.icons8.com/color/96/abs.png</icon>
+           <icon>https://img.icons8.com/color/96/sit-ups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/PLANK-KNEE-TO-ELBOW.gif</animation>
            <time>45</time>
            <metValue>4.0</metValue>
@@ -6710,7 +6710,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=wkD8rjkodUI</video>
-           <icon>https://img.icons8.com/color/96/abs.png</icon>
+           <icon>https://img.icons8.com/color/96/sit-ups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Russian-Twist.gif</animation>
            <time>60</time>
            <metValue>2.2</metValue>
@@ -6744,7 +6744,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=A1s-AytHIF0</video>
-           <icon>https://img.icons8.com/color/96/abs.png</icon>
+           <icon>https://img.icons8.com/color/96/sit-ups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Leg-Pull-In-Knee-ups.gif</animation>
            <time>45</time>
            <metValue>4.0</metValue>
@@ -6778,7 +6778,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=OUgsJ8-Vi0E</video>
-           <icon>https://img.icons8.com/color/96/abs.png</icon>
+           <icon>https://img.icons8.com/color/96/sit-ups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Glute-Bridge-.gif</animation>
            <time>45</time>
            <metValue>4.0</metValue>
@@ -6812,7 +6812,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=hf00_b2sRdc</video>
-           <icon>https://img.icons8.com/color/96/abs.png</icon>
+           <icon>https://img.icons8.com/color/96/sit-ups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/HollowHold-360x360.png</animation>
            <time>60</time>
            <metValue>2.2</metValue>
@@ -6846,7 +6846,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=GxKoSEkmRC8</video>
-           <icon>https://img.icons8.com/color/96/abs.png</icon>
+           <icon>https://img.icons8.com/color/96/sit-ups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Long-Arm-Crunch.gif</animation>
            <time>45</time>
            <metValue>4.0</metValue>
@@ -6880,7 +6880,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=lTBVRnAdTDs</video>
-           <icon>https://img.icons8.com/color/96/abs.png</icon>
+           <icon>https://img.icons8.com/color/96/sit-ups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Half-Wipers.gif</animation>
            <time>45</time>
            <metValue>4.0</metValue>
@@ -6913,7 +6913,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=T8RAKF1sorE</video>
-           <icon>https://img.icons8.com/color/96/abs.png</icon>
+           <icon>https://img.icons8.com/color/96/sit-ups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Jackknife-Sit-ups.gif</animation>
            <time>45</time>
            <metValue>4.0</metValue>
@@ -6947,7 +6947,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=bo-1Zc7ZItQ</video>
-           <icon>https://img.icons8.com/color/96/abs.png</icon>
+           <icon>https://img.icons8.com/color/96/sit-ups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Flutter-Kicks.gif</animation>
            <time>45</time>
            <metValue>4.0</metValue>
@@ -6981,7 +6981,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=Vko-SJok-fk</video>
-           <icon>https://img.icons8.com/color/96/abs.png</icon>
+           <icon>https://img.icons8.com/color/96/sit-ups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/standing-side-bend.gif</animation>
            <time>45</time>
            <metValue>5.5</metValue>
@@ -7015,7 +7015,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=CsEhVUluNuc</video>
-           <icon>https://img.icons8.com/color/96/abs.png</icon>
+           <icon>https://img.icons8.com/color/96/sit-ups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Side-Plank-Knee-to-Elbow-.gif</animation>
            <time>45</time>
            <metValue>4.0</metValue>
@@ -7049,7 +7049,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=TMp6cr2oV74</video>
-           <icon>https://img.icons8.com/color/96/abs.png</icon>
+           <icon>https://img.icons8.com/color/96/sit-ups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Bodyweight-Skull-Crushers.gif</animation>
            <time>45</time>
            <metValue>4.0</metValue>
@@ -7082,7 +7082,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=N-bcVzpFE7s</video>
-           <icon>https://img.icons8.com/color/96/abs.png</icon>
+           <icon>https://img.icons8.com/color/96/sit-ups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Half-Cross-Crunch.gif</animation>
            <time>45</time>
            <metValue>4.0</metValue>
@@ -7116,7 +7116,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=XbHWsIYA_ps</video>
-           <icon>https://img.icons8.com/color/96/abs.png</icon>
+           <icon>https://img.icons8.com/color/96/sit-ups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Butterfly-Sit-up.gif</animation>
            <time>45</time>
            <metValue>4.0</metValue>
@@ -7150,7 +7150,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=HO_E8D-4MR8</video>
-           <icon>https://img.icons8.com/color/96/abs.png</icon>
+           <icon>https://img.icons8.com/color/96/sit-ups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/push-up-with-rotation.gif</animation>
            <time>60</time>
            <metValue>2.2</metValue>
@@ -7182,7 +7182,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=OMc5f_JUDUU</video>
-           <icon>https://img.icons8.com/color/96/abs.png</icon>
+           <icon>https://img.icons8.com/color/96/sit-ups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Side-Plank-Rotation.gif</animation>
            <time>60</time>
            <metValue>2.2</metValue>
@@ -7216,7 +7216,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=QRibEr6If38</video>
-           <icon>https://img.icons8.com/color/96/abs.png</icon>
+           <icon>https://img.icons8.com/color/96/sit-ups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Prone-Abdominal-Hollowing-360x360.png</animation>
            <time>45</time>
            <metValue>4.0</metValue>
@@ -7250,7 +7250,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=uSx5yqkP3Lw</video>
-           <icon>https://img.icons8.com/color/96/abs.png</icon>
+           <icon>https://img.icons8.com/color/96/sit-ups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Hell-Slide.gif</animation>
            <time>45</time>
            <metValue>4.0</metValue>
@@ -7317,7 +7317,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=INdCOr0c_LI</video>
-           <icon>https://img.icons8.com/color/96/abs.png</icon>
+           <icon>https://img.icons8.com/color/96/sit-ups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Side-Lying-Feet-Raise.gif</animation>
            <time>45</time>
            <metValue>4.0</metValue>
@@ -7385,7 +7385,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=y8gBMe3BIZo</video>
-           <icon>https://img.icons8.com/color/96/abs.png</icon>
+           <icon>https://img.icons8.com/color/96/sit-ups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Plank-Jacks-Extended-Leg.gif</animation>
            <time>45</time>
            <metValue>4.0</metValue>
@@ -7419,7 +7419,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=SVtg-1loH4c</video>
-           <icon>https://img.icons8.com/color/96/calf-muscle.png</icon>
+           <icon>https://img.icons8.com/color/96/leg.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Standing-Calf-Raise.gif</animation>
            <time>45</time>
            <metValue>4.0</metValue>
@@ -7453,7 +7453,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=ElcvJ0kjt6c</video>
-           <icon>https://img.icons8.com/color/96/calf-muscle.png</icon>
+           <icon>https://img.icons8.com/color/96/leg.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Single-Leg-Calf-Raises.gif</animation>
            <time>45</time>
            <metValue>4.0</metValue>
@@ -7487,7 +7487,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=0MO5VS0iPoQ</video>
-           <icon>https://img.icons8.com/color/96/calf-muscle.png</icon>
+           <icon>https://img.icons8.com/color/96/leg.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Donkey-Calf-Raise.gif</animation>
            <time>45</time>
            <metValue>4.0</metValue>
@@ -7555,7 +7555,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=3POij21gCSY</video>
-           <icon>https://img.icons8.com/color/96/calf-muscle.png</icon>
+           <icon>https://img.icons8.com/color/96/leg.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Squat-Hold-Calf-Raise.gif</animation>
            <time>60</time>
            <metValue>2.2</metValue>
@@ -8031,7 +8031,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=X52ipnhECZY</video>
-           <icon>https://img.icons8.com/color/96/calf-muscle.png</icon>
+           <icon>https://img.icons8.com/color/96/leg.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Single-Leg-Donkey-Calf-Raise.gif</animation>
            <time>45</time>
            <metValue>4.0</metValue>
@@ -8811,7 +8811,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=EvT7cXCeGW4</video>
-           <icon>https://img.icons8.com/color/96/lunge.png</icon>
+           <icon>https://img.icons8.com/color/96/leg.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/curtsy-lunge.gif</animation>
            <time>45</time>
            <metValue>5.5</metValue>
@@ -8845,7 +8845,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=URTR2izaWFc</video>
-           <icon>https://img.icons8.com/color/96/agility-ladder.png</icon>
+           <icon>https://img.icons8.com/color/96/running.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/5-Dot-drills-agility-exercise.gif</animation>
            <time>45</time>
            <metValue>5.5</metValue>
@@ -8913,7 +8913,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=O1bM80he2UY</video>
-           <icon>https://img.icons8.com/color/96/lunge.png</icon>
+           <icon>https://img.icons8.com/color/96/leg.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Static-Lunge.gif</animation>
            <time>45</time>
            <metValue>5.5</metValue>
@@ -8947,7 +8947,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=M-w-SjY6Di0</video>
-           <icon>https://img.icons8.com/color/96/lunge.png</icon>
+           <icon>https://img.icons8.com/color/96/leg.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/bodyweight-lunges.gif</animation>
            <time>45</time>
            <metValue>5.5</metValue>
@@ -8981,7 +8981,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=bH3mRwnAN88</video>
-           <icon>https://img.icons8.com/color/96/squat.png</icon>
+           <icon>https://img.icons8.com/color/96/leg.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Pistol-Squat.gif</animation>
            <time>45</time>
            <metValue>5.5</metValue>
@@ -9014,7 +9014,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=Jk4FmvWK6EQ</video>
-           <icon>https://img.icons8.com/color/96/squat.png</icon>
+           <icon>https://img.icons8.com/color/96/leg.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/BODYWEIGHT-SUMO-SQUAT.gif</animation>
            <time>45</time>
            <metValue>5.5</metValue>
@@ -9048,7 +9048,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=Ya7sdSAt1Hg</video>
-           <icon>https://img.icons8.com/color/96/squat.png</icon>
+           <icon>https://img.icons8.com/color/96/leg.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Hawaiian-Squat-exercise.gif</animation>
            <time>45</time>
            <metValue>5.5</metValue>
@@ -9082,7 +9082,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=BHvVGnwp3Yg</video>
-           <icon>https://img.icons8.com/color/96/lunge.png</icon>
+           <icon>https://img.icons8.com/color/96/leg.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Side-Lunge-Stretch.gif</animation>
            <time>45</time>
            <metValue>5.5</metValue>
@@ -9116,7 +9116,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=BKLu7H5bMJI</video>
-           <icon>https://img.icons8.com/color/96/plyometrics.png</icon>
+           <icon>https://img.icons8.com/color/96/running.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Zig-Zag-Hops-Plyometric.gif</animation>
            <time>30</time>
            <metValue>9.0</metValue>
@@ -9150,7 +9150,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=n_xLyzPEX7A</video>
-           <icon>https://img.icons8.com/color/96/squat.png</icon>
+           <icon>https://img.icons8.com/color/96/leg.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Bodyweight-Squat.gif</animation>
            <time>45</time>
            <metValue>5.5</metValue>
@@ -9286,7 +9286,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=gtwHXcrZ7nI</video>
-           <icon>https://img.icons8.com/color/96/agility-ladder.png</icon>
+           <icon>https://img.icons8.com/color/96/running.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Lateral-Speed-Step.gif</animation>
            <time>45</time>
            <metValue>5.5</metValue>
@@ -9354,7 +9354,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=q07aqZxPMMM</video>
-           <icon>https://img.icons8.com/color/96/lunge.png</icon>
+           <icon>https://img.icons8.com/color/96/leg.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Reverse-Lunge-Knee.gif</animation>
            <time>45</time>
            <metValue>5.5</metValue>
@@ -9422,7 +9422,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=Qmj9i5ESWh8</video>
-           <icon>https://img.icons8.com/color/96/lunge.png</icon>
+           <icon>https://img.icons8.com/color/96/leg.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Curtsey-Squat.gif</animation>
            <time>45</time>
            <metValue>5.5</metValue>
@@ -9490,7 +9490,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=k0zYhGaRgZ0</video>
-           <icon>https://img.icons8.com/color/96/plyometrics.png</icon>
+           <icon>https://img.icons8.com/color/96/running.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Split-Squat.gif</animation>
            <time>30</time>
            <metValue>9.0</metValue>
@@ -9524,7 +9524,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=DAUb0U2RwPY</video>
-           <icon>https://img.icons8.com/color/96/squat.png</icon>
+           <icon>https://img.icons8.com/color/96/leg.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Cossack-Squat.gif</animation>
            <time>45</time>
            <metValue>5.5</metValue>
@@ -9558,7 +9558,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=O1JNCG0P0AY</video>
-           <icon>https://img.icons8.com/color/96/abs.png</icon>
+           <icon>https://img.icons8.com/color/96/sit-ups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Seated-Side-Crunches.gif</animation>
            <time>45</time>
            <metValue>4.0</metValue>
@@ -9626,7 +9626,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=mVkWUycyEBI</video>
-           <icon>https://img.icons8.com/color/96/plyometrics.png</icon>
+           <icon>https://img.icons8.com/color/96/running.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Backward-Jumping.gif</animation>
            <time>30</time>
            <metValue>9.0</metValue>
@@ -9660,7 +9660,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=uLVt6u15L98</video>
-           <icon>https://img.icons8.com/color/96/cardio.png</icon>
+           <icon>https://img.icons8.com/color/96/running.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Jumping-jack.gif</animation>
            <time>30</time>
            <metValue>9.0</metValue>
@@ -9694,7 +9694,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=IFlGY0o3vWc</video>
-           <icon>https://img.icons8.com/color/96/plyometrics.png</icon>
+           <icon>https://img.icons8.com/color/96/running.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Single-Leg-Broad-Jump.gif</animation>
            <time>30</time>
            <metValue>9.0</metValue>
@@ -9761,7 +9761,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=36vnWAkL7ZQ</video>
-           <icon>https://img.icons8.com/color/96/plyometrics.png</icon>
+           <icon>https://img.icons8.com/color/96/running.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Jump-Squat.gif</animation>
            <time>30</time>
            <metValue>9.0</metValue>
@@ -9863,7 +9863,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=LPmjFqNlDIw</video>
-           <icon>https://img.icons8.com/color/96/lunge.png</icon>
+           <icon>https://img.icons8.com/color/96/leg.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/bodyweight-walking-lunge.gif</animation>
            <time>45</time>
            <metValue>5.5</metValue>
@@ -9897,7 +9897,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=m9zNTpbVrRg</video>
-           <icon>https://img.icons8.com/color/96/cardio.png</icon>
+           <icon>https://img.icons8.com/color/96/running.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/High-Knee-Squat.gif</animation>
            <time>45</time>
            <metValue>5.5</metValue>
@@ -9931,7 +9931,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=Ry-wqegeKlE</video>
-           <icon>https://img.icons8.com/color/96/lunge.png</icon>
+           <icon>https://img.icons8.com/color/96/leg.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/bodyweight-reverse-lunge.gif</animation>
            <time>45</time>
            <metValue>5.5</metValue>
@@ -9965,7 +9965,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=bdi9psw__4g</video>
-           <icon>https://img.icons8.com/color/96/abs.png</icon>
+           <icon>https://img.icons8.com/color/96/sit-ups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Boat-Pose-Stretch.gif</animation>
            <time>60</time>
            <metValue>2.2</metValue>
@@ -9999,7 +9999,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=RTTz6RXwDcE</video>
-           <icon>https://img.icons8.com/color/96/plyometrics.png</icon>
+           <icon>https://img.icons8.com/color/96/running.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Long-Jump-Plyometrics.gif</animation>
            <time>30</time>
            <metValue>9.0</metValue>
@@ -10271,7 +10271,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=AeQ3jtPA70Q</video>
-           <icon>https://img.icons8.com/color/96/squat.png</icon>
+           <icon>https://img.icons8.com/color/96/leg.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Duck-Walk.gif</animation>
            <time>45</time>
            <metValue>5.5</metValue>
@@ -10339,7 +10339,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=sShokB1TxjQ</video>
-           <icon>https://img.icons8.com/color/96/squat.png</icon>
+           <icon>https://img.icons8.com/color/96/leg.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Skater-Squat.gif</animation>
            <time>45</time>
            <metValue>5.5</metValue>
@@ -10372,7 +10372,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=FcQ77QxcotE</video>
-           <icon>https://img.icons8.com/color/96/squat.png</icon>
+           <icon>https://img.icons8.com/color/96/leg.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/shrimp-squats.gif</animation>
            <time>45</time>
            <metValue>5.5</metValue>
@@ -10439,7 +10439,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=lLDa0X3OCFk</video>
-           <icon>https://img.icons8.com/color/96/squat.png</icon>
+           <icon>https://img.icons8.com/color/96/leg.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Bodyweight-Kneeling-Sissy-Squat.gif</animation>
            <time>45</time>
            <metValue>5.5</metValue>
@@ -10609,7 +10609,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=7ZCp6u8mMvQ</video>
-           <icon>https://img.icons8.com/color/96/lunge.png</icon>
+           <icon>https://img.icons8.com/color/96/leg.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/ATG-Split-Squat.gif</animation>
            <time>45</time>
            <metValue>5.5</metValue>
@@ -10677,7 +10677,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=rccqGEWE46Y</video>
-           <icon>https://img.icons8.com/color/96/squat.png</icon>
+           <icon>https://img.icons8.com/color/96/leg.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Heel-Touch-Side-Kick-Squat.gif</animation>
            <time>45</time>
            <metValue>5.5</metValue>
@@ -10745,7 +10745,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=rAmqNguXyRQ</video>
-           <icon>https://img.icons8.com/color/96/plyometrics.png</icon>
+           <icon>https://img.icons8.com/color/96/running.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Kneeling-Jump-Squat.gif</animation>
            <time>30</time>
            <metValue>9.0</metValue>
@@ -10812,7 +10812,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=AYN-U5nZieY</video>
-           <icon>https://img.icons8.com/color/96/squat.png</icon>
+           <icon>https://img.icons8.com/color/96/leg.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/sissy-squat.gif</animation>
            <time>45</time>
            <metValue>5.5</metValue>
@@ -10947,7 +10947,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=m1numnKLrG8</video>
-           <icon>https://img.icons8.com/color/96/cardio.png</icon>
+           <icon>https://img.icons8.com/color/96/running.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/High-Knee-Run.gif</animation>
            <time>45</time>
            <metValue>5.5</metValue>
@@ -10981,7 +10981,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=U_UQZWt55ZM</video>
-           <icon>https://img.icons8.com/color/96/cardio.png</icon>
+           <icon>https://img.icons8.com/color/96/running.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/High-Knee-Skips_Cardio.gif</animation>
            <time>45</time>
            <metValue>4.0</metValue>
@@ -11389,7 +11389,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=URTR2izaWFc</video>
-           <icon>https://img.icons8.com/color/96/agility-ladder.png</icon>
+           <icon>https://img.icons8.com/color/96/running.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/5-Dot-drills-agility-exercise.gif</animation>
            <time>45</time>
            <metValue>5.5</metValue>
@@ -11422,7 +11422,7 @@
            <equipment>
                <item>Bodyweight</item>
            </equipment>
-           <video>https://www.youtube.com/watch?v=hi44euTzGiE</video>
+           <video>https://www.youtube.com/watch?v=m3v3PN5bvZo</video>
            <icon>https://img.icons8.com/color/96/walking.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Walking.gif</animation>
            <time>45</time>
@@ -11525,7 +11525,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=6m_fjNhRhkY</video>
-           <icon>https://img.icons8.com/color/96/sprint.png</icon>
+           <icon>https://img.icons8.com/color/96/running.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/sprint.gif</animation>
            <time>30</time>
            <metValue>9.0</metValue>
@@ -11558,7 +11558,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=G-5wuj1Ncc8</video>
-           <icon>https://img.icons8.com/color/96/abs.png</icon>
+           <icon>https://img.icons8.com/color/96/sit-ups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Elbow-To-Knee-Twists.gif</animation>
            <time>60</time>
            <metValue>2.2</metValue>
@@ -11659,7 +11659,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=cFDS2S6Vqis</video>
-           <icon>https://img.icons8.com/color/96/abs.png</icon>
+           <icon>https://img.icons8.com/color/96/sit-ups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Bicycle-Crunch.gif</animation>
            <time>45</time>
            <metValue>4.0</metValue>
@@ -11693,7 +11693,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=oc-07K584Rg</video>
-           <icon>https://img.icons8.com/color/96/abs.png</icon>
+           <icon>https://img.icons8.com/color/96/sit-ups.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/T-Cross-Sit-up.gif</animation>
            <time>45</time>
            <metValue>4.0</metValue>
@@ -11727,7 +11727,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=rz7O1FoOnqc</video>
-           <icon>https://img.icons8.com/color/96/cardio.png</icon>
+           <icon>https://img.icons8.com/color/96/running.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Split-Jacks.gif</animation>
            <time>45</time>
            <metValue>5.5</metValue>
@@ -11761,7 +11761,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=p3Rlaa6F3RM</video>
-           <icon>https://img.icons8.com/color/96/cardio.png</icon>
+           <icon>https://img.icons8.com/color/96/running.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Fast-Feet-Run.gif</animation>
            <time>45</time>
            <metValue>5.5</metValue>
@@ -11795,7 +11795,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=5ipAptoFZog</video>
-           <icon>https://img.icons8.com/color/96/cardio.png</icon>
+           <icon>https://img.icons8.com/color/96/running.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Wheel-Run.gif</animation>
            <time>45</time>
            <metValue>5.5</metValue>
@@ -11829,7 +11829,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=BKLu7H5bMJI</video>
-           <icon>https://img.icons8.com/color/96/plyometrics.png</icon>
+           <icon>https://img.icons8.com/color/96/running.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Zig-Zag-Hops-Plyometric.gif</animation>
            <time>30</time>
            <metValue>9.0</metValue>
@@ -11863,7 +11863,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=n_xLyzPEX7A</video>
-           <icon>https://img.icons8.com/color/96/squat.png</icon>
+           <icon>https://img.icons8.com/color/96/leg.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Bodyweight-Squat.gif</animation>
            <time>45</time>
            <metValue>5.5</metValue>
@@ -11897,7 +11897,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=gtwHXcrZ7nI</video>
-           <icon>https://img.icons8.com/color/96/agility-ladder.png</icon>
+           <icon>https://img.icons8.com/color/96/running.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Lateral-Speed-Step.gif</animation>
            <time>45</time>
            <metValue>5.5</metValue>
@@ -11931,7 +11931,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=Qmj9i5ESWh8</video>
-           <icon>https://img.icons8.com/color/96/lunge.png</icon>
+           <icon>https://img.icons8.com/color/96/leg.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Curtsey-Squat.gif</animation>
            <time>45</time>
            <metValue>5.5</metValue>
@@ -11965,7 +11965,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=k0zYhGaRgZ0</video>
-           <icon>https://img.icons8.com/color/96/plyometrics.png</icon>
+           <icon>https://img.icons8.com/color/96/running.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Split-Squat.gif</animation>
            <time>30</time>
            <metValue>9.0</metValue>
@@ -11999,7 +11999,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=mVkWUycyEBI</video>
-           <icon>https://img.icons8.com/color/96/plyometrics.png</icon>
+           <icon>https://img.icons8.com/color/96/running.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Backward-Jumping.gif</animation>
            <time>30</time>
            <metValue>9.0</metValue>
@@ -12033,7 +12033,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=uLVt6u15L98</video>
-           <icon>https://img.icons8.com/color/96/cardio.png</icon>
+           <icon>https://img.icons8.com/color/96/running.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Jumping-jack.gif</animation>
            <time>30</time>
            <metValue>9.0</metValue>
@@ -12067,7 +12067,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=IFlGY0o3vWc</video>
-           <icon>https://img.icons8.com/color/96/plyometrics.png</icon>
+           <icon>https://img.icons8.com/color/96/running.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Single-Leg-Broad-Jump.gif</animation>
            <time>30</time>
            <metValue>9.0</metValue>
@@ -12134,7 +12134,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=ZBC0kBlmHPw</video>
-           <icon>https://img.icons8.com/color/96/cardio.png</icon>
+           <icon>https://img.icons8.com/color/96/running.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Run-in-Place-exercise.gif</animation>
            <time>45</time>
            <metValue>5.5</metValue>
@@ -12168,7 +12168,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=36vnWAkL7ZQ</video>
-           <icon>https://img.icons8.com/color/96/plyometrics.png</icon>
+           <icon>https://img.icons8.com/color/96/running.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Jump-Squat.gif</animation>
            <time>30</time>
            <metValue>9.0</metValue>
@@ -12202,7 +12202,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=W7F7YPUTXVg</video>
-           <icon>https://img.icons8.com/color/96/cardio.png</icon>
+           <icon>https://img.icons8.com/color/96/running.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Short-Stride-Run.gif</animation>
            <time>45</time>
            <metValue>5.5</metValue>
@@ -12270,7 +12270,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=scYNGu-UV-k</video>
-           <icon>https://img.icons8.com/color/96/agility-ladder.png</icon>
+           <icon>https://img.icons8.com/color/96/running.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Side-Shuttle.gif</animation>
            <time>45</time>
            <metValue>5.5</metValue>
@@ -12304,7 +12304,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=BP-mazt-DuE</video>
-           <icon>https://img.icons8.com/color/96/plyometrics.png</icon>
+           <icon>https://img.icons8.com/color/96/running.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Tuck-Jump.gif</animation>
            <time>30</time>
            <metValue>9.0</metValue>
@@ -12337,7 +12337,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=m9zNTpbVrRg</video>
-           <icon>https://img.icons8.com/color/96/cardio.png</icon>
+           <icon>https://img.icons8.com/color/96/running.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/High-Knee-Squat.gif</animation>
            <time>45</time>
            <metValue>5.5</metValue>
@@ -12541,7 +12541,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=g1iufndPDQ0</video>
-           <icon>https://img.icons8.com/color/96/kickboxing.png</icon>
+           <icon>https://img.icons8.com/color/96/boxing.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Hook-Kick-Kickboxing-with-boxing-bag.gif</animation>
            <time>45</time>
            <metValue>5.5</metValue>
@@ -12609,7 +12609,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=ajGhSQjr0Qg</video>
-           <icon>https://img.icons8.com/color/96/lunge.png</icon>
+           <icon>https://img.icons8.com/color/96/leg.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Walking-High-Knee-Lunges.gif</animation>
            <time>45</time>
            <metValue>5.5</metValue>
@@ -12643,7 +12643,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=-8fEVSQahBM</video>
-           <icon>https://img.icons8.com/color/96/cardio.png</icon>
+           <icon>https://img.icons8.com/color/96/running.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Run-in-Place.gif</animation>
            <time>45</time>
            <metValue>5.5</metValue>
@@ -12677,7 +12677,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=n5CMaaYXSrA</video>
-           <icon>https://img.icons8.com/color/96/cardio.png</icon>
+           <icon>https://img.icons8.com/color/96/running.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Jack-Burpees.gif</animation>
            <time>30</time>
            <metValue>9.0</metValue>
@@ -12711,7 +12711,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=Sra5PppDtdE</video>
-           <icon>https://img.icons8.com/color/96/cardio.png</icon>
+           <icon>https://img.icons8.com/color/96/running.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Astride-Jumps.gif</animation>
            <time>30</time>
            <metValue>9.0</metValue>
@@ -12745,7 +12745,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=RTTz6RXwDcE</video>
-           <icon>https://img.icons8.com/color/96/plyometrics.png</icon>
+           <icon>https://img.icons8.com/color/96/running.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Long-Jump-Plyometrics.gif</animation>
            <time>30</time>
            <metValue>9.0</metValue>
@@ -12813,7 +12813,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=O7jK_hRGOpc</video>
-           <icon>https://img.icons8.com/color/96/cardio.png</icon>
+           <icon>https://img.icons8.com/color/96/running.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Ski-Step.gif</animation>
            <time>45</time>
            <metValue>5.5</metValue>
@@ -12881,7 +12881,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=D5ahLcKVxMY</video>
-           <icon>https://img.icons8.com/color/96/plyometrics.png</icon>
+           <icon>https://img.icons8.com/color/96/running.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Single-Leg-Hip-Thrust-Jump.gif</animation>
            <time>30</time>
            <metValue>9.0</metValue>
@@ -12947,7 +12947,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=n3tZ0BzDj0A</video>
-           <icon>https://img.icons8.com/color/96/plyometrics.png</icon>
+           <icon>https://img.icons8.com/color/96/running.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Squat-Tuck-Jump.gif</animation>
            <time>30</time>
            <metValue>9.0</metValue>
@@ -12980,7 +12980,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=-h3H77c8qIg</video>
-           <icon>https://img.icons8.com/color/96/agility-ladder.png</icon>
+           <icon>https://img.icons8.com/color/96/running.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/1-2-Stick-Drill-Plyometrics.gif</animation>
            <time>45</time>
            <metValue>5.5</metValue>
@@ -13013,7 +13013,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=M1LgdyUDLsc</video>
-           <icon>https://img.icons8.com/color/96/full-body.png</icon>
+           <icon>https://img.icons8.com/color/96/weightlift.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Bear-Crawl.gif</animation>
            <time>45</time>
            <metValue>4.0</metValue>
@@ -13047,7 +13047,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=m1numnKLrG8</video>
-           <icon>https://img.icons8.com/color/96/cardio.png</icon>
+           <icon>https://img.icons8.com/color/96/running.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/High-Knee-Run.gif</animation>
            <time>45</time>
            <metValue>5.5</metValue>
@@ -13081,7 +13081,7 @@
                <item>Bodyweight</item>
            </equipment>
            <video>https://www.youtube.com/watch?v=U_UQZWt55ZM</video>
-           <icon>https://img.icons8.com/color/96/cardio.png</icon>
+           <icon>https://img.icons8.com/color/96/running.png</icon>
            <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/High-Knee-Skips_Cardio.gif</animation>
            <time>45</time>
            <metValue>4.0</metValue>

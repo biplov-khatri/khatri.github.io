@@ -19595,7 +19595,7 @@
     <number>1235</number>
     <name>ボックスジャンプ 1 から 2</name>
     <bodyPart>脚</bodyPart>
-    <whatItDoes>Unilateral to bilateral jump.</whatItDoes>
+    <whatItDoes>片足踏み切りから両足着地で行う爆発的なジャンプ。</whatItDoes>
     <executionSteps>
       <step>箱の上に片足。</step>
       <step>他の人を持ち上げてジャンプします。</step>
@@ -19782,7 +19782,7 @@
     <number>1246</number>
     <name>ヒールタッチ・サイドキックスクワット</name>
     <bodyPart>脚</bodyPart>
-    <whatItDoes>Dynamic squat with side kick.</whatItDoes>
+    <whatItDoes>サイドキックを組み合わせたダイナミックなスクワット。</whatItDoes>
     <executionSteps>
       <step>低くしゃがみます。</step>
       <step>蹴る側に立ちます。</step>
@@ -19816,7 +19816,7 @@
     <number>1248</number>
     <name>横方向の脚の振り</name>
     <bodyPart>脚</bodyPart>
-    <whatItDoes>Hip abductor/adductor dynamic warm-up.</whatItDoes>
+    <whatItDoes>股関節の外転筋・内転筋をほぐす動的ウォームアップ。</whatItDoes>
     <executionSteps>
       <step>スタンドサポートはオプションです。</step>
       <step>脚を左右に振ります。</step>
@@ -19831,9 +19831,9 @@
   </exercise>
   <exercise>
     <number>1249</number>
-    <name>縞模様の散歩</name>
+    <name>バンドウォーク</name>
     <bodyPart>脚</bodyPart>
-    <whatItDoes>Lateral band walk for glute activation.</whatItDoes>
+    <whatItDoes>中臀筋を活性化する横方向のバンドウォーク。</whatItDoes>
     <executionSteps>
       <step>膝や足首にバンドを巻きます。</step>
       <step>低いスタンス。</step>
@@ -22411,7 +22411,7 @@
     <metValue>6.0</metValue>
     <estimatedDuration>45</estimatedDuration>
     <recommendedRest>90</recommendedRest>
-    <intensityScore>75</intensityScore>
+    <intensityScore>8</intensityScore>
     <whatItDoes>大臀筋の最大筋力と股関節伸展パワー、下半身後面の筋肥大を高めます。</whatItDoes>
     <executionSteps>
       <step>ベンチに背中上部を預けて床に座り、パッド付きバーベルを股関節に乗せます。</step>
