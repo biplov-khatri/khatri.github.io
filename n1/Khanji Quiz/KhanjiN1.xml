@@ -1,158 +1,670 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <khanjis>
     <option>
-        <word>曖昧,Redemption / Repayment,Enjoyment / Receiving,Pending issue,Vague / Ambiguous,Vague / Ambiguous</word>
-        <word>斡旋,Mediation / Good offices,Dependence / Basing upon,Rough going / Delay,Tightness / Impending crisis,Mediation / Good offices</word>
-        <word>圧倒,Tyranny / Arrogance,Overwhelming,Flattery / Blind following,Redundant / Verbose,Overwhelming</word>
-        <word>安易,Chaos / Confusion,Easygoing / Simplistic,Complication / Entanglement,Alienation / Estrangement,Easygoing / Simplistic</word>
-        <word>安堵,Execution / Carrying out,Negligence / Laziness,Compliance / Observance,Relief / Peace of mind,Relief / Peace of mind</word>
-        <word>異議,Objection / Dissent,Equilibrium / Balance,Dismissal / Reshuffle,Tyranny / Arrogance,Objection / Dissent</word>
-        <word>遺憾,Regrettable / Unfortunate,Collapse / Bankruptcy,Careful consideration,Comprehensive / Inclusive,Regrettable / Unfortunate</word>
-        <word>萎縮,Withering / Shrinking back,Contempt / Scorn,Ingenious / Skillful,Correction / Rectification,Withering / Shrinking back</word>
-        <word>依拠,Innovation / Reform,Contempt / Scorn,Dependence / Basing upon,Interference / Meddling,Dependence / Basing upon</word>
-        <word>逸脱,Interference / Meddling,Deviation / Departure,Universal / Omnipresent,Obedient / Docile,Deviation / Departure</word>
-        <word>一掃,Approval / Endorsement,Exaggeration,Ostentation / Showing off,Complete sweep / Eradication,Complete sweep / Eradication</word>
-        <word>一瞥,Quick glance,Compliance / Observance,Blessing / Benefit,Consideration / Allowance,Quick glance</word>
-        <word>一躍,In one leap / Suddenly,Deception / Fraud,Servile / Mean-spirited,Scheming / Plotting,In one leap / Suddenly</word>
-        <word>隠蔽,Tension / Strain,Concealment / Cover-up,Exposure / Uncovering,Pending issue,Concealment / Cover-up</word>
-        <word>陰鬱,Intervention / Lying between,Gloomy / Melancholy,Blessing / Benefit,Confrontation / Facing off,Gloomy / Melancholy</word>
-        <word>迂回,Enormous / Vast,Exclusion / Exclusivity,Scheming / Plotting,Detour,Detour</word>
-        <word>鬱憤,Obsession / Attachment,Condensation / Concentration,Pent-up resentment,Fragile / Vulnerable,Pent-up resentment</word>
-        <word>閲覧,Flattery / Blind following,Inspection / Reading,Steady / Reliable,Stagnation,Inspection / Reading</word>
-        <word>円滑,Dependence / Basing upon,Smooth / Harmonious,Decline / Decay,Complete sweep / Eradication,Smooth / Harmonious</word>
-        <word>擁護,Complicated / Troublesome,Concise / Brief,Detour,Protection / Advocacy,Protection / Advocacy</word>
-        <word>横暴,Tyranny / Arrogance,Total destruction,Deadlock / Stall,Confrontation / Facing off,Tyranny / Arrogance</word>
-        <word>謳歌,Singing the praises / Enjoying,Full command / Free use,Execution / Carrying out,Transition / Vicissitudes,Singing the praises / Enjoying</word>
-        <word>憶測,Offsetting / Canceling out,Speculation / Guesswork,Conclusion / Consequence,Suggestion / Implication,Speculation / Guesswork</word>
-        <word>穏健,In one leap / Suddenly,Moderate / Temperate,Complication / Entanglement,Overwhelming,Moderate / Temperate</word>
-        <word>恩恵,Moderate / Temperate,Easygoing / Simplistic,Blessing / Benefit,Tyranny / Arrogance,Blessing / Benefit</word>
-        <word>改竄,Dismissal / Reshuffle,Falsification / Tampering,Humble / Modest,Stagnation,Falsification / Tampering</word>
-        <word>懐疑,Complete sweep / Eradication,Compromise,Restraint / Restriction,Skepticism / Doubt,Skepticism / Doubt</word>
-        <word>壊滅,Complication / Entanglement,Total destruction,Rapid progress / Leap forward,Correction / Rectification,Total destruction</word>
-        <word>介在,Intervention / Lying between,Compliance / Observance,Hasty and sloppy,Apprehension / Misgiving,Intervention / Lying between</word>
-        <word>該当,Norm / Standard,Thoroughness,Compromise,Falling under / Corresponding to,Falling under / Corresponding to</word>
-        <word>画策,Innovation / Reform,Scheming / Plotting,Withering / Shrinking back,Moderate / Temperate,Scheming / Plotting</word>
-        <word>革新,Convergence / Subsiding,Surpassing / Outdoing,Innovation / Reform,Complicated / Troublesome,Innovation / Reform</word>
-        <word>確執,Discord / Strife,Equilibrium / Balance,Urgent / Keen / Pressing,Complication / Entanglement,Discord / Strife</word>
-        <word>過酷,Setback / Frustration,Harsh / Severe,Quick glance,Stubborn / Obstinate,Harsh / Severe</word>
-        <word>誇張,Moderate / Temperate,Exaggeration,Trite / Hackneyed / Stale,Detour,Exaggeration</word>
-        <word>緩和,Optical illusion / Misconception,Alleviation / Easing,Easygoing / Simplistic,Collapse / Bankruptcy,Alleviation / Easing</word>
-        <word>干渉,Deception / Fraud,Withdrawal / Retraction,Interference / Meddling,Detour,Interference / Meddling</word>
-        <word>簡潔,Overwhelming,Polishing text / Revision,Bringing under control,Concise / Brief,Concise / Brief</word>
-        <word>貫徹,Approval / Endorsement,Carrying through / Accomplishing,Loss of prestige / Fall,Hasty and sloppy,Carrying through / Accomplishing</word>
-        <word>頑固,Scheming / Plotting,Intervention / Lying between,Stubborn / Obstinate,Decline / Decay,Stubborn / Obstinate</word>
-        <word>危惧,Quick glance,Apprehension / Misgiving,Agreement / Coincidence,Innovation / Reform,Apprehension / Misgiving</word>
-        <word>寄与,Contribution,Concealment / Cover-up,Enjoyment / Receiving,Pending issue,Contribution</word>
-        <word>帰結,Full command / Free use,Bringing under control,Trite / Hackneyed / Stale,Conclusion / Consequence,Conclusion / Consequence</word>
-        <word>希薄,Retroactivity,Thin / Weak / Sparse,Obsession / Attachment,Firm / Solid / Strong,Thin / Weak / Sparse</word>
-        <word>規範,Norm / Standard,Discord / Strife,Relief / Peace of mind,Groping / Searching for,Norm / Standard</word>
-        <word>欺瞞,Deception / Fraud,Relief / Peace of mind,Chaos / Confusion,Threat / Menace,Deception / Fraud</word>
-        <word>糾弾,Remarkable / Conspicuous,Sincere / Earnest,Denunciation / Censure,Convergence / Subsiding,Denunciation / Censure</word>
-        <word>窮地,Predicament / Tight spot,Tightness / Impending crisis,Stubborn / Obstinate,Moderate / Temperate,Predicament / Tight spot</word>
-        <word>享受,Sincere / Earnest,Scraping together / Devising,Enjoyment / Receiving,Smooth / Harmonious,Enjoyment / Receiving</word>
-        <word>脅威,Rapid progress / Leap forward,Isolation,Threat / Menace,Enjoyment / Receiving,Threat / Menace</word>
-        <word>強固,Firm / Solid / Strong,Encouragement / Inspiration,Careful consideration,Polishing text / Revision,Firm / Solid / Strong</word>
-        <word>凝縮,Total destruction,Protection / Advocacy,Condensation / Concentration,Threat / Menace,Condensation / Concentration</word>
-        <word>均衡,Permeation / Penetration,Scheming / Plotting,Compromise,Equilibrium / Balance,Equilibrium / Balance</word>
-        <word>緊迫,Hasty and sloppy,Denunciation / Censure,Tension / Strain,Breakthrough,Tension / Strain</word>
-        <word>駆使,Full command / Free use,Speculation / Guesswork,Obedient / Docile,Restoration / Repair,Full command / Free use</word>
-        <word>屈辱,Alienation / Estrangement,Humiliation / Disgrace,Norm / Standard,Relief / Peace of mind,Humiliation / Disgrace</word>
-        <word>軽蔑,Mediation / Good offices,Contempt / Scorn,Restraint / Restriction,Blockade / Impasse,Contempt / Scorn</word>
-        <word>継承,Exposure / Uncovering,Servile / Mean-spirited,Fragile / Vulnerable,Inheritance / Succession,Inheritance / Succession</word>
-        <word>懸案,Pending issue,Falsification / Tampering,Complication / Entanglement,Inspection / Reading,Pending issue</word>
-        <word>謙虚,Regrettable / Unfortunate,Pending issue,Humble / Modest,Pessimism,Humble / Modest</word>
-        <word>顕著,Stubborn / Obstinate,Remarkable / Conspicuous,Conclusion / Consequence,Humble / Modest,Remarkable / Conspicuous</word>
-        <word>堅実,Tightness / Impending crisis,Concealment / Cover-up,Steady / Reliable,Renewal / Overhaul,Steady / Reliable</word>
-        <word>厳格,Full command / Free use,Quick glance,Firm / Solid / Strong,Strict / Rigorous,Strict / Rigorous</word>
-        <word>孤立,Isolation,Tightness / Impending crisis,Breakthrough,Discord / Strife,Isolation</word>
-        <word>固執,Trite / Hackneyed / Stale,Clinging to / Persistence,Gloomy / Melancholy,Alleviation / Easing,Clinging to / Persistence</word>
-        <word>誇示,Enormous / Vast,In one leap / Suddenly,Ostentation / Showing off,Encouragement / Inspiration,Ostentation / Showing off</word>
-        <word>枯渇,Tyranny / Arrogance,Depletion / Exhaustion,Threat / Menace,Clinging to / Persistence,Depletion / Exhaustion</word>
-        <word>鼓舞,Falsification / Tampering,Full command / Free use,Concealment / Cover-up,Encouragement / Inspiration,Encouragement / Inspiration</word>
-        <word>巧妙,Objection / Dissent,Fragile / Vulnerable,Noble / Lofty,Ingenious / Skillful,Ingenious / Skillful</word>
-        <word>高潔,Servile / Mean-spirited,Blessing / Benefit,Noble / Lofty,Obstruction / Hindrance,Noble / Lofty</word>
-        <word>拘束,Decline / Decay,Polishing text / Revision,Restraint / Restriction,Urgent / Keen / Pressing,Restraint / Restriction</word>
-        <word>更迭,Easygoing / Simplistic,Alienation / Estrangement,Offsetting / Canceling out,Dismissal / Reshuffle,Dismissal / Reshuffle</word>
-        <word>合致,Comprehensive / Inclusive,Agreement / Coincidence,Careful consideration,Postponement / Grace period,Agreement / Coincidence</word>
-        <word>混沌,In one leap / Suddenly,Chaos / Confusion,Pent-up resentment,Provisional / Tentative,Chaos / Confusion</word>
-        <word>挫折,Infringement / Violation,Bringing under control,Setback / Frustration,Scraping together / Devising,Setback / Frustration</word>
-        <word>錯覚,Optical illusion / Misconception,Total destruction,Provisional / Tentative,Cutoff / Interruption,Optical illusion / Misconception</word>
-        <word>刷新,Renewal / Overhaul,Full command / Free use,Alleviation / Easing,Drastic / Fundamental,Renewal / Overhaul</word>
-        <word>賛同,Approval / Endorsement,Trite / Hackneyed / Stale,Grand / Magnificent,Deviation / Departure,Approval / Endorsement</word>
-        <word>惨劇,Groping / Searching for,Permeation / Penetration,Tragedy / Catastrophe,Stubborn / Obstinate,Tragedy / Catastrophe</word>
-        <word>暫定,Trite / Hackneyed / Stale,Provisional / Tentative,Thoroughness,Groping / Searching for,Provisional / Tentative</word>
-        <word>示唆,Suggestion / Implication,Relief / Peace of mind,Deviation / Departure,Innovation / Reform,Suggestion / Implication</word>
-        <word>諮問,Complete sweep / Eradication,Collapse / Bankruptcy,Consultation / Inquiry,Noble / Lofty,Consultation / Inquiry</word>
-        <word>執着,Obsession / Attachment,Tyranny / Arrogance,Setback / Frustration,Comprehensive coverage,Obsession / Attachment</word>
-        <word>失墜,Loss of prestige / Fall,Polishing text / Revision,Transition / Vicissitudes,Tightness / Impending crisis,Loss of prestige / Fall</word>
-        <word>遮断,Cutoff / Interruption,Dismissal / Reshuffle,Drastic / Fundamental,Urgent / Keen / Pressing,Cutoff / Interruption</word>
-        <word>収拾,Breakthrough,Bringing under control,Comprehensive coverage,Flattery / Blind following,Bringing under control</word>
-        <word>収束,Obedient / Docile,Convergence / Subsiding,Grand / Magnificent,Ostentation / Showing off,Convergence / Subsiding</word>
-        <word>修復,Full command / Free use,Threat / Menace,Restoration / Repair,In one leap / Suddenly,Restoration / Repair</word>
-        <word>従順,Careful consideration,Clinging to / Persistence,Obedient / Docile,Prejudice / Bias,Obedient / Docile</word>
-        <word>熟考,Optical illusion / Misconception,Wiping out / Dispelling,Careful consideration,Intervention / Lying between,Careful consideration</word>
-        <word>遵守,Compliance / Observance,Restoration / Repair,Setback / Frustration,Correction / Rectification,Compliance / Observance</word>
-        <word>巡回,Flattery / Blind following,Falsification / Tampering,Cutoff / Interruption,Patrol / Making rounds,Patrol / Making rounds</word>
-        <word>償還,Redemption / Repayment,Transition / Vicissitudes,Exclusion / Exclusivity,Inheritance / Succession,Redemption / Repayment</word>
-        <word>焦燥,Execution / Carrying out,Exaggeration,Impatience / Irritation,Interference / Meddling,Impatience / Irritation</word>
-        <word>譲歩,Shifting blame,Overwhelming,Compromise,Concession / Compromise,Concession / Compromise</word>
-        <word>冗長,Innovation / Reform,Redundant / Verbose,Polishing text / Revision,Careful consideration,Redundant / Verbose</word>
-        <word>侵害,Blockade / Impasse,Tragedy / Catastrophe,Polishing text / Revision,Infringement / Violation,Infringement / Violation</word>
-        <word>浸透,Permeation / Penetration,Strict / Rigorous,Gradual progress,Interference / Meddling,Permeation / Penetration</word>
-        <word>真摯,Redundant / Verbose,Pending issue,Trite / Hackneyed / Stale,Sincere / Earnest,Sincere / Earnest</word>
-        <word>斟酌,Groping / Searching for,Discord / Strife,Consideration / Allowance,Concession / Compromise,Consideration / Allowance</word>
-        <word>迅速,Swift / Prompt,Consideration / Allowance,Ostentation / Showing off,Tension / Strain,Swift / Prompt</word>
-        <word>遂行,Cutoff / Interruption,Execution / Carrying out,Moderate / Temperate,Refutation / Rebuttal,Execution / Carrying out</word>
-        <word>衰退,Firm / Solid / Strong,Decline / Decay,Isolation,Steady / Reliable,Decline / Decay</word>
-        <word>推敲,Thin / Weak / Sparse,Polishing text / Revision,Full command / Free use,Shifting blame,Polishing text / Revision</word>
-        <word>是正,Exclusion / Exclusivity,Correction / Rectification,Withering / Shrinking back,Compromise,Correction / Rectification</word>
-        <word>脆弱,Easygoing / Simplistic,Withdrawal / Retraction,Fragile / Vulnerable,Full command / Free use,Fragile / Vulnerable</word>
-        <word>切実,Noble / Lofty,Singing the praises / Enjoying,Urgent / Keen / Pressing,Pessimism,Urgent / Keen / Pressing</word>
-        <word>拙速,Negligence / Laziness,Hasty and sloppy,Drastic / Fundamental,Deadlock / Stall,Hasty and sloppy</word>
-        <word>漸進,Thoroughness,Polishing text / Revision,Enjoyment / Receiving,Gradual progress,Gradual progress</word>
-        <word>疎外,Pending issue,Alienation / Estrangement,Collapse / Bankruptcy,Detour,Alienation / Estrangement</word>
-        <word>阻害,Complete sweep / Eradication,Obstruction / Hindrance,Pending issue,Redemption / Repayment,Obstruction / Hindrance</word>
-        <word>遡及,Retroactivity,Exposure / Uncovering,Hasty and sloppy,Shifting blame,Retroactivity</word>
-        <word>壮大,Grand / Magnificent,Ingenious / Skillful,Redundant / Verbose,Blockade / Impasse,Grand / Magnificent</word>
-        <word>相殺,Noble / Lofty,Offsetting / Canceling out,Withdrawal / Retraction,Approval / Endorsement,Offsetting / Canceling out</word>
-        <word>妥協,Overwhelming,Tyranny / Arrogance,Restraint / Restriction,Compromise,Compromise</word>
-        <word>打開,Confrontation / Facing off,Breakthrough,Total destruction,In one leap / Suddenly,Breakthrough</word>
-        <word>怠慢,Negligence / Laziness,Remarkable / Conspicuous,Stagnation,Compromise,Negligence / Laziness</word>
-        <word>対峙,Confrontation / Facing off,Loss of prestige / Fall,Denunciation / Censure,Interference / Meddling,Confrontation / Facing off</word>
-        <word>陳腐,Trite / Hackneyed / Stale,Comprehensive coverage,Restraint / Restriction,Careful consideration,Trite / Hackneyed / Stale</word>
-        <word>追従,Grand / Magnificent,Chaos / Confusion,Flattery / Blind following,Firm / Solid / Strong,Flattery / Blind following</word>
-        <word>停滞,Inspection / Reading,Stagnation,Conclusion / Consequence,Thoroughness,Stagnation</word>
-        <word>摘発,Deception / Fraud,Enormous / Vast,Exposure / Uncovering,Chaos / Confusion,Exposure / Uncovering</word>
-        <word>撤回,Compliance / Observance,In one leap / Suddenly,Withdrawal / Retraction,Clinging to / Persistence,Withdrawal / Retraction</word>
-        <word>徹底,Carrying through / Accomplishing,Refutation / Rebuttal,Thoroughness,Easygoing / Simplistic,Thoroughness</word>
-        <word>転嫁,Trite / Hackneyed / Stale,Obedient / Docile,Shifting blame,Inheritance / Succession,Shifting blame</word>
-        <word>頓挫,Concession / Compromise,Deadlock / Stall,Steady / Reliable,Universal / Omnipresent,Deadlock / Stall</word>
-        <word>難航,Rough going / Delay,Humble / Modest,Cutoff / Interruption,Obedient / Docile,Rough going / Delay</word>
-        <word>捻出,Encouragement / Inspiration,Scraping together / Devising,Blockade / Impasse,Pent-up resentment,Scraping together / Devising</word>
-        <word>破綻,Grand / Magnificent,Swift / Prompt,Setback / Frustration,Collapse / Bankruptcy,Collapse / Bankruptcy</word>
-        <word>排他,Blessing / Benefit,Thoroughness,Pessimism,Exclusion / Exclusivity,Exclusion / Exclusivity</word>
-        <word>抜本,Grand / Magnificent,Offsetting / Canceling out,Drastic / Fundamental,Falsification / Tampering,Drastic / Fundamental</word>
-        <word>反駁,Deception / Fraud,Contribution,Refutation / Rebuttal,Sincere / Earnest,Refutation / Rebuttal</word>
-        <word>煩雑,Ostentation / Showing off,Consultation / Inquiry,Complicated / Troublesome,Tyranny / Arrogance,Complicated / Troublesome</word>
-        <word>悲観,Alleviation / Easing,Pessimism,Obsession / Attachment,Predicament / Tight spot,Pessimism</word>
-        <word>卑屈,Overwhelming,Compromise,Servile / Mean-spirited,Exaggeration,Servile / Mean-spirited</word>
-        <word>逼迫,Tightness / Impending crisis,Convergence / Subsiding,Universal / Omnipresent,Objection / Dissent,Tightness / Impending crisis</word>
-        <word>払拭,Contempt / Scorn,Wiping out / Dispelling,Stubborn / Obstinate,Overwhelming,Wiping out / Dispelling</word>
-        <word>普遍,Relief / Peace of mind,Universal / Omnipresent,Infringement / Violation,Tension / Strain,Universal / Omnipresent</word>
-        <word>紛糾,Stagnation,Complication / Entanglement,Obsession / Attachment,Condensation / Concentration,Complication / Entanglement</word>
-        <word>閉塞,Permeation / Penetration,Blockade / Impasse,Isolation,Comprehensive / Inclusive,Blockade / Impasse</word>
-        <word>偏見,Isolation,Inspection / Reading,Agreement / Coincidence,Prejudice / Bias,Prejudice / Bias</word>
-        <word>変遷,Deviation / Departure,Setback / Frustration,Transition / Vicissitudes,Decline / Decay,Transition / Vicissitudes</word>
-        <word>包括,Concise / Brief,Inspection / Reading,Steady / Reliable,Comprehensive / Inclusive,Comprehensive / Inclusive</word>
-        <word>膨大,Enormous / Vast,Restoration / Repair,Provisional / Tentative,Prejudice / Bias,Enormous / Vast</word>
-        <word>模索,Vague / Ambiguous,Exposure / Uncovering,Groping / Searching for,Predicament / Tight spot,Groping / Searching for</word>
-        <word>網羅,Grand / Magnificent,Comprehensive coverage,Urgent / Keen / Pressing,Wiping out / Dispelling,Comprehensive coverage</word>
-        <word>黙認,Impatience / Irritation,Tacit approval / Turning a blind eye,Sincere / Earnest,Concise / Brief,Tacit approval / Turning a blind eye</word>
-        <word>躍進,Alienation / Estrangement,Rapid progress / Leap forward,Drastic / Fundamental,Stubborn / Obstinate,Rapid progress / Leap forward</word>
-        <word>猶予,Postponement / Grace period,Rough going / Delay,Complication / Entanglement,Offsetting / Canceling out,Postponement / Grace period</word>
-        <word>凌駕,Agreement / Coincidence,Fragile / Vulnerable,Drastic / Fundamental,Surpassing / Outdoing,Surpassing / Outdoing</word>
+        <word>繁盛,Prosperity / Thriving business,Unpleasant / Detestable / Abominable,Ostentation / Showing off,Minute / Detailed / Thorough,Prosperity / Thriving business</word>
+        <word>契約,Contract / Agreement,Adaptation / Adjustment,Evenly matched / Equal / On par,Tacit approval / Turning a blind eye,Contract / Agreement</word>
+        <word>潤う,Thorough investigation / Inquiry,Essence / True nature / Substance,Careful / Meticulous / Prudent,To be moistened / To profit,To be moistened / To profit</word>
+        <word>手薄,Having enough of / Fully enjoying,Surpassing / Outdoing,Short-handed / Thinly guarded,Quiet / Peaceful / Tranquil,Short-handed / Thinly guarded</word>
+        <word>壊す,To break / To demolish,Blunt / Cold / Curt,Purchase / Buying / Procurement,Restoration / Return / Reduction,To break / To demolish</word>
+        <word>華々しい,Consideration / Taking into account,Brilliant / Splendid / Glorious,Inspection / Reading,To refuse / To reject / To decline,Brilliant / Splendid / Glorious</word>
+        <word>本筋,Main plot / Main course,Attachment / Appending,To harm / To impair / To damage,Discord / Strife,Main plot / Main course</word>
+        <word>伴奏,Musical accompaniment,Norm / Standard,Consultation / Inquiry,Rapid progress / Leap forward,Musical accompaniment</word>
+        <word>推理,Hurriedly / In haste / Suddenly,Promotion / Advancement,Reasoning / Deduction,Permeation / Penetration,Reasoning / Deduction</word>
+        <word>極めて,Gorgeous / Brilliant / Splendid,System / Organization / Framework,Extremely / Exceedingly,Brilliant / Splendid / Glorious,Extremely / Exceedingly</word>
+        <word>練る,To refine / To knead / To work out,Retroactivity,To guess / To sense / To sympathize,Universal / Omnipresent,To refine / To knead / To work out</word>
+        <word>締める,Alleviation / Easing,Completion / Conclusion,Mild / Gentle / Harmonious,To tighten / To fasten,To tighten / To fasten</word>
+        <word>利益,Careful consideration,Profit / Benefit / Gain,Musical accompaniment,Withdrawal / Retraction,Profit / Benefit / Gain</word>
+        <word>逃れる,Quick glance,Conclusion / Consequence,To escape / To evade,Expression / Declaration / Statement,To escape / To evade</word>
+        <word>考慮,Rest / Quiet / Repose,Cowardly / Timid / Fainthearted,Swift / Prompt,Consideration / Taking into account,Consideration / Taking into account</word>
+        <word>遮る,Redundant / Verbose,Urgent / Keen / Pressing,To block / To obstruct / To interrupt,Framework / Structure / Outline,To block / To obstruct / To interrupt</word>
+        <word>根拠,Obedient / Docile,Cowardly / Timid / Fainthearted,Leaving entirely to someone,Basis / Grounds / Foundation,Basis / Grounds / Foundation</word>
+        <word>肝心,Strict / Rigorous,Convergence / Subsiding,Crucial / Essential / Vital,To hold an event / To sponsor,Crucial / Essential / Vital</word>
+        <word>鈍る,Firm / Solid / Strong,Sense of values / Worldview,To be biased / To lean toward,To become dull / To weaken,To become dull / To weaken</word>
+        <word>漠然,To break / To demolish,Vague / Obscure / Hazy,Speculation / Guesswork,Starting / Inauguration / Launch,Vague / Obscure / Hazy</word>
+        <word>閲覧,Inspection / Reading,Prospect / Expectation / Chance,Execution / Carrying out,Innocent / Naive / Artless,Inspection / Reading</word>
+        <word>釈明,Explanation / Vindication / Defense,Minute / Detailed / Thorough,Objection / Dissent,Reclamation / Pioneering / Development,Explanation / Vindication / Defense</word>
+        <word>合併,Full command / Free use,To fear / To have misgivings,Merger / Amalgamation,Carrying through / Accomplishing,Merger / Amalgamation</word>
+        <word>兆し,Innocent / Naive / Artless,Tacit approval / Turning a blind eye,To clash / To disagree / To cross paths,Sign / Omen / Indication,Sign / Omen / Indication</word>
+        <word>群衆,Unpleasant / Detestable / Abominable,Crowd / Throng / Multitude,Retail sale,Prospect / Expectation / Chance,Crowd / Throng / Multitude</word>
+        <word>覆す,Ingenious / Skillful,Execution / Carrying out,To overturn / To overthrow,Suggestion / Implication,To overturn / To overthrow</word>
+        <word>克明,Gloomy / Melancholy,Inheritance / Succession,Detailed / Meticulous / Faithful,To fall into disuse / To go out of style,Detailed / Meticulous / Faithful</word>
+        <word>心地よい,Pleasant / Comfortable / Refreshing,Workforce / Hands / Help,Preparedness / Mental attitude,Outflow / Leak / Drain,Pleasant / Comfortable / Refreshing</word>
+        <word>踏襲,Adding / Seasoning / Taking into account,Dismissal / Reshuffle,Following precedent / Adopting,Careful / Meticulous / Prudent,Following precedent / Adopting</word>
+        <word>改革,Market price / Going rate,Foundation / Basis / Base,To overlook / To fail to notice,Reform / Innovation,Reform / Innovation</word>
+        <word>枠,Harsh / Severe,Obstacle / Hindrance / Impediment,Frequent / Incessant,Frame / Framework / Limit,Frame / Framework / Limit</word>
+        <word>網羅,Comprehensive coverage,Posture / Attitude / Stance,Casual / Easy / Nonchalant,Minute / Detailed / Thorough,Comprehensive coverage</word>
+        <word>名誉,Foundation / Basis / Base,Exhibition / Display / Show,Honor / Credit / Prestige,Crowd / Throng / Multitude,Honor / Credit / Prestige</word>
+        <word>費やす,Following precedent / Adopting,Easygoing / Simplistic,To spend / To devote / To expend,Full-scale / Genuine / In earnest,To spend / To devote / To expend</word>
+        <word>由緒,History / Pedigree / Lineage,Mild / Gentle / Harmonious,Provisional / Tentative,Compulsion / Coercion / Enforcement,History / Pedigree / Lineage</word>
+        <word>手際,Comical / Funny / Ridiculous,Wide / Extensive / Broad,Skill / Dexterity / Tact,Quiet / Peaceful / Tranquil,Skill / Dexterity / Tact</word>
+        <word>愚か,Foolish / Stupid,Profit / Benefit / Gain,Humble / Modest,Following precedent / Adopting,Foolish / Stupid</word>
+        <word>巧妙,Contempt / Scorn,Singing the praises / Enjoying,Ingenious / Skillful,Firm / Vigorous / Unyielding,Ingenious / Skillful</word>
+        <word>憩い,Dismissal / Reshuffle,Surpassing / Outdoing,Rest / Relaxation / Repose,Appraisal / Expert judgment,Rest / Relaxation / Repose</word>
+        <word>需要,Policy / Measure / Action plan,To happen to see / To spot,To engage in / To participate in,Demand / Request,Demand / Request</word>
+        <word>緩和,Alleviation / Easing,Main plot / Main course,Rest / Quiet / Repose,Remarkable / Conspicuous,Alleviation / Easing</word>
+        <word>跡地,Quick / Nimble / Agile / Swift,Chaos / Confusion,Rough going / Delay,Former site / Ruins,Former site / Ruins</word>
+        <word>躍進,Concise / Brief,Sterilization / Disinfection,Running parallel / Simultaneous,Rapid progress / Leap forward,Rapid progress / Leap forward</word>
+        <word>遂行,Execution / Carrying out,Processing / Manufacturing,Strict / Impartial / Rigorous,Blockade / Impasse,Execution / Carrying out</word>
+        <word>凝縮,Flattery / Blind following,Thin / Weak / Sparse,Gorgeous / Brilliant / Splendid,Condensation / Concentration,Condensation / Concentration</word>
+        <word>健やか,Processing / Manufacturing,Healthy / Vigorous / Sound,Wide / Extensive / Broad,Full-scale / Genuine / In earnest,Healthy / Vigorous / Sound</word>
+        <word>中枢,Center / Pivot / Backbone,Transition / Change / Shift,Urgent / Keen / Pressing,Appraisal / Expert judgment,Center / Pivot / Backbone</word>
+        <word>否めない,Undeniable / Cannot be denied,Long-cherished desire / Wish,Frequent / Incessant,Flexible / Pliable / Adaptable,Undeniable / Cannot be denied</word>
+        <word>概略,Sterilization / Disinfection,Outline / Summary / Gist,To hinder / To harm / To affect badly,To fall into disuse / To go out of style,Outline / Summary / Gist</word>
+        <word>臨む,Sterilization / Disinfection,Debt / Liability / Obligation,To face / To attend / To confront,Postponement / Grace period,To face / To attend / To confront</word>
+        <word>督促,Instruction / Order / Direction,Urging / Pressing / Demand for payment,System / Organization / Framework,Operation / Running of machinery,Urging / Pressing / Demand for payment</word>
+        <word>漂う,Disparity / Gap / Differential,Unpleasant / Detestable / Abominable,Provisional / Tentative,To drift / To float / To waft,To drift / To float / To waft</word>
+        <word>厳正,Isolation,Less than / Falling short of,Unavoidably / Forced to,Strict / Impartial / Rigorous,Strict / Impartial / Rigorous</word>
+        <word>拒む,To refuse / To reject / To decline,Part of a whole / One link,Foundation / Basis / Base,Swift / Prompt,To refuse / To reject / To decline</word>
+        <word>添付,Flattery / Blind following,Inexperienced / Immature / Unskilled,Transition / Vicissitudes,Attachment / Appending,Attachment / Appending</word>
+        <word>慕う,Clinging to / Persistence,Concealment / Cover-up,Frank / Candid / Straightforward,To yearn for / To adore / To admire,To yearn for / To adore / To admire</word>
+        <word>破損,Excerpt / Extract / Selection,Confusing / Misleading / Ambiguous,Damage / Breakage,To be worth / To deserve / To merit,Damage / Breakage</word>
+        <word>承諾,Pride / Obstinacy / Willpower,Concealment / Cover-up,To be biased / To lean toward,Consent / Approval / Acceptance,Consent / Approval / Acceptance</word>
+        <word>淡い,Pale / Faint / Light,Smooth / Harmonious,Vague / Ambiguous,Announcement / Unveiling / Presentation,Pale / Faint / Light</word>
+        <word>画一的,Uniform / Standardized,Foolish / Stupid,Tragedy / Catastrophe,Extremely / Exceedingly,Uniform / Standardized</word>
+        <word>興奮,Equilibrium / Balance,Skepticism / Doubt,Exceptional talent / Outstanding person,Excitement / Arousal / Agitation,Excitement / Arousal / Agitation</word>
+        <word>唱える,Prospect / Expectation / Chance,Reasoning / Deduction,Part of a whole / One link,To advocate / To chant / To recite,To advocate / To chant / To recite</word>
+        <word>変遷,Judgment / Decision / Adjudication,Equilibrium / Balance,Distribution / Handing out,Transition / Vicissitudes,Transition / Vicissitudes</word>
+        <word>値する,Alienation / Estrangement,To be worth / To deserve / To merit,Honorable / Graceful / Sportsmanlike,To wear / To carry / To take on,To be worth / To deserve / To merit</word>
+        <word>随時,Prospect / Expectation / Chance,Healthy / Vigorous / Sound,Gloomy / Depressing / Annoying,At any time / As needed,At any time / As needed</word>
+        <word>励む,Following precedent / Adopting,Agreement / Coincidence,To strive / To endeavor / To work hard,Blunt / Cold / Curt,To strive / To endeavor / To work hard</word>
+        <word>樹木,Quick / Nimble / Agile / Swift,Swift / Prompt,Completion / Conclusion,Trees and shrubs,Trees and shrubs</word>
+        <word>蓄える,To check / To stem / To hold back,Confusing / Misleading / Ambiguous,Undeniable / Cannot be denied,To store / To save up / To accumulate,To store / To save up / To accumulate</word>
+        <word>陳列,Alienation / Estrangement,Starting / Inauguration / Launch,Exhibition / Display / Show,Inheritance / Succession,Exhibition / Display / Show</word>
+        <word>華やか,Gorgeous / Brilliant / Splendid,Outline / Summary / Gist,Sincere / Earnest,Apprehension / Misgiving,Gorgeous / Brilliant / Splendid</word>
+        <word>鑑定,Appraisal / Expert judgment,Exposure / Disclosure / Revelation,Attachment / Affection / Fondness,General outline / Main gist,Appraisal / Expert judgment</word>
+        <word>偏る,Exaggeration,Falling under / Corresponding to,To break / To shatter / To crumble,To be biased / To lean toward,To be biased / To lean toward</word>
+        <word>人脈,Market price / Going rate,Personal connections / Network,Foolish / Stupid,Skepticism / Doubt,Personal connections / Network</word>
+        <word>賢い,Compulsion / Coercion / Enforcement,Wise / Clever / Intelligent,Inclination / Slope / Tilt,Duplication / Overlap / Repetition,Wise / Clever / Intelligent</word>
+        <word>顕著,Immediate future / Before one's eyes,Remarkable / Conspicuous,Exhibition / Display / Show,To soak in / To permeate / To sting,Remarkable / Conspicuous</word>
+        <word>多岐,In general / Generally / Overall,Collapse / Bankruptcy,Wide-ranging / Diverse / Many branches,Interference / Meddling,Wide-ranging / Diverse / Many branches</word>
+        <word>廃れる,Drastic / Large-scale / Substantial,Rapid progress / Leap forward,To fall into disuse / To go out of style,Mild / Gentle / Harmonious,To fall into disuse / To go out of style</word>
+        <word>相場,Restraint / Restriction,Market price / Going rate,Sounding out / Exploring reaction,Intense / Powerful / Strong,Market price / Going rate</word>
+        <word>潤す,To moisten / To enrich / To profit,Damage / Breakage,Frame / Framework / Limit,Offsetting / Canceling out,To moisten / To enrich / To profit</word>
+        <word>殺菌,Huge / Vast / Extensive,To clash / To disagree / To cross paths,Sterilization / Disinfection,Predicament / Tight spot,Sterilization / Disinfection</word>
+        <word>託す,Explanation / Vindication / Defense,To be moistened / To profit,To drift / To float / To waft,To entrust / To leave in care,To entrust / To leave in care</word>
+        <word>傾斜,Condensation / Concentration,Complete sweep / Eradication,Easy / Simple / Light,Inclination / Slope / Tilt,Inclination / Slope / Tilt</word>
+        <word>阻む,Pleasant / Comfortable / Refreshing,Setback / Frustration,Disparity / Gap / Differential,To obstruct / To block / To hinder,To obstruct / To block / To hinder</word>
+        <word>暴露,Correction / Rectification,Exposure / Disclosure / Revelation,Crowd / Throng / Multitude,Comprehensive coverage,Exposure / Disclosure / Revelation</word>
+        <word>開拓,Undulation / Ups and downs,Reclamation / Pioneering / Development,Renewal / Overhaul,Deception / Fraud,Reclamation / Pioneering / Development</word>
+        <word>復興,Clinging to / Persistence,Unpleasant / Detestable / Abominable,Innovation / Reform,Revival / Reconstruction / Recovery,Revival / Reconstruction / Recovery</word>
+        <word>怠る,Tacit approval / Turning a blind eye,To neglect / To be negligent in,Lighthearted / Casual / Carefree,Inheritance / Succession,To neglect / To be negligent in</word>
+        <word>了承,Acknowledgment / Understanding / Consent,Predicament / Tight spot,Policy / Measure / Action plan,Sounding out / Exploring reaction,Acknowledgment / Understanding / Consent</word>
+        <word>指図,To break / To demolish,Operation / Running of machinery,Instruction / Order / Direction,To soften / To calm down / To ease,Instruction / Order / Direction</word>
+        <word>巡る,Rest / Quiet / Repose,Easy / Simple / Light,To go around / To tour / To revolve,Falling under / Corresponding to,To go around / To tour / To revolve</word>
+        <word>披露,Foolish / Stupid,Announcement / Unveiling / Presentation,Tight / Cramped / Stiff / Rigid,Carrying through / Accomplishing,Announcement / Unveiling / Presentation</word>
+        <word>砕ける,To break / To shatter / To crumble,Integration / Unification / Consolidation,Concise / Brief,Excitement / Arousal / Agitation,To break / To shatter / To crumble</word>
+        <word>執着,Obsession / Attachment,Background / Backdrop / Context,Suggestion / Implication,Provisional / Tentative,Obsession / Attachment</word>
+        <word>債務,Thorough investigation / Inquiry,Permeation / Penetration,Foundation / Basis / Base,Debt / Liability / Obligation,Debt / Liability / Obligation</word>
+        <word>貢献,Impatience / Irritation,Contribution / Service,Relief / Peace of mind,Foundation / Basis / Base,Contribution / Service</word>
+        <word>潔い,Honorable / Graceful / Sportsmanlike,Speculation / Guesswork,Compulsion / Coercion / Enforcement,Acquisition / Obtaining,Honorable / Graceful / Sportsmanlike</word>
+        <word>完結,To obstruct / To block / To hinder,Completion / Conclusion,To break / To shatter / To crumble,Honorable / Graceful / Sportsmanlike,Completion / Conclusion</word>
+        <word>念願,Preparedness / Mental attitude,Attachment / Affection / Fondness,Long-cherished desire / Wish,New building / New construction,Long-cherished desire / Wish</word>
+        <word>本音,To be moistened / To profit,Casual / Easy / Nonchalant,True intention / Real feelings,To take back / To regain / To recover,True intention / Real feelings</word>
+        <word>綿密,Operation / Running of machinery,To fear / To have misgivings,Minute / Detailed / Thorough,Provisional / Tentative,Minute / Detailed / Thorough</word>
+        <word>報じる,Opposite / Reverse / Contrary,Casual / Easy / Nonchalant,To report / To inform / To repay,Drastic / Large-scale / Substantial,To report / To inform / To repay</word>
+        <word>及ぼす,Instruction / Order / Direction,To yearn for / To adore / To admire,To exert / To exercise / To cause,Moderate / Temperate,To exert / To exercise / To cause</word>
+        <word>円滑,Damage / Breakage,Restoration / Repair,Smooth / Harmonious,Overwhelming,Smooth / Harmonious</word>
+        <word>結束,Unity / Solidarity / Cohesion,Concealment / Cover-up,Easygoing / Simplistic,Optical illusion / Misconception,Unity / Solidarity / Cohesion</word>
+        <word>背景,Convergence / Subsiding,Wiping out / Dispelling,Background / Backdrop / Context,Emission / Radiation / Letting off steam,Background / Backdrop / Context</word>
+        <word>弾む,Transition / Change / Shift,Sincere / Earnest,To bounce / To liven up,To yearn for / To adore / To admire,To bounce / To liven up</word>
+        <word>実情,Actual circumstances / Real state,Deadlock / Stall,Skill / Dexterity / Tact,Lighthearted / Casual / Carefree,Actual circumstances / Real state</word>
+        <word>逸材,To spend / To devote / To expend,Procurement / Supply / Raising funds,Exceptional talent / Outstanding person,Unavoidably / Forced to,Exceptional talent / Outstanding person</word>
+        <word>不備,Minute / Detailed / Thorough,Inheritance / Succession,Defect / Flaw / Inadequacy,Compliance / Observance,Defect / Flaw / Inadequacy</word>
+        <word>修復,Cruel / Brutal / Merciless,Easy / Simple / Handy,Rest / Relaxation / Repose,Restoration / Repair,Restoration / Repair</word>
+        <word>強み,To hide / To keep to oneself,Steady / Reliable,Strength / Strong point / Advantage,Cooperation / Coordination / Link,Strength / Strong point / Advantage</word>
+        <word>無謀,To sway / To waver / To shake,Dismissal / Reshuffle,Exemption / Immunity / Remission,Reckless / Thoughtless / Rash,Reckless / Thoughtless / Rash</word>
+        <word>会心,Energetic / Vigorous / Tireless,Deeply satisfying / Congenial,Procurement / Supply / Raising funds,Purchase / Buying / Procurement,Deeply satisfying / Congenial</word>
+        <word>並行,Acknowledgment / Understanding / Consent,Execution / Carrying out,Foolish / Stupid,Running parallel / Simultaneous,Running parallel / Simultaneous</word>
+        <word>抜粋,Confusing / Misleading / Ambiguous,To yearn for / To adore / To admire,History / Pedigree / Lineage,Excerpt / Extract / Selection,Excerpt / Extract / Selection</word>
+        <word>大筋,General outline / Main gist,Carrying through / Accomplishing,Exclusion / Exclusivity,Resignation,General outline / Main gist</word>
+        <word>究明,Cutoff / Interruption,Objection / Dissent,Falling under / Corresponding to,Thorough investigation / Inquiry,Thorough investigation / Inquiry</word>
+        <word>加工,Consideration / Taking into account,To store / To save up / To accumulate,Carrying through / Accomplishing,Processing / Manufacturing,Processing / Manufacturing</word>
+        <word>催す,Tyranny / Arrogance,To hold an event / To sponsor,Explanation / Vindication / Defense,Unpleasant / Detestable / Abominable,To hold an event / To sponsor</word>
+        <word>急遽,Consent / Approval / Acceptance,Hurriedly / In haste / Suddenly,Instruction / Order / Direction,To become dull / To weaken,Hurriedly / In haste / Suddenly</word>
+        <word>言い張る,Gorgeous / Brilliant / Splendid,To insist on / To persist in saying,Comprehensive coverage,Disparity / Gap / Differential,To insist on / To persist in saying</word>
+        <word>妥協,Compromise,To hinder / To harm / To affect badly,Harsh / Severe,Urgent / Keen / Pressing,Compromise</word>
+        <word>寄与,Impatience / Irritation,Contribution,Redemption / Repayment,Obedient / Docile,Contribution</word>
+        <word>人出,To exhaust / To devote / To serve,To harm / To impair / To damage,Withering / Shrinking back,Crowd / Turnout of people,Crowd / Turnout of people</word>
+        <word>和らぐ,Firm / Solid / Strong,Overwhelming,Restoration / Repair,To soften / To calm down / To ease,To soften / To calm down / To ease</word>
+        <word>立て替える,Less than / Falling short of,Breeding / Propagation / Multiplication,Exceptional talent / Outstanding person,To pay in advance / To advance money,To pay in advance / To advance money</word>
+        <word>一任,Leaving entirely to someone,To refine / To knead / To work out,Tension / Strain,Retail sale,Leaving entirely to someone</word>
+        <word>強硬,To bounce / To liven up,To harm / To impair / To damage,Firm / Vigorous / Unyielding,Falsification / Tampering,Firm / Vigorous / Unyielding</word>
+        <word>障る,Blunt / Cold / Curt,In one leap / Suddenly,To hinder / To harm / To affect badly,Tragedy / Catastrophe,To hinder / To harm / To affect badly</word>
+        <word>支障,Integration / Unification / Consolidation,Consent / Approval / Acceptance,Debt / Liability / Obligation,Obstacle / Hindrance / Impediment,Obstacle / Hindrance / Impediment</word>
+        <word>絶大,Smooth / Harmonious,Humble / Modest,Total destruction,Tremendous / Immense / Enormous,Tremendous / Immense / Enormous</word>
+        <word>予断,Prejudgment / Prediction / Foretelling,Comprehensive / Inclusive,Exclusion / Exclusivity,Analysis / Breakdown,Prejudgment / Prediction / Foretelling</word>
+        <word>可決,Approval / Adoption / Passage of a bill,Concession / Compromise,Retail sale,Relief / Peace of mind,Approval / Adoption / Passage of a bill</word>
+        <word>心細い,Compulsion / Coercion / Enforcement,Defect / Flaw / Inadequacy,Helpless / Forlorn / Uneasy,Tyranny / Arrogance,Helpless / Forlorn / Uneasy</word>
+        <word>食い止める,Appraisal / Expert judgment,Running parallel / Simultaneous,To check / To stem / To hold back,Tragedy / Catastrophe,To check / To stem / To hold back</word>
+        <word>異色,Unique / Unusual / Distinctive,Condensation / Concentration,Processing / Manufacturing,Background / Backdrop / Context,Unique / Unusual / Distinctive</word>
+        <word>駆使,Pessimism,Full command / Free use,Compulsion / Coercion / Enforcement,Expression / Declaration / Statement,Full command / Free use</word>
+        <word>揺らぐ,Deadlock / Stall,Encouragement / Inspiration,To sway / To waver / To shake,Personal history / Career / Background,To sway / To waver / To shake</word>
+        <word>稼働,Easy / Simple / Handy,Operation / Running of machinery,Tacit approval / Turning a blind eye,Cooperation / Coordination / Link,Operation / Running of machinery</word>
+        <word>直面,Confrontation / Facing directly,Background / Backdrop / Context,Outline / Summary / Gist,Urgent / Keen / Pressing,Confrontation / Facing directly</word>
+        <word>該当,Surpassing / Outdoing,Complication / Entanglement,Falling under / Corresponding to,Former site / Ruins,Falling under / Corresponding to</word>
+        <word>紛れる,Distribution / Handing out,Appraisal / Expert judgment,Crowd / Throng / Multitude,To be diverted / To blend in,To be diverted / To blend in</word>
+        <word>合意,Vague / Obscure / Hazy,Agreement / Mutual consent,Operation / Running of machinery,Moderate / Temperate,Agreement / Mutual consent</word>
+        <word>強制,Exposure / Disclosure / Revelation,To obstruct / To block / To hinder,Main plot / Main course,Compulsion / Coercion / Enforcement,Compulsion / Coercion / Enforcement</word>
+        <word>幅広い,Dismissal / Reshuffle,Wide / Extensive / Broad,Execution / Carrying out,Regulation / Control / Restriction,Wide / Extensive / Broad</word>
+        <word>起伏,Diffusion / Spread / Popularization,Exposure / Disclosure / Revelation,Compulsion / Coercion / Enforcement,Undulation / Ups and downs,Undulation / Ups and downs</word>
+        <word>取り戻す,To take back / To regain / To recover,Rough going / Delay,Simple / Modest / Frugal,Restoration / Recovery / Rehabilitation,To take back / To regain / To recover</word>
+        <word>教訓,Obvious / Evident / Unmistakable,Lesson / Precept / Moral,Distribution / Handing out,Perfect / Flawless / Complete,Lesson / Precept / Moral</word>
+        <word>流出,Gorgeous / Brilliant / Splendid,To guess / To sense / To sympathize,Outflow / Leak / Drain,Prospect / Expectation / Chance,Outflow / Leak / Drain</word>
+        <word>尽くす,Evenly matched / Equal / On par,Chaos / Confusion,To exhaust / To devote / To serve,Comprehensive / Inclusive,To exhaust / To devote / To serve</word>
+        <word>頻繁,Structure / Construction / Makeup,Frequent / Incessant,Reform / Innovation,History / Pedigree / Lineage,Frequent / Incessant</word>
+        <word>持ち上げる,Apprehension / Misgiving,Thoroughness,To lift up / To flatter / To praise,Sincere / Honest / Faithful,To lift up / To flatter / To praise</word>
+        <word>基盤,Foundation / Basis / Base,Prospect / Expectation / Chance,Lighthearted / Casual / Carefree,To insist on / To persist in saying,Foundation / Basis / Base</word>
+        <word>見かける,Immersion / Absorption / Devotion,To happen to see / To spot,Pending issue,Concession / Compromise,To happen to see / To spot</word>
+        <word>一掃,Debt / Liability / Obligation,Honor / Credit / Prestige,Complete sweep / Eradication,In general / Generally / Overall,Complete sweep / Eradication</word>
+        <word>染みる,To overturn / To overthrow,Correction / Rectification,To soak in / To permeate / To sting,To be biased / To lean toward,To soak in / To permeate / To sting</word>
+        <word>愛着,Attachment / Affection / Fondness,Center / Pivot / Backbone,Unity / Solidarity / Cohesion,Concealment / Cover-up,Attachment / Affection / Fondness</word>
+        <word>一環,Consultation / Inquiry,Part of a whole / One link,Perfect / Flawless / Complete,Easy / Simple / Handy,Part of a whole / One link</word>
+        <word>打診,Healthy / Vigorous / Sound,Sounding out / Exploring reaction,Superiority / Predominance / Advantage,Consideration / Taking into account,Sounding out / Exploring reaction</word>
+        <word>経歴,Undeniable / Cannot be denied,To tighten / To fasten,Innocent / Naive / Artless,Personal history / Career / Background,Personal history / Career / Background</word>
+        <word>逸脱,Comprehensive coverage,Stagnation,Predicament / Tight spot,Deviation / Departure,Deviation / Departure</word>
+        <word>表明,Redundant / Verbose,Expression / Declaration / Statement,Extremely / Exceedingly,Musical accompaniment,Expression / Declaration / Statement</word>
+        <word>精力的,Groping / Searching for,At any time / As needed,Energetic / Vigorous / Tireless,Intense / Powerful / Strong,Energetic / Vigorous / Tireless</word>
+        <word>気がかり,Smooth / Harmonious,Rough going / Delay,Stagnation,Worry / Concern / Anxiety,Worry / Concern / Anxiety</word>
+        <word>推移,Unavoidably / Forced to,Transition / Change / Shift,Rest / Relaxation / Repose,Restoration / Return / Reduction,Transition / Change / Shift</word>
+        <word>危ぶむ,To fear / To have misgivings,Prominent / Leading / Foremost,Lesson / Precept / Moral,Mediation / Good offices,To fear / To have misgivings</word>
+        <word>歴然,Deed / Act / Doing,Obvious / Evident / Unmistakable,Instruction / Order / Direction,Sign / Omen / Indication,Obvious / Evident / Unmistakable</word>
+        <word>密集,Crowd / Close formation / Dense,Expression / Declaration / Statement,Musical accompaniment,Crowd / Turnout of people,Crowd / Close formation / Dense</word>
+        <word>発足,To drift / To float / To waft,Demand / Request,Starting / Inauguration / Launch,Innocent / Naive / Artless,Starting / Inauguration / Launch</word>
+        <word>満喫,Remarkable / Conspicuous,Setback / Frustration,Reform / Innovation,Having enough of / Fully enjoying,Having enough of / Fully enjoying</word>
+        <word>調達,Musical accompaniment,Procurement / Supply / Raising funds,Outline / Summary / Gist,Deed / Act / Doing,Procurement / Supply / Raising funds</word>
+        <word>細心,Threat / Menace,Careful / Meticulous / Prudent,Less than / Falling short of,Carrying through / Accomplishing,Careful / Meticulous / Prudent</word>
+        <word>意地,Pride / Obstinacy / Willpower,In general / Generally / Overall,Protection / Advocacy,Outflow / Leak / Drain,Pride / Obstinacy / Willpower</word>
+        <word>目先,Extremely / Exceedingly,Strength / Strong point / Advantage,Tragedy / Catastrophe,Immediate future / Before one's eyes,Immediate future / Before one's eyes</word>
+        <word>見落とす,To overlook / To fail to notice,To strive / To endeavor / To work hard,Grand / Magnificent,To break / To shatter / To crumble,To overlook / To fail to notice</word>
+        <word>連携,Energetic / Vigorous / Tireless,Cooperation / Coordination / Link,Refreshing / Fresh / Clear,Noble / Lofty,Cooperation / Coordination / Link</word>
+        <word>不服,Dissatisfaction / Discontent / Objection,Consent / Approval / Acceptance,Detailed / Meticulous / Faithful,Blunt / Cold / Curt,Dissatisfaction / Discontent / Objection</word>
+        <word>目覚ましい,Remarkable / Striking / Brilliant,Infringement / Violation,Structure / Construction / Makeup,To drift / To float / To waft,Remarkable / Striking / Brilliant</word>
+        <word>赴任,Moving to a new post / Assignment,In general / Generally / Overall,Deviation / Departure,Pent-up resentment,Moving to a new post / Assignment</word>
+        <word>配布,Universal / Omnipresent,Distribution / Handing out,Close / Tight / Intimate,Opposite / Reverse / Contrary,Distribution / Handing out</word>
+        <word>質素,Reclamation / Pioneering / Development,Prejudgment / Prediction / Foretelling,Simple / Modest / Frugal,Blockade / Impasse,Simple / Modest / Frugal</word>
+        <word>見失う,Alienation / Estrangement,To accomplish / To achieve,To lose sight of / To miss,To be moistened / To profit,To lose sight of / To miss</word>
+        <word>免除,Condensation / Concentration,Hypothesis / Assumption,Completion / Conclusion,Exemption / Immunity / Remission,Exemption / Immunity / Remission</word>
+        <word>見込み,Obvious / Evident / Unmistakable,Relief / Peace of mind,Prospect / Expectation / Chance,Tight / Cramped / Stiff / Rigid,Prospect / Expectation / Chance</word>
+        <word>満たない,Less than / Falling short of,Analysis / Breakdown,Exposure / Uncovering,Scraping together / Devising,Less than / Falling short of</word>
+        <word>有数,To take on / To shoulder,Following precedent / Adopting,Prominent / Leading / Foremost,Swift / Prompt,Prominent / Leading / Foremost</word>
+        <word>広大,Instruction / Order / Direction,Detour,More than others / Redoubled,Huge / Vast / Extensive,Huge / Vast / Extensive</word>
+        <word>秘める,Evenly matched / Equal / On par,Obsession / Attachment,Execution / Carrying out,To hide / To keep to oneself,To hide / To keep to oneself</word>
+        <word>発散,Concise / Brief,Postponement / Grace period,Emission / Radiation / Letting off steam,System / Organization / Framework,Emission / Radiation / Letting off steam</word>
+        <word>仕業,Indication / Sign / Presence / Hint,Convergence / Subsiding,Deed / Act / Doing,Evaluation / Assessment / Valuation,Deed / Act / Doing</word>
+        <word>無造作,Casual / Easy / Nonchalant,Having enough of / Fully enjoying,Condensation / Concentration,Tremendous / Immense / Enormous,Casual / Easy / Nonchalant</word>
+        <word>総じて,Rough going / Delay,To take on / To shoulder,In general / Generally / Overall,Gorgeous / Brilliant / Splendid,In general / Generally / Overall</word>
+        <word>優位,History / Pedigree / Lineage,Background / Backdrop / Context,Superiority / Predominance / Advantage,To lift up / To flatter / To praise,Superiority / Predominance / Advantage</word>
+        <word>加味,Adding / Seasoning / Taking into account,Cutoff / Interruption,Ingenious / Skillful,To soften / To calm down / To ease,Adding / Seasoning / Taking into account</word>
+        <word>気配,Obstacle / Hindrance / Impediment,Indication / Sign / Presence / Hint,System / Organization / Framework,Protection / Advocacy,Indication / Sign / Presence / Hint</word>
+        <word>合致,Agreement / Coincidence,Blessing / Benefit,Tremendous / Immense / Enormous,To refine / To knead / To work out,Agreement / Coincidence</word>
+        <word>一律,Uniform / Even / Across the board,Condensation / Concentration,Announcement / Unveiling / Presentation,Redundant / Verbose,Uniform / Even / Across the board</word>
+        <word>心構え,Gorgeous / Brilliant / Splendid,Breeding / Propagation / Multiplication,Approval / Adoption / Passage of a bill,Preparedness / Mental attitude,Preparedness / Mental attitude</word>
+        <word>損なう,Undulation / Ups and downs,Uniform / Standardized,To harm / To impair / To damage,Chaos / Confusion,To harm / To impair / To damage</word>
+        <word>工面,Energetic / Vigorous / Tireless,Impatience / Irritation,System / Organization / Framework,Raising funds / Scraping together,Raising funds / Scraping together</word>
+        <word>抱え込む,Purchase / Buying,Prospect / Expectation / Chance,To take on / To shoulder,Interference / Meddling,To take on / To shoulder</word>
+        <word>裏腹,Hurriedly / In haste / Suddenly,Miserable / Tragic / Disastrous,Apprehension / Misgiving,Opposite / Reverse / Contrary,Opposite / Reverse / Contrary</word>
+        <word>耐えがたい,Unbearable / Intolerable,Noble / Lofty,Contribution,Scheming / Plotting,Unbearable / Intolerable</word>
+        <word>携わる,Easygoing / Simplistic,To engage in / To participate in,Hypothesis / Assumption,In general / Generally / Overall,To engage in / To participate in</word>
+        <word>人一倍,To take back / To regain / To recover,Gloomy / Melancholy,Merger / Amalgamation,More than others / Redoubled,More than others / Redoubled</word>
+        <word>復旧,To wear / To carry / To take on,Conclusion / Consequence,Encouragement / Inspiration,Restoration / Recovery / Rehabilitation,Restoration / Recovery / Rehabilitation</word>
+        <word>没頭,Skill / Dexterity / Tact,Patrol / Making rounds,Immersion / Absorption / Devotion,Cruel / Brutal / Merciless,Immersion / Absorption / Devotion</word>
+        <word>人手,Itemization / Breakdown,Speculation / Guesswork,Workforce / Hands / Help,To guess / To sense / To sympathize,Workforce / Hands / Help</word>
+        <word>今更,Threat / Menace,Negligence / Laziness,Infringement / Violation,Now / At this late stage,Now / At this late stage</word>
+        <word>安静,In general / Generally / Overall,Rest / Quiet / Repose,Itemization / Breakdown,Vague / Obscure / Hazy,Rest / Quiet / Repose</word>
+        <word>統合,Intense / Powerful / Strong,Frame / Framework / Limit,To sway / To waver / To shake,Integration / Unification / Consolidation,Integration / Unification / Consolidation</word>
+        <word>辞任,Detour,Resignation,To be moistened / To profit,Lighthearted / Casual / Carefree,Resignation</word>
+        <word>帯びる,Base / Stronghold / Hub,Vague / Ambiguous,To wear / To carry / To take on,Confrontation / Facing directly,To wear / To carry / To take on</word>
+        <word>軌道,Flexible / Pliable / Adaptable,Orbit / Track / Proper course,Quick glance,Carrying through / Accomplishing,Orbit / Track / Proper course</word>
+        <word>思い詰める,Tragedy / Catastrophe,Excerpt / Extract / Selection,To brood over / To obsess over,Alienation / Estrangement,To brood over / To obsess over</word>
+        <word>規制,Regulation / Control / Restriction,Gradual progress,Optical illusion / Misconception,Deeply satisfying / Congenial,Regulation / Control / Restriction</word>
+        <word>入手,Acquisition / Obtaining,Confrontation / Facing off,Contempt / Scorn,Apprehension / Misgiving,Acquisition / Obtaining</word>
+        <word>素早い,Quick / Nimble / Agile / Swift,System / Organization / Framework,Skepticism / Doubt,Falsification / Tampering,Quick / Nimble / Agile / Swift</word>
+        <word>経緯,Details / Circumstances / Sequence,Personal connections / Network,Retroactivity,Sterilization / Disinfection,Details / Circumstances / Sequence</word>
+        <word>退く,Frequent / Incessant,Extreme / Extremity,Base / Stronghold / Hub,To retreat / To withdraw / To step down,To retreat / To withdraw / To step down</word>
+        <word>還元,Bringing under control,Restoration / Return / Reduction,Outline / Summary / Gist,Exhibition / Display / Show,Restoration / Return / Reduction</word>
+        <word>閑静,Former site / Ruins,Quiet / Peaceful / Tranquil,To guess / To sense / To sympathize,Conclusion / Consequence,Quiet / Peaceful / Tranquil</word>
+        <word>察する,Comprehensive / Inclusive,Disparity / Gap / Differential,Postponement / Grace period,To guess / To sense / To sympathize,To guess / To sense / To sympathize</word>
+        <word>内訳,Alienation / Estrangement,Itemization / Breakdown,To fear / To have misgivings,Background / Backdrop / Context,Itemization / Breakdown</word>
+        <word>食い違う,Simple / Modest / Frugal,Emission / Radiation / Letting off steam,Completion / Conclusion,To clash / To disagree / To cross paths,To clash / To disagree / To cross paths</word>
+        <word>過密,Sign / Omen / Indication,Collapse / Bankruptcy,Alleviation / Easing,Overcrowded / Congested,Overcrowded / Congested</word>
+        <word>昇進,Promotion / Advancement,Full command / Free use,To exhaust / To devote / To serve,To be diverted / To blend in,Promotion / Advancement</word>
+        <word>滅びる,Undeniable / Cannot be denied,Tight / Cramped / Stiff / Rigid,To perish / To go to ruin / To die out,Structure / Construction / Makeup,To perish / To go to ruin / To die out</word>
+        <word>提起,Raising a question / Filing a suit,To accomplish / To achieve,Obedient / Docile,Uniform / Standardized,Raising a question / Filing a suit</word>
+        <word>重複,Musical accompaniment,Details / Circumstances / Sequence,To entrust / To leave in care,Duplication / Overlap / Repetition,Duplication / Overlap / Repetition</word>
+        <word>拠点,Wise / Clever / Intelligent,Perfect / Flawless / Complete,Base / Stronghold / Hub,Compromise,Base / Stronghold / Hub</word>
+        <word>真っ先,Duplication / Overlap / Repetition,Foremost / Very first,To hold an event / To sponsor,Integration / Unification / Consolidation,Foremost / Very first</word>
+        <word>緊密,Close / Tight / Intimate,Remarkable / Conspicuous,Infringement / Violation,Restoration / Return / Reduction,Close / Tight / Intimate</word>
+        <word>遂げる,Grand / Magnificent,Mediation / Good offices,To accomplish / To achieve,Loss of prestige / Fall,To accomplish / To achieve</word>
+        <word>要望,New building / New construction,Unique / Unusual / Distinctive,Sign / Omen / Indication,Demand / Request / Desire,Demand / Request / Desire</word>
+        <word>互角,Grand / Magnificent,Evenly matched / Equal / On par,Outline / Summary / Gist,Crowd / Close formation / Dense,Evenly matched / Equal / On par</word>
+        <word>曖昧,Contract / Agreement,Easy / Simple / Handy,Influential / Powerful / Strong,Vague / Ambiguous,Vague / Ambiguous</word>
+        <word>斡旋,Concession / Compromise,Mediation / Good offices,Prospect / Expectation / Chance,Emission / Radiation / Letting off steam,Mediation / Good offices</word>
+        <word>圧倒,Overwhelming,Stubborn / Obstinate,Merger / Amalgamation,Wise / Clever / Intelligent,Overwhelming</word>
+        <word>安易,More than others / Redoubled,Easygoing / Simplistic,Falsification / Tampering,Having enough of / Fully enjoying,Easygoing / Simplistic</word>
+        <word>安堵,To bounce / To liven up,Conclusion / Consequence,Relief / Peace of mind,To drift / To float / To waft,Relief / Peace of mind</word>
+        <word>異議,Objection / Dissent,Huge / Vast / Extensive,Redundant / Verbose,Drastic / Fundamental,Objection / Dissent</word>
+        <word>遺憾,Inexperienced / Immature / Unskilled,Regrettable / Unfortunate,Mild / Gentle / Harmonious,Restoration / Return / Reduction,Regrettable / Unfortunate</word>
+        <word>萎縮,Withering / Shrinking back,To be worth / To deserve / To merit,Pending issue,Redundant / Verbose,Withering / Shrinking back</word>
+        <word>依拠,Dependence / Basing upon,Complicated / Troublesome,Withering / Shrinking back,Appraisal / Expert judgment,Dependence / Basing upon</word>
+        <word>一瞥,Alienation / Estrangement,Quick glance,Concealment / Cover-up,Miserable / Tragic / Disastrous,Quick glance</word>
+        <word>一躍,Influential / Powerful / Strong,Revival / Reconstruction / Recovery,In one leap / Suddenly,Withering / Shrinking back,In one leap / Suddenly</word>
+        <word>隠蔽,Emission / Radiation / Letting off steam,Regrettable / Unfortunate,Concealment / Cover-up,Honorable / Graceful / Sportsmanlike,Concealment / Cover-up</word>
+        <word>陰鬱,Steady / Reliable,Mediation / Good offices,Gloomy / Melancholy,To happen to see / To spot,Gloomy / Melancholy</word>
+        <word>迂回,Vague / Obscure / Hazy,Tension / Strain,Detour,Less than / Falling short of,Detour</word>
+        <word>鬱憤,Provisional / Tentative,Foundation / Basis / Base,Prosperity / Thriving business,Pent-up resentment,Pent-up resentment</word>
+        <word>擁護,Expression / Declaration / Statement,Transformation / Upheaval / Reform,Protection / Advocacy,Wide / Extensive / Broad,Protection / Advocacy</word>
+        <word>横暴,Worry / Concern / Anxiety,Correction / Rectification,Tyranny / Arrogance,Swift / Prompt,Tyranny / Arrogance</word>
+        <word>謳歌,Singing the praises / Enjoying,Personal connections / Network,Tension / Strain,Wise / Clever / Intelligent,Singing the praises / Enjoying</word>
+        <word>憶測,Falling under / Corresponding to,Speculation / Guesswork,Compromise,Promotion / Advancement,Speculation / Guesswork</word>
+        <word>穏健,Moderate / Temperate,Evaluation / Assessment / Valuation,Pale / Faint / Light,Worry / Concern / Anxiety,Moderate / Temperate</word>
+        <word>恩恵,Crowd / Close formation / Dense,Blessing / Benefit,Reasoning / Deduction,Perfect / Flawless / Complete,Blessing / Benefit</word>
+        <word>改竄,Relief / Peace of mind,Falsification / Tampering,Promotion / Advancement,Scheming / Plotting,Falsification / Tampering</word>
+        <word>懐疑,Skepticism / Doubt,Evaluation / Assessment / Valuation,Complete sweep / Eradication,Completion / Conclusion,Skepticism / Doubt</word>
+        <word>壊滅,Tension / Strain,Foremost / Very first,Total destruction,Pending issue,Total destruction</word>
+        <word>介在,Wide / Extensive / Broad,Completion / Conclusion,Intervention / Lying between,Humiliation / Disgrace,Intervention / Lying between</word>
+        <word>画策,True intention / Real feelings,Rest / Quiet / Repose,Scheming / Plotting,Policy / Measure / Action plan,Scheming / Plotting</word>
+        <word>革新,Enormous / Vast,Hasty and sloppy,Innovation / Reform,Background / Backdrop / Context,Innovation / Reform</word>
+        <word>確執,Impatience / Irritation,Prejudgment / Prediction / Foretelling,Discord / Strife,Obsession / Attachment,Discord / Strife</word>
+        <word>過酷,Harmonious / Peaceful / Amicable,Suggestion / Implication,Conclusion / Consequence,Harsh / Severe,Harsh / Severe</word>
+        <word>誇張,To harm / To impair / To damage,Cutoff / Interruption,Wise / Clever / Intelligent,Exaggeration,Exaggeration</word>
+        <word>干渉,Interference / Meddling,Offsetting / Canceling out,To tighten / To fasten,Pent-up resentment,Interference / Meddling</word>
+        <word>簡潔,Thorough investigation / Inquiry,Smooth / Fluent / Velvety,Opinion / Point of view / Interpretation,Concise / Brief,Concise / Brief</word>
+        <word>貫徹,To wear / To carry / To take on,Sign / Omen / Indication,Carrying through / Accomplishing,Rest / Relaxation / Repose,Carrying through / Accomplishing</word>
+        <word>頑固,Concise / Brief,Falling under / Corresponding to,Breeding / Propagation / Multiplication,Stubborn / Obstinate,Stubborn / Obstinate</word>
+        <word>危惧,Gradual progress,Apprehension / Misgiving,Provisional / Tentative,Regulation / Control / Restriction,Apprehension / Misgiving</word>
+        <word>帰結,Setback / Frustration,To fear / To have misgivings,Bold / Daring / Audacious,Conclusion / Consequence,Conclusion / Consequence</word>
+        <word>希薄,Casual / Easy / Nonchalant,Thin / Weak / Sparse,Retroactivity,Decline / Decay,Thin / Weak / Sparse</word>
+        <word>規範,Norm / Standard,To wear / To carry / To take on,Skepticism / Doubt,Bold / Daring / Audacious,Norm / Standard</word>
+        <word>欺瞞,Complication / Entanglement,Deception / Fraud,Foundation / Basis / Base,History / Pedigree / Lineage,Deception / Fraud</word>
+        <word>糾弾,Crowd / Close formation / Dense,Evenly matched / Equal / On par,Denunciation / Censure,Smooth / Harmonious,Denunciation / Censure</word>
+        <word>窮地,Exaggeration,Framework / Structure / Outline,Chaos / Confusion,Predicament / Tight spot,Predicament / Tight spot</word>
+        <word>享受,Musical accompaniment,Offsetting / Canceling out,Enjoyment / Receiving,New building / New construction,Enjoyment / Receiving</word>
+        <word>脅威,Immersion / Absorption / Devotion,Threat / Menace,Complete sweep / Eradication,Scraping together / Devising,Threat / Menace</word>
+        <word>強固,Frequent / Incessant,Firm / Solid / Strong,Predicament / Tight spot,Simple / Modest / Frugal,Firm / Solid / Strong</word>
+        <word>均衡,To take back / To regain / To recover,Lesson / Precept / Moral,Scraping together / Devising,Equilibrium / Balance,Equilibrium / Balance</word>
+        <word>緊迫,Tension / Strain,Ostentation / Showing off,Acquisition / Obtaining,Demand / Request / Desire,Tension / Strain</word>
+        <word>屈辱,Announcement / Unveiling / Presentation,Humiliation / Disgrace,Restoration / Return / Reduction,Brilliant / Splendid / Glorious,Humiliation / Disgrace</word>
+        <word>軽蔑,Demand / Request / Desire,Full-scale / Genuine / In earnest,Contempt / Scorn,Skepticism / Doubt,Contempt / Scorn</word>
+        <word>継承,Inheritance / Succession,Approval / Endorsement,Exaggeration,To take on / To shoulder,Inheritance / Succession</word>
+        <word>懸案,Skepticism / Doubt,Details / Circumstances / Sequence,Pending issue,Wide / Extensive / Broad,Pending issue</word>
+        <word>謙虚,Humble / Modest,Cooperation / Coordination / Link,Procurement / Supply / Raising funds,Gradual progress,Humble / Modest</word>
+        <word>堅実,Clinging to / Persistence,Steady / Reliable,Personal connections / Network,Uniform / Standardized,Steady / Reliable</word>
+        <word>厳格,True intention / Real feelings,To advocate / To chant / To recite,Firm / Solid / Strong,Strict / Rigorous,Strict / Rigorous</word>
+        <word>孤立,Isolation,Apprehension / Misgiving,Drastic / Large-scale / Substantial,To harm / To impair / To damage,Isolation</word>
+        <word>固執,Clinging to / Persistence,Workforce / Hands / Help,To yearn for / To adore / To admire,Provisional / Tentative,Clinging to / Persistence</word>
+        <word>誇示,Outflow / Leak / Drain,Innocent / Naive / Artless,True intention / Real feelings,Ostentation / Showing off,Ostentation / Showing off</word>
+        <word>枯渇,To hide / To keep to oneself,Frank / Candid / Straightforward,Depletion / Exhaustion,Regulation / Control / Restriction,Depletion / Exhaustion</word>
+        <word>鼓舞,Defect / Flaw / Inadequacy,Deed / Act / Doing,Encouragement / Inspiration,Trees and shrubs,Encouragement / Inspiration</word>
+        <word>高潔,Musical accompaniment,Noble / Lofty,Instruction / Order / Direction,Lesson / Precept / Moral,Noble / Lofty</word>
+        <word>拘束,Optical illusion / Misconception,Consideration / Allowance,Beautiful / Lovely / Graceful,Restraint / Restriction,Restraint / Restriction</word>
+        <word>更迭,Dismissal / Reshuffle,Raising a question / Filing a suit,Regrettable / Unfortunate,Bold / Daring / Audacious,Dismissal / Reshuffle</word>
+        <word>混沌,Alienation / Estrangement,Execution / Carrying out,Chaos / Confusion,Decline / Decay,Chaos / Confusion</word>
+        <word>挫折,Setback / Frustration,Compromise,Cooperation / Coordination / Link,Outflow / Leak / Drain,Setback / Frustration</word>
+        <word>錯覚,Groping / Searching for,Optical illusion / Misconception,Crowd / Turnout of people,Cowardly / Timid / Fainthearted,Optical illusion / Misconception</word>
+        <word>刷新,Rapid progress / Leap forward,Renewal / Overhaul,Details / Circumstances / Sequence,Wise / Clever / Intelligent,Renewal / Overhaul</word>
+        <word>賛同,To refuse / To reject / To decline,Swift / Prompt,Relief / Peace of mind,Approval / Endorsement,Approval / Endorsement</word>
+        <word>惨劇,Suggestion / Implication,Simple / Modest / Frugal,To block / To obstruct / To interrupt,Tragedy / Catastrophe,Tragedy / Catastrophe</word>
+        <word>暫定,Provisional / Tentative,Interference / Meddling,Polishing text / Revision,Easy / Simple / Light,Provisional / Tentative</word>
+        <word>示唆,To lift up / To flatter / To praise,Suggestion / Implication,Ingenious / Skillful,Consultation / Inquiry,Suggestion / Implication</word>
+        <word>諮問,Redundant / Verbose,Obstruction / Hindrance,Consultation / Inquiry,Personal connections / Network,Consultation / Inquiry</word>
+        <word>失墜,Wiping out / Dispelling,Loss of prestige / Fall,To brood over / To obsess over,Prosperity / Thriving business,Loss of prestige / Fall</word>
+        <word>遮断,Remarkable / Striking / Brilliant,Cutoff / Interruption,Loss of prestige / Fall,Orbit / Track / Proper course,Cutoff / Interruption</word>
+        <word>収拾,Perfect / Flawless / Complete,Judgment / Decision / Adjudication,Foolish / Stupid,Bringing under control,Bringing under control</word>
+        <word>収束,Musical accompaniment,To escape / To evade,Conclusion / Consequence,Convergence / Subsiding,Convergence / Subsiding</word>
+        <word>従順,Obedient / Docile,Announcement / Unveiling / Presentation,Carrying through / Accomplishing,Withering / Shrinking back,Obedient / Docile</word>
+        <word>熟考,Unbearable / Intolerable,Careful consideration,Concealment / Cover-up,Redundant / Verbose,Careful consideration</word>
+        <word>遵守,Complicated / Troublesome,Scraping together / Devising,Overwhelming,Compliance / Observance,Compliance / Observance</word>
+        <word>巡回,Patrol / Making rounds,To tighten / To fasten,Procurement / Supply / Raising funds,History / Pedigree / Lineage,Patrol / Making rounds</word>
+        <word>償還,Redemption / Repayment,Redundant / Verbose,Cruel / Brutal / Merciless,Transition / Vicissitudes,Redemption / Repayment</word>
+        <word>焦燥,Simple / Modest / Frugal,Compromise,Groping / Searching for,Impatience / Irritation,Impatience / Irritation</word>
+        <word>譲歩,Concession / Compromise,Beautiful / Lovely / Graceful,At any time / As needed,Outflow / Leak / Drain,Concession / Compromise</word>
+        <word>冗長,Structure / Construction / Makeup,Basis / Grounds / Foundation,Redundant / Verbose,Stubborn / Obstinate,Redundant / Verbose</word>
+        <word>侵害,Threat / Menace,Demand / Request / Desire,Inclination / Slope / Tilt,Infringement / Violation,Infringement / Violation</word>
+        <word>浸透,Easy / Simple / Light,Permeation / Penetration,Blockade / Impasse,To be moistened / To profit,Permeation / Penetration</word>
+        <word>真摯,Quick glance,Sincere / Earnest,Deeply satisfying / Congenial,Orbit / Track / Proper course,Sincere / Earnest</word>
+        <word>斟酌,Raising funds / Scraping together,Foundation / Basis / Base,Intense / Powerful / Strong,Consideration / Allowance,Consideration / Allowance</word>
+        <word>迅速,To escape / To evade,Innocent / Naive / Artless,Offsetting / Canceling out,Swift / Prompt,Swift / Prompt</word>
+        <word>衰退,Decline / Decay,Announcement / Unveiling / Presentation,To retreat / To withdraw / To step down,Loss of prestige / Fall,Decline / Decay</word>
+        <word>推敲,Details / Circumstances / Sequence,Foundation / Basis / Base,Evaluation / Assessment / Valuation,Polishing text / Revision,Polishing text / Revision</word>
+        <word>是正,Inspection / Reading,Worry / Concern / Anxiety,Explanation / Vindication / Defense,Correction / Rectification,Correction / Rectification</word>
+        <word>脆弱,Withering / Shrinking back,Outflow / Leak / Drain,Fragile / Vulnerable,Pale / Faint / Light,Fragile / Vulnerable</word>
+        <word>切実,Pleasant / Comfortable / Refreshing,Subscription to a publication,Urgent / Keen / Pressing,Foremost / Very first,Urgent / Keen / Pressing</word>
+        <word>拙速,To engage in / To participate in,Hasty and sloppy,Agreement / Coincidence,To soak in / To permeate / To sting,Hasty and sloppy</word>
+        <word>漸進,Scheming / Plotting,Attachment / Affection / Fondness,Gradual progress,Thin / Weak / Sparse,Gradual progress</word>
+        <word>疎外,Predicament / Tight spot,Alienation / Estrangement,Prejudgment / Prediction / Foretelling,To yearn for / To adore / To admire,Alienation / Estrangement</word>
+        <word>阻害,Appraisal / Expert judgment,Obstruction / Hindrance,Protection / Advocacy,Total destruction,Obstruction / Hindrance</word>
+        <word>遡及,Musical accompaniment,Retroactivity,Restoration / Recovery / Rehabilitation,Offsetting / Canceling out,Retroactivity</word>
+        <word>壮大,Obstacle / Hindrance / Impediment,Huge / Vast / Extensive,Grand / Magnificent,Background / Backdrop / Context,Grand / Magnificent</word>
+        <word>相殺,Offsetting / Canceling out,Loss of prestige / Fall,Undeniable / Cannot be denied,Preparedness / Mental attitude,Offsetting / Canceling out</word>
+        <word>打開,Trees and shrubs,Breakthrough,Restraint / Restriction,To take on / To shoulder,Breakthrough</word>
+        <word>怠慢,Postponement / Grace period,Negligence / Laziness,To harm / To impair / To damage,Deviation / Departure,Negligence / Laziness</word>
+        <word>対峙,Confrontation / Facing off,Clinging to / Persistence,Full command / Free use,Prejudice / Bias,Confrontation / Facing off</word>
+        <word>陳腐,Appraisal / Expert judgment,Carrying through / Accomplishing,Trite / Hackneyed / Stale,Vague / Ambiguous,Trite / Hackneyed / Stale</word>
+        <word>追従,Flattery / Blind following,To take back / To regain / To recover,Fragile / Vulnerable,To advocate / To chant / To recite,Flattery / Blind following</word>
+        <word>停滞,Stagnation,Inexperienced / Immature / Unskilled,Deed / Act / Doing,Ingenious / Skillful,Stagnation</word>
+        <word>摘発,Exposure / Uncovering,Predicament / Tight spot,Casual / Easy / Nonchalant,To escape / To evade,Exposure / Uncovering</word>
+        <word>撤回,Analysis / Breakdown,To perish / To go to ruin / To die out,Simple / Modest / Frugal,Withdrawal / Retraction,Withdrawal / Retraction</word>
+        <word>徹底,Thoroughness,To obstruct / To block / To hinder,Retroactivity,To spend / To devote / To expend,Thoroughness</word>
+        <word>転嫁,Exemption / Immunity / Remission,Promotion / Advancement,Shifting blame,Universal / Omnipresent,Shifting blame</word>
+        <word>頓挫,To refuse / To reject / To decline,Deadlock / Stall,Singing the praises / Enjoying,To lose sight of / To miss,Deadlock / Stall</word>
+        <word>難航,To advocate / To chant / To recite,Easy / Simple / Light,Rough going / Delay,Indication / Sign / Presence / Hint,Rough going / Delay</word>
+        <word>捻出,Intense / Powerful / Strong,Obstruction / Hindrance,Scraping together / Devising,Ingenious / Skillful,Scraping together / Devising</word>
+        <word>破綻,Collapse / Bankruptcy,Pent-up resentment,Skepticism / Doubt,To exhaust / To devote / To serve,Collapse / Bankruptcy</word>
+        <word>排他,Less than / Falling short of,Stagnation,Exclusion / Exclusivity,Analysis / Breakdown,Exclusion / Exclusivity</word>
+        <word>抜本,Transition / Change / Shift,Contract / Agreement,Now / At this late stage,Drastic / Fundamental,Drastic / Fundamental</word>
+        <word>反駁,Refutation / Rebuttal,Honorable / Graceful / Sportsmanlike,Influential / Powerful / Strong,Outline / Summary / Gist,Refutation / Rebuttal</word>
+        <word>煩雑,To tighten / To fasten,Urgent / Keen / Pressing,Complicated / Troublesome,Sincere / Honest / Faithful,Complicated / Troublesome</word>
+        <word>悲観,Dismissal / Reshuffle,Undeniable / Cannot be denied,Pessimism,To report / To inform / To repay,Pessimism</word>
+        <word>卑屈,Former site / Ruins,Frequent / Incessant,Complete sweep / Eradication,Servile / Mean-spirited,Servile / Mean-spirited</word>
+        <word>逼迫,Outline / Summary / Gist,Tightness / Impending crisis,Strength / Strong point / Advantage,Refutation / Rebuttal,Tightness / Impending crisis</word>
+        <word>払拭,Hurriedly / In haste / Suddenly,Rest / Relaxation / Repose,Healthy / Vigorous / Sound,Wiping out / Dispelling,Wiping out / Dispelling</word>
+        <word>普遍,Approval / Endorsement,Universal / Omnipresent,Purchase / Buying / Procurement,Immediate future / Before one's eyes,Universal / Omnipresent</word>
+        <word>紛糾,Complication / Entanglement,To insist on / To persist in saying,Firm / Vigorous / Unyielding,Skepticism / Doubt,Complication / Entanglement</word>
+        <word>閉塞,Moving to a new post / Assignment,Blockade / Impasse,Excitement / Arousal / Agitation,Humiliation / Disgrace,Blockade / Impasse</word>
+        <word>偏見,Groping / Searching for,Contribution,Agreement / Mutual consent,Prejudice / Bias,Prejudice / Bias</word>
+        <word>包括,Full command / Free use,Comprehensive / Inclusive,Pale / Faint / Light,Wiping out / Dispelling,Comprehensive / Inclusive</word>
+        <word>膨大,To store / To save up / To accumulate,Enormous / Vast,Perfect / Flawless / Complete,Contempt / Scorn,Enormous / Vast</word>
+        <word>模索,Gloomy / Melancholy,Groping / Searching for,Hasty and sloppy,Exemption / Immunity / Remission,Groping / Searching for</word>
+        <word>黙認,To break / To demolish,Attachment / Affection / Fondness,Tacit approval / Turning a blind eye,Crowd / Turnout of people,Tacit approval / Turning a blind eye</word>
+        <word>猶予,Thoroughness,Innocent / Naive / Artless,To hinder / To harm / To affect badly,Postponement / Grace period,Postponement / Grace period</word>
+        <word>凌駕,To take on / To shoulder,Surpassing / Outdoing,Pride / Obstinacy / Willpower,Reasoning / Deduction,Surpassing / Outdoing</word>
+        <word>大胆,To neglect / To be negligent in,Bold / Daring / Audacious,Confrontation / Facing directly,Falsification / Tampering,Bold / Daring / Audacious</word>
+        <word>不振,Agreement / Coincidence,Slump / Stagnation / Dullness,To overlook / To fail to notice,Provisional / Tentative,Slump / Stagnation / Dullness</word>
+        <word>率直,Pleasant / Comfortable / Refreshing,Frank / Candid / Straightforward,Urgent / Keen / Pressing,Main plot / Main course,Frank / Candid / Straightforward</word>
+        <word>強烈,Intense / Powerful / Strong,Concession / Compromise,Loss of prestige / Fall,Urgent / Keen / Pressing,Intense / Powerful / Strong</word>
+        <word>和やか,Falsification / Tampering,To spend / To devote / To expend,Sincere / Earnest,Mild / Gentle / Harmonious,Mild / Gentle / Harmonious</word>
+        <word>滑らか,Smooth / Fluent / Velvety,Outline / Summary / Gist,Humiliation / Disgrace,Restraint / Restriction,Smooth / Fluent / Velvety</word>
+        <word>清々しい,Refreshing / Fresh / Clear,Prominent / Leading / Foremost,Full-scale / Genuine / In earnest,Pale / Faint / Light,Refreshing / Fresh / Clear</word>
+        <word>紛らわしい,Confusing / Misleading / Ambiguous,Hasty and sloppy,Pessimism,Emission / Radiation / Letting off steam,Confusing / Misleading / Ambiguous</word>
+        <word>鬱陶しい,Crowd / Turnout of people,Deception / Fraud,Trees and shrubs,Gloomy / Depressing / Annoying,Gloomy / Depressing / Annoying</word>
+        <word>忌まわしい,Integration / Unification / Consolidation,Promotion / Advancement,Unpleasant / Detestable / Abominable,Equilibrium / Balance,Unpleasant / Detestable / Abominable</word>
+        <word>容易い,Quick / Nimble / Agile / Swift,Explanation / Vindication / Defense,Easy / Simple / Light,Exposure / Disclosure / Revelation,Easy / Simple / Light</word>
+        <word>素っ気ない,Comical / Funny / Ridiculous,Rapid progress / Leap forward,Undulation / Ups and downs,Blunt / Cold / Curt,Blunt / Cold / Curt</word>
+        <word>麗しい,To lose sight of / To miss,Beautiful / Lovely / Graceful,More than others / Redoubled,Restoration / Return / Reduction,Beautiful / Lovely / Graceful</word>
+        <word>完璧,To fall into disuse / To go out of style,Perfect / Flawless / Complete,Disparity / Gap / Differential,Crowd / Throng / Multitude,Perfect / Flawless / Complete</word>
+        <word>本格的,Full-scale / Genuine / In earnest,Harmonious / Peaceful / Amicable,Preparedness / Mental attitude,Concise / Brief,Full-scale / Genuine / In earnest</word>
+        <word>有力,Miserable / Tragic / Disastrous,Influential / Powerful / Strong,Foundation / Basis / Base,Conclusion / Consequence,Influential / Powerful / Strong</word>
+        <word>気軽,Obedient / Docile,Having enough of / Fully enjoying,Lighthearted / Casual / Carefree,Attachment / Affection / Fondness,Lighthearted / Casual / Carefree</word>
+        <word>手軽,Easy / Simple / Handy,Careful / Meticulous / Prudent,To soften / To calm down / To ease,Breakthrough,Easy / Simple / Handy</word>
+        <word>大幅,Exemption / Immunity / Remission,Exclusion / Exclusivity,Long-cherished desire / Wish,Drastic / Large-scale / Substantial,Drastic / Large-scale / Substantial</word>
+        <word>円満,Frequent / Incessant,Harmonious / Peaceful / Amicable,Healthy / Vigorous / Sound,Integration / Unification / Consolidation,Harmonious / Peaceful / Amicable</word>
+        <word>窮屈,To fall into disuse / To go out of style,Tight / Cramped / Stiff / Rigid,Smooth / Fluent / Velvety,Excitement / Arousal / Agitation,Tight / Cramped / Stiff / Rigid</word>
+        <word>残酷,Remarkable / Striking / Brilliant,Beautiful / Lovely / Graceful,Cruel / Brutal / Merciless,Crowd / Close formation / Dense,Cruel / Brutal / Merciless</word>
+        <word>極端,Withering / Shrinking back,Unity / Solidarity / Cohesion,Stagnation,Extreme / Extremity,Extreme / Extremity</word>
+        <word>無邪気,Tension / Strain,To pay in advance / To advance money,Casual / Easy / Nonchalant,Innocent / Naive / Artless,Innocent / Naive / Artless</word>
+        <word>柔軟,Flexible / Pliable / Adaptable,Indication / Sign / Presence / Hint,Infringement / Violation,Restraint / Restriction,Flexible / Pliable / Adaptable</word>
+        <word>無難,Blunt / Cold / Curt,Disparity / Gap / Differential,Promotion / Advancement,Safe / Passable / Acceptable,Safe / Passable / Acceptable</word>
+        <word>誠実,Contribution,Sincere / Honest / Faithful,To be diverted / To blend in,Evaluation / Assessment / Valuation,Sincere / Honest / Faithful</word>
+        <word>臆病,Confrontation / Facing off,Withering / Shrinking back,Thin / Weak / Sparse,Cowardly / Timid / Fainthearted,Cowardly / Timid / Fainthearted</word>
+        <word>悲惨,Enjoyment / Receiving,Announcement / Unveiling / Presentation,History / Pedigree / Lineage,Miserable / Tragic / Disastrous,Miserable / Tragic / Disastrous</word>
+        <word>滑稽,To perish / To go to ruin / To die out,Sign / Omen / Indication,Comical / Funny / Ridiculous,Foolish / Stupid,Comical / Funny / Ridiculous</word>
+        <word>未熟,Firm / Solid / Strong,Encouragement / Inspiration,Inexperienced / Immature / Unskilled,Apprehension / Misgiving,Inexperienced / Immature / Unskilled</word>
+        <word>繁殖,Immediate future / Before one's eyes,To harm / To impair / To damage,Part of a whole / One link,Breeding / Propagation / Multiplication,Breeding / Propagation / Multiplication</word>
+        <word>適応,Adaptation / Adjustment,Depletion / Exhaustion,Offsetting / Canceling out,To entrust / To leave in care,Adaptation / Adjustment</word>
+        <word>仮説,Exceptional talent / Outstanding person,Hypothesis / Assumption,Surpassing / Outdoing,Reform / Innovation,Hypothesis / Assumption</word>
+        <word>構造,Obstacle / Hindrance / Impediment,Structure / Construction / Makeup,Inclination / Slope / Tilt,To entrust / To leave in care,Structure / Construction / Makeup</word>
+        <word>体系,Restoration / Return / Reduction,Damage / Breakage,Deviation / Departure,System / Organization / Framework,System / Organization / Framework</word>
+        <word>枠組み,Excerpt / Extract / Selection,To exhaust / To devote / To serve,Adaptation / Adjustment,Framework / Structure / Outline,Framework / Structure / Outline</word>
+        <word>本質,Essence / True nature / Substance,Exposure / Disclosure / Revelation,Posture / Attitude / Stance,Sounding out / Exploring reaction,Essence / True nature / Substance</word>
+        <word>認識,Relief / Peace of mind,Detour,To clash / To disagree / To cross paths,Recognition / Awareness / Cognition,Recognition / Awareness / Cognition</word>
+        <word>価値観,Steady / Reliable,Mediation / Good offices,Sense of values / Worldview,Restraint / Restriction,Sense of values / Worldview</word>
+        <word>見解,To spend / To devote / To expend,Opinion / Point of view / Interpretation,Resignation,Crowd / Close formation / Dense,Opinion / Point of view / Interpretation</word>
+        <word>視点,Exhibition / Display / Show,Viewpoint / Perspective / Standpoint,Polishing text / Revision,To soften / To calm down / To ease,Viewpoint / Perspective / Standpoint</word>
+        <word>施策,Short-handed / Thinly guarded,Policy / Measure / Action plan,Restraint / Restriction,To be biased / To lean toward,Policy / Measure / Action plan</word>
+        <word>格差,Disparity / Gap / Differential,Deed / Act / Doing,Gradual progress,Negligence / Laziness,Disparity / Gap / Differential</word>
+        <word>変革,Transformation / Upheaval / Reform,Prominent / Leading / Foremost,Transition / Vicissitudes,Exemption / Immunity / Remission,Transformation / Upheaval / Reform</word>
+        <word>普及,Expression / Declaration / Statement,Diffusion / Spread / Popularization,Energetic / Vigorous / Tireless,Concealment / Cover-up,Diffusion / Spread / Popularization</word>
+        <word>適切,To yearn for / To adore / To admire,Attachment / Affection / Fondness,Appropriate / Suitable / Pertinent,To lift up / To flatter / To praise,Appropriate / Suitable / Pertinent</word>
+        <word>評価,To neglect / To be negligent in,Casual / Easy / Nonchalant,Acquisition / Obtaining,Evaluation / Assessment / Valuation,Evaluation / Assessment / Valuation</word>
+        <word>判断,To lose sight of / To miss,Harmonious / Peaceful / Amicable,Prospect / Expectation / Chance,Judgment / Decision / Adjudication,Judgment / Decision / Adjudication</word>
+        <word>分析,Universal / Omnipresent,Reclamation / Pioneering / Development,Analysis / Breakdown,Lighthearted / Casual / Carefree,Analysis / Breakdown</word>
+        <word>実証,Debt / Liability / Obligation,Empirical proof / Demonstration,Structure / Construction / Makeup,Scraping together / Devising,Empirical proof / Demonstration</word>
+        <word>姿勢,Workforce / Hands / Help,Detailed / Meticulous / Faithful,Posture / Attitude / Stance,Deeply satisfying / Congenial,Posture / Attitude / Stance</word>
+        <word>傾向,Profit / Benefit / Gain,Tendency / Trend / Inclination,Enormous / Vast,Dismissal / Reshuffle,Tendency / Trend / Inclination</word>
+        <word>購買,Simple / Modest / Frugal,Purchase / Buying / Procurement,To store / To save up / To accumulate,Confrontation / Facing off,Purchase / Buying / Procurement</word>
+        <word>購読,Adding / Seasoning / Taking into account,Confusing / Misleading / Ambiguous,Subscription to a publication,Excerpt / Extract / Selection,Subscription to a publication</word>
+        <word>購入,Musical accompaniment,To neglect / To be negligent in,Urgent / Keen / Pressing,Purchase / Buying,Purchase / Buying</word>
+        <word>小売,To bounce / To liven up,Restoration / Recovery / Rehabilitation,Retail sale,Full command / Free use,Retail sale</word>
+        <word>新築,New building / New construction,Immediate future / Before one's eyes,Background / Backdrop / Context,Careful consideration,New building / New construction</word>
+        <word>余儀なく,To overturn / To overthrow,Unavoidably / Forced to,Obvious / Evident / Unmistakable,Contract / Agreement,Unavoidably / Forced to</word>
     </option>
     <Match>
+        <word>繁盛,はんじょう</word>
+        <word>契約,けいやく</word>
+        <word>潤う,うるおう</word>
+        <word>手薄,てうす</word>
+        <word>壊す,こわす</word>
+        <word>華々しい,はなばなしい</word>
+        <word>本筋,ほんすじ</word>
+        <word>伴奏,ばんそう</word>
+        <word>推理,すいり</word>
+        <word>極めて,きわめて</word>
+        <word>練る,ねる</word>
+        <word>締める,しめる</word>
+        <word>利益,りえき</word>
+        <word>逃れる,のがれる</word>
+        <word>考慮,こうりょ</word>
+        <word>遮る,さえぎる</word>
+        <word>根拠,こんきょ</word>
+        <word>肝心,かんじん</word>
+        <word>鈍る,にぶる</word>
+        <word>漠然,ばくぜん</word>
+        <word>閲覧,えつらん</word>
+        <word>釈明,しゃくめい</word>
+        <word>合併,がっぺい</word>
+        <word>兆し,きざし</word>
+        <word>群衆,ぐんしゅう</word>
+        <word>覆す,くつがえす</word>
+        <word>克明,こくめい</word>
+        <word>心地よい,ここちよい</word>
+        <word>踏襲,とうしゅう</word>
+        <word>改革,かいかく</word>
+        <word>枠,わく</word>
+        <word>網羅,もうら</word>
+        <word>名誉,めいよ</word>
+        <word>費やす,ついやす</word>
+        <word>由緒,ゆいしょ</word>
+        <word>手際,てぎわ</word>
+        <word>愚か,おろか</word>
+        <word>巧妙,こうみょう</word>
+        <word>憩い,いこい</word>
+        <word>需要,じゅよう</word>
+        <word>緩和,かんわ</word>
+        <word>跡地,あとち</word>
+        <word>躍進,やくしん</word>
+        <word>遂行,すいこう</word>
+        <word>凝縮,ぎょうしゅく</word>
+        <word>健やか,すこやか</word>
+        <word>中枢,ちゅうすう</word>
+        <word>否めない,いなめない</word>
+        <word>概略,がいりゃく</word>
+        <word>臨む,のぞむ</word>
+        <word>督促,とくそく</word>
+        <word>漂う,ただよう</word>
+        <word>厳正,げんせい</word>
+        <word>拒む,こばむ</word>
+        <word>添付,てんぷ</word>
+        <word>慕う,したう</word>
+        <word>破損,はそん</word>
+        <word>承諾,しょうだく</word>
+        <word>淡い,あわい</word>
+        <word>画一的,かくいつてき</word>
+        <word>興奮,こうふん</word>
+        <word>唱える,となえる</word>
+        <word>変遷,へんせん</word>
+        <word>値する,あたいする</word>
+        <word>随時,ずいじ</word>
+        <word>励む,はげむ</word>
+        <word>樹木,じゅもく</word>
+        <word>蓄える,たくわえる</word>
+        <word>陳列,ちんれつ</word>
+        <word>華やか,はなやか</word>
+        <word>鑑定,かんてい</word>
+        <word>偏る,かたよる</word>
+        <word>人脈,じんみゃく</word>
+        <word>賢い,かしこい</word>
+        <word>顕著,けんちょ</word>
+        <word>多岐,たき</word>
+        <word>廃れる,すたれる</word>
+        <word>相場,そうば</word>
+        <word>潤す,うるおす</word>
+        <word>殺菌,さっきん</word>
+        <word>託す,たくす</word>
+        <word>傾斜,けいしゃ</word>
+        <word>阻む,はばむ</word>
+        <word>暴露,ばくろ</word>
+        <word>開拓,かいたく</word>
+        <word>復興,ふっこう</word>
+        <word>怠る,おこたる</word>
+        <word>了承,りょうしょう</word>
+        <word>指図,さしず</word>
+        <word>巡る,めぐる</word>
+        <word>披露,ひろう</word>
+        <word>砕ける,くだける</word>
+        <word>執着,しゅうちゃく</word>
+        <word>債務,さいむ</word>
+        <word>貢献,こうけん</word>
+        <word>潔い,いさぎよい</word>
+        <word>完結,かんけつ</word>
+        <word>念願,ねんがん</word>
+        <word>本音,ほんね</word>
+        <word>綿密,めんみつ</word>
+        <word>報じる,ほうじる</word>
+        <word>及ぼす,およぼす</word>
+        <word>円滑,えんかつ</word>
+        <word>結束,けっそく</word>
+        <word>背景,はいけい</word>
+        <word>弾む,はずむ</word>
+        <word>実情,じつじょう</word>
+        <word>逸材,いつざい</word>
+        <word>不備,ふび</word>
+        <word>修復,しゅうふく</word>
+        <word>強み,つよみ</word>
+        <word>無謀,むぼう</word>
+        <word>会心,かいしん</word>
+        <word>並行,へいこう</word>
+        <word>抜粋,ばっすい</word>
+        <word>大筋,おおすじ</word>
+        <word>究明,きゅうめい</word>
+        <word>加工,かこう</word>
+        <word>催す,もよおす</word>
+        <word>急遽,きゅうきょ</word>
+        <word>言い張る,いいはる</word>
+        <word>妥協,だきょう</word>
+        <word>寄与,きよ</word>
+        <word>人出,ひとで</word>
+        <word>和らぐ,やわらぐ</word>
+        <word>立て替える,たてかえる</word>
+        <word>一任,いちにん</word>
+        <word>強硬,きょうこう</word>
+        <word>障る,さわる</word>
+        <word>支障,ししょう</word>
+        <word>絶大,ぜつだい</word>
+        <word>予断,よだん</word>
+        <word>可決,かけつ</word>
+        <word>心細い,こころぼそい</word>
+        <word>食い止める,くいとめる</word>
+        <word>異色,いしょく</word>
+        <word>駆使,くし</word>
+        <word>揺らぐ,ゆらぐ</word>
+        <word>稼働,かどう</word>
+        <word>直面,ちょくめん</word>
+        <word>該当,がいとう</word>
+        <word>紛れる,まぎれる</word>
+        <word>合意,ごうい</word>
+        <word>強制,きょうせい</word>
+        <word>幅広い,はばひろい</word>
+        <word>起伏,きふく</word>
+        <word>取り戻す,とりもどす</word>
+        <word>教訓,きょうくん</word>
+        <word>流出,りゅうしゅつ</word>
+        <word>尽くす,つくす</word>
+        <word>頻繁,ひんぱん</word>
+        <word>持ち上げる,もちあげる</word>
+        <word>基盤,きばん</word>
+        <word>見かける,みかける</word>
+        <word>一掃,いっそう</word>
+        <word>染みる,しみる</word>
+        <word>愛着,あいちゃく</word>
+        <word>一環,いっかん</word>
+        <word>打診,だしん</word>
+        <word>経歴,けいれき</word>
+        <word>逸脱,いつだつ</word>
+        <word>表明,ひょうめい</word>
+        <word>精力的,せいりょくてき</word>
+        <word>気がかり,きがかり</word>
+        <word>推移,すいい</word>
+        <word>危ぶむ,あやぶむ</word>
+        <word>歴然,れきぜん</word>
+        <word>密集,みっしゅう</word>
+        <word>発足,ほっそく</word>
+        <word>満喫,まんきつ</word>
+        <word>調達,ちょうたつ</word>
+        <word>細心,さいしん</word>
+        <word>意地,いじ</word>
+        <word>目先,めさき</word>
+        <word>見落とす,みおとす</word>
+        <word>連携,れんけい</word>
+        <word>不服,ふふく</word>
+        <word>目覚ましい,めざましい</word>
+        <word>赴任,ふにん</word>
+        <word>配布,はいふ</word>
+        <word>質素,しっそ</word>
+        <word>見失う,みうしなう</word>
+        <word>免除,めんじょ</word>
+        <word>見込み,みこみ</word>
+        <word>満たない,みたない</word>
+        <word>有数,ゆうすう</word>
+        <word>広大,こうだい</word>
+        <word>秘める,ひめる</word>
+        <word>発散,はっさん</word>
+        <word>仕業,しわざ</word>
+        <word>無造作,むぞうさ</word>
+        <word>総じて,そうじて</word>
+        <word>優位,ゆうい</word>
+        <word>加味,かみ</word>
+        <word>気配,けはい</word>
+        <word>合致,がっち</word>
+        <word>一律,いちりつ</word>
+        <word>心構え,こころがまえ</word>
+        <word>損なう,そこなう</word>
+        <word>工面,くめん</word>
+        <word>抱え込む,かかえこむ</word>
+        <word>裏腹,うらはら</word>
+        <word>耐えがたい,たえがたい</word>
+        <word>携わる,たずさわる</word>
+        <word>人一倍,ひといちばい</word>
+        <word>復旧,ふっきゅう</word>
+        <word>没頭,ぼっとう</word>
+        <word>人手,ひとで</word>
+        <word>今更,いまさら</word>
+        <word>安静,あんせい</word>
+        <word>統合,とうごう</word>
+        <word>辞任,じにん</word>
+        <word>帯びる,おびる</word>
+        <word>軌道,きどう</word>
+        <word>思い詰める,おもいつめる</word>
+        <word>規制,きせい</word>
+        <word>入手,にゅうしゅ</word>
+        <word>素早い,すばやい</word>
+        <word>経緯,けいい</word>
+        <word>退く,しりぞく</word>
+        <word>還元,かんげん</word>
+        <word>閑静,かんせい</word>
+        <word>察する,さっする</word>
+        <word>内訳,うちわけ</word>
+        <word>食い違う,くいちがう</word>
+        <word>過密,かみつ</word>
+        <word>昇進,しょうしん</word>
+        <word>滅びる,ほろびる</word>
+        <word>提起,ていき</word>
+        <word>重複,ちょうふく</word>
+        <word>拠点,きょてん</word>
+        <word>真っ先,まっさき</word>
+        <word>緊密,きんみつ</word>
+        <word>遂げる,とげる</word>
+        <word>要望,ようぼう</word>
+        <word>互角,ごかく</word>
         <word>曖昧,あいまい</word>
         <word>斡旋,あっせん</word>
         <word>圧倒,あっとう</word>
@@ -163,16 +675,12 @@
         <word>遺憾,いかん</word>
         <word>萎縮,いしゅく</word>
         <word>依拠,いきょ</word>
-        <word>逸脱,いつだつ</word>
-        <word>一掃,いっそう</word>
         <word>一瞥,いちべつ</word>
         <word>一躍,いちやく</word>
         <word>隠蔽,いんぺい</word>
         <word>陰鬱,いんうつ</word>
         <word>迂回,うかい</word>
         <word>鬱憤,うっぷん</word>
-        <word>閲覧,えつらん</word>
-        <word>円滑,えんかつ</word>
         <word>沿岸,えんがん</word>
         <word>擁護,ようご</word>
         <word>横暴,おうぼう</word>
@@ -184,8 +692,6 @@
         <word>解除,かいじょ</word>
         <word>懐疑,かいぎ</word>
         <word>懐柔,かいじゅう</word>
-        <word>概略,がいりゃく</word>
-        <word>該当,がいとう</word>
         <word>概念,がいねん</word>
         <word>拡充,かくじゅう</word>
         <word>確執,かくしつ</word>
@@ -201,7 +707,6 @@
         <word>介入,かいにゅう</word>
         <word>介在,かいざい</word>
         <word>邂逅,かいこう</word>
-        <word>緩和,かんわ</word>
         <word>簡潔,かんけつ</word>
         <word>簡素,かんそ</word>
         <word>管轄,かんかつ</word>
@@ -219,7 +724,6 @@
         <word>帰属,きぞく</word>
         <word>帰結,きけつ</word>
         <word>寄贈,きぞう</word>
-        <word>寄与,きよ</word>
         <word>稀少,きしょう</word>
         <word>希薄,きはく</word>
         <word>危惧,きぐ</word>
@@ -237,7 +741,6 @@
         <word>窮地,きゅうち</word>
         <word>窮乏,きゅうぼう</word>
         <word>旧態,きゅうたい</word>
-        <word>強硬,きょうこう</word>
         <word>強靭,きょうじん</word>
         <word>脅威,きょうい</word>
         <word>享楽,きょうらく</word>
@@ -245,12 +748,9 @@
         <word>協賛,きょうさん</word>
         <word>狭隘,きょうあい</word>
         <word>仰天,ぎょうてん</word>
-        <word>凝縮,ぎょうしゅく</word>
         <word>均衡,きんこう</word>
         <word>緊迫,きんぱく</word>
-        <word>緊密,きんみつ</word>
         <word>吟味,ぎんみ</word>
-        <word>駆使,くし</word>
         <word>駆逐,くちく</word>
         <word>屈折,くっせつ</word>
         <word>屈辱,くつじょく</word>
@@ -269,13 +769,11 @@
         <word>欠如,けつじょ</word>
         <word>決起,けっき</word>
         <word>決裂,けつれつ</word>
-        <word>結束,けっそく</word>
         <word>結託,けったく</word>
         <word>謙虚,けんきょ</word>
         <word>謙遜,けんそん</word>
         <word>堅実,けんじつ</word>
         <word>堅牢,けんろう</word>
-        <word>顕著,けんちょ</word>
         <word>顕在,けんざい</word>
         <word>懸念,けねん</word>
         <word>懸案,けんあん</word>
@@ -295,7 +793,6 @@
         <word>孤立,こりつ</word>
         <word>枯渇,こかつ</word>
         <word>鼓舞,こぶ</word>
-        <word>巧妙,こうみょう</word>
         <word>巧緻,こうち</word>
         <word>拘束,こうそく</word>
         <word>拘泥,こうでい</word>
@@ -312,7 +809,6 @@
         <word>混迷,こんめい</word>
         <word>混沌,こんとん</word>
         <word>根底,こんてい</word>
-        <word>根拠,こんきょ</word>
         <word>錯綜,さくそう</word>
         <word>錯覚,さっかく</word>
         <word>刷新,さっしん</word>
@@ -338,7 +834,6 @@
         <word>自負,じふ</word>
         <word>自発,じはつ</word>
         <word>持続,じぞく</word>
-        <word>執着,しゅうちゃく</word>
         <word>執拗,しつよう</word>
         <word>失墜,しっつい</word>
         <word>失脚,しっきゃく</word>
@@ -353,7 +848,6 @@
         <word>従事,じゅうじ</word>
         <word>充足,じゅうそく</word>
         <word>充実,じゅうじつ</word>
-        <word>重複,ちょうふく</word>
         <word>熟慮,じゅくりょ</word>
         <word>熟達,じゅくたつ</word>
         <word>峻厳,しゅんげん</word>
@@ -363,7 +857,6 @@
         <word>所存,しょぞん</word>
         <word>所見,しょけん</word>
         <word>昇華,しょうか</word>
-        <word>昇進,しょうしん</word>
         <word>掌握,しょうあく</word>
         <word>照合,しょうごう</word>
         <word>照会,しょうかい</word>
@@ -385,9 +878,7 @@
         <word>甚大,じんだい</word>
         <word>推奨,すいしょう</word>
         <word>推進,すいしん</word>
-        <word>遂行,すいこう</word>
         <word>衰退,すいたい</word>
-        <word>推移,すいい</word>
         <word>趨勢,すうせい</word>
         <word>崇高,すうこう</word>
         <word>据置,すえおき</word>
@@ -434,10 +925,8 @@
         <word>促進,そくしん</word>
         <word>遜色,そんしょく</word>
         <word>存続,そんぞく</word>
-        <word>妥協,だきょう</word>
         <word>妥当,だとう</word>
         <word>打開,だかい</word>
-        <word>打診,だしん</word>
         <word>惰性,だせい</word>
         <word>滞納,たいのう</word>
         <word>滞留,たいりゅう</word>
@@ -458,7 +947,6 @@
         <word>着眼,ちゃくがん</word>
         <word>着実,ちゃくじつ</word>
         <word>躊躇,ちゅうちょ</word>
-        <word>中枢,ちゅうすう</word>
         <word>仲裁,ちゅうさい</word>
         <word>抽出,ちゅうしゅつ</word>
         <word>跳躍,ちょうやく</word>
@@ -482,7 +970,6 @@
         <word>淘汰,とうた</word>
         <word>統括,とうかつ</word>
         <word>統率,とうそつ</word>
-        <word>踏襲,とうしゅう</word>
         <word>洞察,どうさつ</word>
         <word>動揺,どうよう</word>
         <word>独創,どくそう</word>
@@ -506,7 +993,6 @@
         <word>発端,ほったん</word>
         <word>発露,はつろ</word>
         <word>抜本,ばっぽん</word>
-        <word>抜粋,ばっすい</word>
         <word>氾濫,はんらん</word>
         <word>煩雑,はんざつ</word>
         <word>繁栄,はんえい</word>
@@ -522,7 +1008,6 @@
         <word>謬見,びゅうけん</word>
         <word>描写,びょうしゃ</word>
         <word>頻度,ひんど</word>
-        <word>不備,ふび</word>
         <word>不祥事,ふしょうじ</word>
         <word>不屈,ふくつ</word>
         <word>不毛,ふもう</word>
@@ -539,16 +1024,13 @@
         <word>弊害,へいがい</word>
         <word>偏重,へんちょう</word>
         <word>編纂,へんさん</word>
-        <word>変遷,へんせん</word>
         <word>弁明,べんめい</word>
         <word>包括,ほうかつ</word>
         <word>膨大,ぼうだい</word>
         <word>傍観,ぼうかん</word>
         <word>傍若無人,ぼうじゃくぶじん</word>
         <word>模索,もさく</word>
-        <word>網羅,もうら</word>
         <word>黙認,もくにん</word>
-        <word>躍進,やくしん</word>
         <word>融通,ゆうずう</word>
         <word>猶予,ゆうよ</word>
         <word>憂慮,ゆうりょ</word>
@@ -567,12 +1049,70 @@
         <word>倫理,りんり</word>
         <word>隣接,りんせつ</word>
         <word>類似,るいじ</word>
-        <word>歴然,れきぜん</word>
         <word>廉価,れんか</word>
         <word>露呈,ろてい</word>
         <word>論破,ろんぱ</word>
         <word>論拠,ろんきょ</word>
         <word>和解,わかい</word>
         <word>歪曲,わいきょく</word>
+        <word>大胆,だいたん</word>
+        <word>不振,ふしん</word>
+        <word>率直,そっちょく</word>
+        <word>強烈,きょうれつ</word>
+        <word>和やか,なごやか</word>
+        <word>滑らか,なめらか</word>
+        <word>清々しい,すがすがしい</word>
+        <word>紛らわしい,まぎらわしい</word>
+        <word>鬱陶しい,うっとうしい</word>
+        <word>忌まわしい,いまわしい</word>
+        <word>容易い,たやすい</word>
+        <word>素っ気ない,そっけない</word>
+        <word>麗しい,うるわしい</word>
+        <word>完璧,かんぺき</word>
+        <word>本格的,ほんかくてき</word>
+        <word>有力,ゆうりょく</word>
+        <word>気軽,きがる</word>
+        <word>手軽,てがる</word>
+        <word>大幅,おおはば</word>
+        <word>円満,えんまん</word>
+        <word>窮屈,きゅうくつ</word>
+        <word>残酷,ざんこく</word>
+        <word>極端,きょくたん</word>
+        <word>無邪気,むじゃき</word>
+        <word>柔軟,じゅうなん</word>
+        <word>無難,ぶなん</word>
+        <word>誠実,せいじつ</word>
+        <word>臆病,おくびょう</word>
+        <word>悲惨,ひさん</word>
+        <word>滑稽,こっけい</word>
+        <word>未熟,みじゅく</word>
+        <word>繁殖,はんしょく</word>
+        <word>適応,てきおう</word>
+        <word>仮説,かせつ</word>
+        <word>構造,こうぞう</word>
+        <word>体系,たいけい</word>
+        <word>枠組み,わくぐみ</word>
+        <word>本質,ほんしつ</word>
+        <word>認識,にんしき</word>
+        <word>価値観,かちかん</word>
+        <word>見解,けんかい</word>
+        <word>視点,してん</word>
+        <word>施策,しさく</word>
+        <word>格差,かくさ</word>
+        <word>変革,へんかく</word>
+        <word>普及,ふきゅう</word>
+        <word>適切,てきせつ</word>
+        <word>評価,ひょうか</word>
+        <word>判断,はんだん</word>
+        <word>分析,ぶんせき</word>
+        <word>実証,じっしょう</word>
+        <word>姿勢,しせい</word>
+        <word>傾向,けいこう</word>
+        <word>購買,こうばい</word>
+        <word>購読,こうどく</word>
+        <word>購入,こうにゅう</word>
+        <word>小売,こうり</word>
+        <word>新築,しんちく</word>
+        <word>余儀なく,よぎなく</word>
     </Match>
 </khanjis>
