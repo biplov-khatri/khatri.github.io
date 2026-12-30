@@ -9,8 +9,8 @@
             <item>体重</item>
         </equipment>
         <video>https://www.youtube.com/watch?v=0X0Q8wKLEfo</video>
-        <icon>biplovkhatri.com.np/GymApp/hwIcons/highknees.jpg</icon>
-        <animation>biplovkhatri.com.np/GymApp/hwGif/highKnees.gif</animation>
+        <icon>https://biplovkhatri.com.np/GymApp/hwIcons/highknees.jpg</icon>
+        <animation>https://biplovkhatri.com.np/GymApp/hwGif/highKnees.gif</animation>
         <time>30</time>
         <metValue>6.0</metValue>
         <calories>4.9</calories>
@@ -40,8 +40,8 @@
             <item>体重</item>
         </equipment>
         <video>https://www.youtube.com/watch?v=uLVt6u15L98</video>
-        <icon>biplovkhatri.com.np/GymApp/hwIcons/jumpingjack.jpg</icon>
-        <animation>biplovkhatri.com.np/GymApp/hwGif/jumpingjack.gif</animation>
+        <icon>https://biplovkhatri.com.np/GymApp/hwIcons/jumpingjack.jpg</icon>
+        <animation>https://biplovkhatri.com.np/GymApp/hwGif/jumpingjack.gif</animation>
         <time>30</time>
         <metValue>6.0</metValue>
         <calories>4.9</calories>
@@ -71,8 +71,8 @@
             <item>体重</item>
         </equipment>
         <video>https://www.youtube.com/watch?v=ugW5I-a5A-Q</video>
-        <icon>biplovkhatri.com.np/GymApp/hwIcons/lunges.avif</icon>
-        <animation>biplovkhatri.com.np/GymApp/hwGif/Lunges.gif</animation>
+        <icon>https://biplovkhatri.com.np/GymApp/hwIcons/lunges.jpg</icon>
+        <animation>https://biplovkhatri.com.np/GymApp/hwGif/Lunges.gif</animation>
         <time>30</time>
         <metValue>6.0</metValue>
         <calories>3.1</calories>
@@ -102,8 +102,8 @@
             <item>体重</item>
         </equipment>
         <video>https://www.youtube.com/watch?v=lIn12cb0rcI</video>
-        <icon>biplovkhatri.com.np/GymApp/hwIcons/crunches.avif</icon>
-        <animation>biplovkhatri.com.np/GymApp/hwGif/crunches.gif</animation>
+        <icon>https://biplovkhatri.com.np/GymApp/hwIcons/crunches.jpg</icon>
+        <animation>https://biplovkhatri.com.np/GymApp/hwGif/crunches.gif</animation>
         <time>30</time>
         <metValue>6.0</metValue>
         <calories>1.8</calories>
@@ -133,8 +133,8 @@
             <item>体重</item>
         </equipment>
         <video>https://www.youtube.com/watch?v=v25dawSzRTM</video>
-        <icon>biplovkhatri.com.np/GymApp/hwIcons/plank.webp</icon>
-        <animation>biplovkhatri.com.np/GymApp/hwGif/plank.gif</animation>
+        <icon>https://biplovkhatri.com.np/GymApp/hwIcons/plank.webp</icon>
+        <animation>https://biplovkhatri.com.np/GymApp/hwGif/plank.gif</animation>
         <time>45</time>
         <metValue>4.0</metValue>
         <calories>3.7</calories>
@@ -166,8 +166,8 @@
             <item>壁</item>
         </equipment>
         <video>https://www.youtube.com/watch?v=mDdLC-yKudY</video>
-        <icon>biplovkhatri.com.np/GymApp/hwIcons/wallsit.jpg</icon>
-        <animation>biplovkhatri.com.np/GymApp/hwGif/wall%20sit.gif</animation>
+        <icon>https://biplovkhatri.com.np/GymApp/hwIcons/wallsit.jpg</icon>
+        <animation>https://biplovkhatri.com.np/GymApp/hwGif/wall-sit.gif</animation>
         <time>45</time>
         <metValue>5.5</metValue>
         <calories>3.7</calories>
@@ -199,8 +199,8 @@
             <item>体重</item>
         </equipment>
         <video>https://www.youtube.com/watch?v=WDIpL0pjun0</video>
-        <icon>biplovkhatri.com.np/GymApp/hwIcons/push-up.jpg</icon>
-        <animation>biplovkhatri.com.np/GymApp/hwGif/pushups.gif</animation>
+        <icon>https://biplovkhatri.com.np/GymApp/hwIcons/push-up.jpg</icon>
+        <animation>https://biplovkhatri.com.np/GymApp/hwGif/pushups.gif</animation>
         <time>30</time>
         <metValue>6.0</metValue>
         <calories>4.9</calories>
@@ -230,8 +230,8 @@
             <item>体重</item>
         </equipment>
         <video>https://www.youtube.com/watch?v=XYBLA6zHggA</video>
-        <icon>biplovkhatri.com.np/GymApp/hwIcons/pushupside.avif</icon>
-        <animation>biplovkhatri.com.np/GymApp/hwGif/pushuprotation.gif</animation>
+        <icon>https://biplovkhatri.com.np/GymApp/hwIcons/pushupside.jpg</icon>
+        <animation>https://biplovkhatri.com.np/GymApp/hwGif/pushuprotation.gif</animation>
         <time>30</time>
         <metValue>6.0</metValue>
         <calories>3.1</calories>
@@ -261,8 +261,8 @@
             <item>体重</item>
         </equipment>
         <video>https://www.youtube.com/watch?v=BFOyHDlY2UE</video>
-        <icon>biplovkhatri.com.np/GymApp/hwIcons/sideplank.webp</icon>
-        <animation>biplovkhatri.com.np/GymApp/hwGif/sidePlanks.gif</animation>
+        <icon>https://biplovkhatri.com.np/GymApp/hwIcons/sideplank.webp</icon>
+        <animation>https://biplovkhatri.com.np/GymApp/hwGif/sidePlanks.gif</animation>
         <time>45</time>
         <metValue>4.0</metValue>
         <calories>3.7</calories>
@@ -294,8 +294,8 @@
             <item>体重</item>
         </equipment>
         <video>https://www.youtube.com/watch?v=gcNh17Ckjgg</video>
-        <icon>biplovkhatri.com.np/GymApp/hwIcons/squat.jpg</icon>
-        <animation>biplovkhatri.com.np/GymApp/hwGif/squats.gif</animation>
+        <icon>https://biplovkhatri.com.np/GymApp/hwIcons/squat.jpg</icon>
+        <animation>https://biplovkhatri.com.np/GymApp/hwGif/squats.gif</animation>
         <time>30</time>
         <metValue>6.0</metValue>
         <calories>3.1</calories>
@@ -325,8 +325,8 @@
             <item>椅子</item>
         </equipment>
         <video>https://www.youtube.com/watch?v=WRqHvOWkWbU</video>
-        <icon>biplovkhatri.com.np/GymApp/hwIcons/stepup.webp</icon>
-        <animation>biplovkhatri.com.np/GymApp/hwGif/stepups.gif</animation>
+        <icon>https://biplovkhatri.com.np/GymApp/hwIcons/stepup.webp</icon>
+        <animation>https://biplovkhatri.com.np/GymApp/hwGif/stepups.gif</animation>
         <time>30</time>
         <metValue>6.0</metValue>
         <calories>3.7</calories>
@@ -356,8 +356,8 @@
             <item>椅子</item>
         </equipment>
         <video>https://www.youtube.com/watch?v=JhX1nBnirNw</video>
-        <icon>biplovkhatri.com.np/GymApp/hwIcons/triceps.jpg</icon>
-        <animation>biplovkhatri.com.np/GymApp/hwGif/triceps.webp</animation>
+        <icon>https://biplovkhatri.com.np/GymApp/hwIcons/triceps.jpg</icon>
+        <animation>https://biplovkhatri.com.np/GymApp/hwGif/triceps.webp</animation>
         <time>45</time>
         <metValue>4.0</metValue>
         <calories>5.1</calories>
@@ -941,7 +941,7 @@
         </equipment>
         <video>https://www.youtube.com/watch?v=Ffus6QGhO80</video>
         <icon>https://img.icons8.com/color/96/calisthenics.png</icon>
-        <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Straddle-planche.gif</animation>
+        <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Planche-Push-Up.gif</animation>
         <time>45</time>
         <metValue>5.5</metValue>
         <calories>5.1</calories>
@@ -3152,7 +3152,7 @@
         </equipment>
         <video>https://www.youtube.com/watch?v=Ffus6QGhO80</video>
         <icon>https://img.icons8.com/color/96/calisthenics.png</icon>
-        <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Straddle-planche.gif</animation>
+        <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Planche-Push-Up.gif</animation>
         <time>45</time>
         <metValue>5.5</metValue>
         <calories>5.1</calories>
@@ -4338,7 +4338,7 @@
         </equipment>
         <video>https://www.youtube.com/watch?v=Ffus6QGhO80</video>
         <icon>https://img.icons8.com/color/96/calisthenics.png</icon>
-        <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Straddle-planche.gif</animation>
+        <animation>https://biplovkhatri.com.np/GymApp/Exercise_gif/Planche-Push-Up.gif</animation>
         <time>45</time>
         <metValue>5.5</metValue>
         <calories>5.1</calories>

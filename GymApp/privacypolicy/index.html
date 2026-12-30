@@ -4,62 +4,135 @@
     <meta charset="UTF-8">
     <title>Gymmy - Privacy Policy</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <style>
+        :root {
+            --bg: #f4f6f9;
+            --card: #ffffff;
+            --text: #2c3340;
+            --muted: #667085;
+            --accent: #0ea5e9;
+            --border: #e5e7eb;
+        }
         body {
-            font-family: Arial, Helvetica, sans-serif;
-            background-color: #f4f6f9;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Hiragino Sans", "Noto Sans JP", sans-serif;
+            background-color: var(--bg);
             margin: 0;
             padding: 0;
-            color: #444;
+            color: var(--text);
+            line-height: 1.65;
         }
         .container {
-            max-width: 900px;
-            margin: 40px auto;
-            background: #fff;
-            padding: 40px;
-            border-radius: 10px;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            max-width: 860px;
+            margin: 36px auto;
+            background: var(--card);
+            padding: 40px 44px;
+            border-radius: 14px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+            border: 1px solid var(--border);
+        }
+        .top-bar {
+            display: flex;
+            justify-content: flex-end;
+            margin-bottom: 8px;
+        }
+        .lang-toggle {
+            display: inline-flex;
+            background: var(--bg);
+            border: 1px solid var(--border);
+            border-radius: 999px;
+            padding: 3px;
+            gap: 4px;
+        }
+        .lang-toggle button {
+            border: none;
+            background: transparent;
+            color: var(--muted);
+            padding: 6px 14px;
+            border-radius: 999px;
+            font-size: 13px;
+            font-weight: 600;
+            cursor: pointer;
+        }
+        .lang-toggle button.active {
+            background: var(--card);
+            color: var(--text);
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
         }
         .logo {
             text-align: center;
-            margin-bottom: 20px;
+            margin-bottom: 16px;
         }
         .logo img {
-            width: 120px;
+            width: 96px;
             height: auto;
+            border-radius: 20px;
         }
         h1 {
             text-align: center;
-            color: #222;
-            margin-bottom: 5px;
+            color: #111827;
+            margin: 0 0 6px 0;
+            font-size: 28px;
         }
         .effective-date {
             text-align: center;
-            color: #777;
-            margin-bottom: 30px;
+            color: var(--muted);
+            font-size: 14px;
+            margin-bottom: 28px;
         }
         h2 {
-            margin-top: 30px;
-            color: #333;
+            margin-top: 28px;
+            margin-bottom: 10px;
+            color: #111827;
+            font-size: 19px;
+            border-bottom: 1px solid var(--border);
+            padding-bottom: 6px;
         }
         p, li {
-            font-size: 16px;
-            line-height: 1.6;
+            font-size: 15.5px;
         }
         ul {
-            margin-left: 20px;
+            margin: 8px 0 14px 20px;
+            padding: 0;
+        }
+        li {
+            margin-bottom: 6px;
+        }
+        .callout {
+            background: #f0f9ff;
+            border-left: 4px solid var(--accent);
+            padding: 14px 18px;
+            border-radius: 8px;
+            margin: 18px 0;
+            font-size: 15px;
+        }
+        a {
+            color: #0284c7;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
         }
         footer {
             margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid var(--border);
             text-align: center;
-            font-size: 14px;
-            color: #888;
+            font-size: 13.5px;
+            color: var(--muted);
+        }
+        [data-lang="ja"] {
+            display: none;
+        }
+        body.ja [data-lang="en"] {
+            display: none;
+        }
+        body.ja [data-lang="ja"] {
+            display: block;
         }
         @media (max-width: 600px) {
             .container {
-                padding: 20px;
-                margin: 20px;
+                padding: 22px 20px;
+                margin: 16px;
             }
         }
     </style>
@@ -67,93 +140,229 @@
 <body>
 
 <div class="container">
+    <div class="top-bar">
+        <div class="lang-toggle" role="group" aria-label="Language">
+            <button id="btn-en" class="active" onclick="setLang('en')">English</button>
+            <button id="btn-ja" onclick="setLang('ja')">日本語</button>
+        </div>
+    </div>
 
-    <!-- App Logo -->
     <div class="logo">
         <img src="https://biplovkhatri.com.np/applist/Images/gymy.png" alt="Gymmy Logo">
     </div>
 
-    <h1>Privacy Policy</h1>
-    <div class="effective-date">
-        Effective Date: March 1, 2026
+    <!-- ENGLISH -->
+    <div data-lang="en">
+        <h1>Privacy Policy</h1>
+        <div class="effective-date">Effective Date: December 30, 2026</div>
+
+        <p>
+            This Privacy Policy explains how <strong>Gymmy</strong> ("the App"), developed and operated by
+            <strong>Biplov Khatri</strong>, handles your information. Gymmy is designed as a privacy-first,
+            local-first fitness and nutrition companion—no account or sign-in is required.
+        </p>
+
+        <div class="callout">
+            <strong>Core Privacy Promise:</strong> Your workout logs, nutrition diary, body metrics, and Apple Health /
+            Health Connect data are stored locally on your device. We never sell your personal data, never show
+            cross-app tracking ads, and never upload your health records to our own servers.
+        </div>
+
+        <h2>1. Data Stored Locally on Your Device</h2>
+        <p>
+            All personal fitness and nutrition records are stored locally in an on-device SQLite database and
+            local preferences, including:
+        </p>
+        <ul>
+            <li>Workout plans, completed exercises, sets, reps, weights, and calendar history</li>
+            <li>Food logs, calorie and macro targets, hydration logs, intermittent fasting sessions, and body weight entries</li>
+            <li>Profile preferences (age, height, weight, goals, units, and language) used to personalize targets</li>
+            <li>Local sync between your iPhone, Apple Watch companion app, and Home Screen / Lock Screen Widgets via Apple App Groups and WatchConnectivity</li>
+        </ul>
+
+        <h2>2. Apple HealthKit &amp; Google Health Connect</h2>
+        <p>
+            With your explicit permission, Gymmy can read and write health metrics via <strong>Apple HealthKit</strong>
+            (iOS/watchOS) or <strong>Google Health Connect</strong> (Android):
+        </p>
+        <ul>
+            <li><strong>Read:</strong> Steps, active and basal energy burned (BMR), heart rate, sleep, and body weight to display daily energy balance, adaptive TDEE, and recovery readiness.</li>
+            <li><strong>Write:</strong> Completed workouts, logged nutrition (calories, macros, micronutrients), hydration, and body weight.</li>
+        </ul>
+        <p>
+            Information obtained through HealthKit or Health Connect is processed strictly on your device and is
+            <strong>never</strong> uploaded to our servers, sold, or used for advertising, marketing, or data brokering.
+        </p>
+
+        <h2>3. Optional AI Features (Google Gemini API)</h2>
+        <p>
+            Gymmy offers optional AI features—including the AI Coach, AI Workout Planner, and Meal Photo / Label
+            Scanner. When you actively invoke an AI feature:
+        </p>
+        <ul>
+            <li>The prompt, relevant summary context (such as goals or recent workout/nutrition totals), or the meal photo you capture/select is transmitted over encrypted HTTPS to the <strong>Google Gemini API</strong> to generate a response.</li>
+            <li>AI features are strictly opt-in per action; no photos or personal logs are sent in the background.</li>
+            <li>Google processes API requests in accordance with the <a href="https://ai.google.dev/gemini-api/terms" target="_blank" rel="noopener">Gemini API Terms of Service</a>.</li>
+        </ul>
+
+        <h2>4. Nutrition Search &amp; Exercise Content Services</h2>
+        <p>
+            To provide food lookup and up-to-date exercise demonstrations, the App connects over HTTPS to:
+        </p>
+        <ul>
+            <li><strong>Open Food Facts</strong> and <strong>USDA FoodData Central</strong>: Only your food search query or scanned barcode number is sent when searching online foods.</li>
+            <li><strong>Exercise Library Server (biplovkhatri.com.np)</strong>: Static exercise catalogs (XML), motivational quotes, and exercise animation GIFs are downloaded and cached locally on your device.</li>
+        </ul>
+
+        <h2>5. Anonymous App Usage Analytics</h2>
+        <p>
+            To understand which features are helpful and fix reliability issues, Gymmy sends lightweight,
+            <strong>anonymous</strong> usage events (such as screen views, feature toggles, app version, and platform)
+            to our own first-party endpoint (<code>ratedisco.com</code>). These events:
+        </p>
+        <ul>
+            <li>Contain no name, email, precise location, workout details, meal logs, or HealthKit/Health Connect data</li>
+            <li>Do not use third-party advertising SDKs or cross-app tracking identifiers (IDFA/AAID)</li>
+        </ul>
+
+        <h2>6. Camera &amp; Bluetooth Permissions</h2>
+        <ul>
+            <li><strong>Camera / Photo Library:</strong> Used solely when you scan a food barcode or analyze a meal photo.</li>
+            <li><strong>Bluetooth (Optional):</strong> Used solely to pair with compatible smart gym machines (FTMS) directly on your device.</li>
+        </ul>
+
+        <h2>7. Data Retention &amp; Deletion</h2>
+        <p>
+            Because your fitness and nutrition data lives on your device, you have full control at any time:
+            you can export your nutrition logs as CSV, clear data inside the App, or uninstall Gymmy to permanently
+            delete all local records.
+        </p>
+
+        <h2>8. Children's Privacy</h2>
+        <p>
+            Gymmy does not knowingly collect personally identifiable information from children under 13.
+        </p>
+
+        <h2>9. Changes to This Policy</h2>
+        <p>
+            We may update this Privacy Policy as new features are introduced. Updates will be posted on this page
+            with a revised effective date.
+        </p>
+
+        <h2>10. Contact</h2>
+        <ul>
+            <li>Developer: Biplov Khatri</li>
+            <li>Email: <a href="mailto:gmail@biplovkhatri.com.np">gmail@biplovkhatri.com.np</a></li>
+            <li>Website: <a href="https://khatori.net" target="_blank" rel="noopener">khatori.net</a></li>
+        </ul>
     </div>
 
-    <p>
-        This Privacy Policy applies to <strong>Gymmy</strong> ("the App"), developed and operated by
-        <strong>Biplov Khatri</strong> (single developer).
-    </p>
+    <!-- JAPANESE -->
+    <div data-lang="ja">
+        <h1>プライバシーポリシー</h1>
+        <div class="effective-date">改定日：2026年12月30日</div>
 
-    <p>
-        If you have any questions regarding this Privacy Policy, you may contact:
-    </p>
+        <p>
+            本プライバシーポリシーは、<strong>Biplov Khatri</strong>が開発・運営するフィットネス＆栄養管理アプリ
+            <strong>Gymmy</strong>（以下「本アプリ」）における情報の取り扱いについて説明します。
+            本アプリはアカウント登録不要で利用でき、プライバシーを最優先したローカル完結型設計を採用しています。
+        </p>
 
-    <ul>
-        <li>Email: <a href="mailto:gmail@biplovkhatri.com.np">gmail@biplovkhatri.com.np</a></li>
-        <li>Website: <a href="https://khatori.net" target="_blank">khatori.net</a></li>
-    </ul>
+        <div class="callout">
+            <strong>プライバシーに関する基本方針：</strong> ワークアウト履歴、食事記録、体重、および Apple ヘルスケア /
+            Google ヘルスコネクトのデータはすべてお客様の端末内に保存されます。個人データの販売、広告目的の追跡、
+            および当社サーバーへのヘルスケアデータ送信は一切行いません。
+        </div>
 
-    <h2>1. Information We Collect</h2>
-    <p>
-        Gymmy does <strong>not collect any personally identifiable information</strong> from users.
-        All features work without requiring personal data.
-    </p>
+        <h2>1. 端末内にローカル保存されるデータ</h2>
+        <ul>
+            <li>トレーニングプラン、種目・セット・回数・重量、カレンダー履歴</li>
+            <li>食事ログ、カロリー・PFC目標、水分摂取、ファスティング記録、体重推移</li>
+            <li>目標計算のためのプロフィール設定（年齢・身長・体重・目標・単位・言語）</li>
+            <li>Apple Watch アプリおよびホーム画面ウィジェットとの端末内同期（App Groups / WatchConnectivity）</li>
+        </ul>
 
-    <h2>2. Workout and Progress Data</h2>
-    <p>
-        Gymmy includes workout tracking and calendar-based progress features. All workout and
-        calendar data (e.g., workout history, exercise selection, progress entries) is stored
-        locally on your device and is not transmitted to any server.
-    </p>
+        <h2>2. Apple ヘルスケア / Google ヘルスコネクトとの連携</h2>
+        <p>
+            お客様の明示的な許可がある場合のみ、以下のデータを読み取り・書き込みします。
+        </p>
+        <ul>
+            <li><strong>読み取り：</strong> 歩数、アクティブ／基礎消費カロリー、心拍数、睡眠、体重（エネルギー収支・適応型TDEE・回復度算出のため）</li>
+            <li><strong>書き込み：</strong> 完了したワークアウト、食事・栄養素、水分摂取量、体重</li>
+        </ul>
+        <p>
+            ヘルスケア連携で取得したデータは端末内でのみ処理され、外部サーバーへの送信、第三者への提供、広告・マーケティング利用は一切行いません。
+        </p>
 
-    <h2>3. Data Storage and Security</h2>
-    <p>
-        Since all information is stored locally:
-    </p>
-    <ul>
-        <li>No external servers are used</li>
-        <li>No cloud databases are used</li>
-        <li>No third-party analytics services are integrated</li>
-    </ul>
+        <h2>3. AI機能（Google Gemini API）</h2>
+        <p>
+            AIコーチ、AIワークアウトプランナー、食事写真・栄養成分スキャン機能を利用された場合のみ、以下の処理が行われます。
+        </p>
+        <ul>
+            <li>お客様が入力した質問、関連する目標・集計サマリー、または選択・撮影した食事写真が暗号化されたHTTPS通信で <strong>Google Gemini API</strong> へ送信されます。</li>
+            <li>AI機能はユーザーの操作時のみ実行され、バックグラウンドで写真や記録を送信することはありません。</li>
+            <li>送信されたリクエストは <a href="https://ai.google.dev/gemini-api/terms" target="_blank" rel="noopener">Gemini API 利用規約</a> に従って処理されます。</li>
+        </ul>
 
-    <h2>4. Third-Party Services</h2>
-    <p>
-        At the time of this policy, Gymmy does not use advertising or analytics services
-        or any third-party data-sharing services.
-    </p>
+        <h2>4. 食品検索および種目データの取得</h2>
+        <ul>
+            <li><strong>Open Food Facts / USDA FoodData Central：</strong> オンライン食品検索やバーコードスキャン時のみ、検索語句またはバーコード番号が送信されます。</li>
+            <li><strong>種目カタログサーバー（biplovkhatri.com.np）：</strong> 種目XML、モチベーション引用、種目アニメーションGIFを取得し端末内にキャッシュします。</li>
+        </ul>
 
-    <h2>5. Future Advertising Integration</h2>
-    <p>
-        In the future, advertising services (such as Google Ads) may be integrated. If ads
-        are introduced:
-    </p>
-    <ul>
-        <li>This Privacy Policy will be updated</li>
-        <li>Users will be notified within the app</li>
-        <li>Any required data collection will be clearly disclosed</li>
-    </ul>
+        <h2>5. 匿名のアプリ利用統計</h2>
+        <p>
+            機能改善および安定性向上のため、本アプリは個人を特定しない匿名イベント（画面表示、機能利用、アプリバージョン、OS種別など）を
+            自社エンドポイント（<code>ratedisco.com</code>）へ送信する場合があります。氏名・メールアドレス・食事内容・トレーニング詳細・ヘルスケアデータは含まれず、
+            第三者広告SDKやクロスアプリ追跡（IDFA等）は使用していません。
+        </p>
 
-    <h2>6. Children's Privacy</h2>
-    <p>
-        Gymmy is safe for general audiences and does not knowingly collect personal information
-        from children under the age of 13.
-    </p>
+        <h2>6. カメラおよびBluetooth権限</h2>
+        <ul>
+            <li><strong>カメラ／写真ライブラリ：</strong> 食品バーコード読み取りおよび食事写真解析時のみ使用します。</li>
+            <li><strong>Bluetooth（任意）：</strong> 対応するスマートフィットネスマシン（FTMS）とのローカル接続時のみ使用します。</li>
+        </ul>
 
-    <h2>7. Changes to This Privacy Policy</h2>
-    <p>
-        This Privacy Policy may be updated from time to time. Changes will be posted on this page
-        and users will be notified within the app.
-    </p>
+        <h2>7. データの管理と削除</h2>
+        <p>
+            すべての記録は端末内に保存されているため、アプリ内からいつでも削除・CSVエクスポートが可能であり、
+            本アプリをアンインストールすることで端末内の全データが完全に削除されます。
+        </p>
 
-    <h2>8. Consent</h2>
-    <p>
-        By using Gymmy, you agree to this Privacy Policy.
-    </p>
+        <h2>8. お子様のプライバシー</h2>
+        <p>
+            本アプリは13歳未満のお子様から意図的に個人情報を収集することはありません。
+        </p>
+
+        <h2>9. 本ポリシーの変更</h2>
+        <p>
+            機能追加等に伴い本ポリシーを改定する場合があります。最新の内容は本ページに掲載します。
+        </p>
+
+        <h2>10. お問い合わせ</h2>
+        <ul>
+            <li>開発者：Biplov Khatri</li>
+            <li>メール：<a href="mailto:gmail@biplovkhatri.com.np">gmail@biplovkhatri.com.np</a></li>
+            <li>Webサイト：<a href="https://khatori.net" target="_blank" rel="noopener">khatori.net</a></li>
+        </ul>
+    </div>
 
     <footer>
         &copy; 2026 Gymmy | Developed by Biplov Khatri
     </footer>
-
 </div>
 
+<script>
+    function setLang(lang) {
+        const isJa = lang === 'ja';
+        document.body.classList.toggle('ja', isJa);
+        document.documentElement.lang = isJa ? 'ja' : 'en';
+        document.getElementById('btn-en').classList.toggle('active', !isJa);
+        document.getElementById('btn-ja').classList.toggle('active', isJa);
+    }
+    if ((navigator.language || '').toLowerCase().startsWith('ja')) {
+        setLang('ja');
+    }
+</script>
 </body>
 </html>
